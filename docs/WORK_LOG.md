@@ -444,3 +444,23 @@ The next AI model must:
 
 **Next authorized task:**
 - Continue owner review of OR-01–OR-12. Do not begin recruitment or fieldwork until the applicable owner approvals, aligned participant materials and required specialist reviews are complete.
+
+### Clarifying recruitment withdrawal disclosure
+
+**Date:** 2026-12-19
+**Current stage:** Stage 2 - Market and Competitor Research
+**Stage 2 status:** IN_PROGRESS
+**Stage 3 status:** NOT_STARTED
+**Coding authorized:** No
+
+**Completed:**
+- Added an `OWNER DECISION REQUIRED` placeholder for post-interview withdrawal and note deletion to both recruitment invitation drafts.
+- Updated the owner decision sheet to reflect that the invitation drafts now flag the unresolved terms and still require an owner decision under OR-10.
+- Kept all research documents in draft/review status. No OR or DEC decision was approved or changed.
+
+**Safeguards:**
+- No participant was contacted or recruited; no interview or data collection occurred.
+- The invitation drafts must not be distributed until the placeholder is replaced with owner-approved terms and all applicable gates are met.
+
+**Next authorized task:**
+- The project owner resolves OR-10, including the withdrawal window, channel, data scope, backup treatment and limits to disclose. Keep fieldwork blocked until the related materials are reconciled and approved.

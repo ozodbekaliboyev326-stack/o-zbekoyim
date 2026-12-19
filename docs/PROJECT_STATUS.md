@@ -63,7 +63,7 @@
 
 ## Last completed task
 
-Stage 2 current-state metadata audit completed on 2026-12-19 after fetching `origin` and verifying local `main` and `origin/main` at `27878257fd85f5b09da20997fa382294ccba2525`, with a clean worktree and no divergence. Stage 2, Stage 3, coding authorization and all open-decision statuses were verified and preserved.
+Stage 2 recruitment-draft withdrawal disclosure clarified on 2026-12-19 after fetching `origin` and verifying local `main` and `origin/main` at `b02f63d67eadc8ccc5f1cc77b0910be452d4c2a1`, with a clean worktree and no divergence. OR-10 remains unresolved; Stage 2, Stage 3, coding authorization and all open-decision statuses were preserved.
 
 ## Current unfinished task
 
@@ -71,9 +71,10 @@ Stage 2 is in progress. The desk-research baseline, competitor workflow audit, s
 
 ## Files created or updated in the latest documentation task
 
-- [PROJECT_STATUS.md](PROJECT_STATUS.md) - reconciled the current audit date and source HEAD; preserved all project gates.
-- [PROJECT_EXECUTION_ROADMAP.md](PROJECT_EXECUTION_ROADMAP.md) - recorded the current audit date and source HEAD.
-- [WORK_LOG.md](WORK_LOG.md) - appended this metadata audit without changing historical entries.
+- [RECRUITMENT_INVITATION.md](research/RECRUITMENT_INVITATION.md) - added owner-decision placeholders for post-interview withdrawal and note deletion to both draft invitations.
+- [STAGE_2_OWNER_REVIEW_DECISION_SHEET.md](research/STAGE_2_OWNER_REVIEW_DECISION_SHEET.md) - aligned OR-04, OR-10 and the consistency summary with the draft placeholders; no owner decision was made.
+- [PROJECT_STATUS.md](PROJECT_STATUS.md) - recorded the latest documentation task and preserved current stage gates.
+- [WORK_LOG.md](WORK_LOG.md) - recorded the clarification without changing historical entries.
 
 ## Files from the previous participant-pack task
 
