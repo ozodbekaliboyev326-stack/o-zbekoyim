@@ -189,11 +189,34 @@ For each item, select one response and write any conditions. Leave the approval 
 | Give the owner or a small named review group access to coded notes for oversight | Enables direct review of evidence | Broader access may increase re-identification risk, especially for rare roles or sensitive topics |
 | Defer access approval | Avoids undocumented access | No data may be collected until an access list is approved |
 
+### Proposed data-class access boundaries (decision aid, not approval)
+
+The roles below are conditional and unnamed. Coded information is not automatically anonymous; access must be limited even when direct identifiers are removed.
+
+| Data class | Role(s) that may need access, subject to owner approval | Exclude by default |
+|---|---|---|
+| Raw research notes and coded notes | Approved interviewer/researcher to create and review notes; a named analyst only if the task requires it and access is approved. The owner receives de-identified themes by default. | Contact monitor, general project/development team, unrelated organization staff and platform administrators. An administrator may receive only time-limited, approved and logged content access if operationally unavoidable. |
+| Consent records, if created | The approved consent custodian and only the interviewer/researcher or owner role needed to verify the approved consent process. Scope depends on OR-03 and the owner-approved record fields. | Analysts, contact monitors, general teams and administrators by default; no access to fields that are not required for the role. |
+| Participant contact and scheduling data | The owner-approved OR-06 channel monitor; the interviewer/researcher only for necessary scheduling or follow-up. Store separately from research notes and limit any code-linking list further. | Analysts, broad project groups and anyone without a scheduling or approved participant-support need. |
+| Analysis results and de-identified/aggregated findings | Named analyst, project owner and specifically authorized reviewer, limited to the version needed for their work and after disclosure-risk review. | Unrestricted organization-wide sharing. Coded or small-group findings must not be called anonymous without review. |
+| Backups, exports and temporary copies | Access inherits the source data class and its approved role list. A platform administrator may manage backup/export systems without viewing content; any exceptional content access must be approved, time-limited and logged. | Any broader audience than the source data, shared accounts, unapproved devices/services and uncontrolled exports. |
+
+### Administrator, custodian and access lifecycle
+
+- **Platform administrator:** configures accounts, authentication, permissions, backups and logs after an authorized request; does not approve their own access and has no research-content access by default.
+- **Data custodian:** maintains the data inventory and access register, checks that permissions match approved purposes and data classes, and coordinates review/revocation; this role does not automatically grant content access.
+- The project owner approves each role, data class, purpose and scope. Use named accounts, MFA where supported and least privilege; do not use shared accounts.
+- Review access when a person joins, changes role, leaves, no longer needs access, or an incident occurs, and at an owner-approved regular interval. Revoke promptly when duties end or access is no longer needed.
+- Log access grants/revocations, authentication, access/export/deletion and administrator or emergency (“break-glass”) actions. A named reviewer and review interval are `OWNER DECISION REQUIRED`; logs must not contain research-note content and their own access/retention must be controlled.
+- Anyone granted participant-data access must first accept the approved confidentiality obligations. OR-05/06/07/09 dependencies remain open; this matrix names no person, account, platform or retention period.
+
+**Recommendation (not an approval):** Use “interviewer-only raw-note access, owner receives disclosure-reviewed themes” as the least-privilege starting point. Add an analyst or reviewer only for a documented need, limited to the minimum coded data and time required. Keep consent, contact and backup/export access separately scoped. Defer collection if the owner cannot approve and operationalize the access list.
+
 **Documents affected:** [Data Handling Plan](RESEARCH_DATA_HANDLING_PLAN.md), [Primary Research Protocol](STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [Participant Information Sheet](PARTICIPANT_INFORMATION_SHEET.md).
 
 **Owner response:** ☐ Interviewer only ☐ Named interviewer and analyst ☐ Small named review group ☐ Defer
 
-**Names/roles, data types, access scope and revocation owner:** ______________________________
+**Per-data-class roles, purpose/scope, administrator, custodian, access approver, log reviewer, review interval and revocation owner:** ______________________________
 
 **Approval date:** ____________________
 

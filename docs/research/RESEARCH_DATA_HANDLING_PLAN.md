@@ -67,6 +67,27 @@ Texnik vosita va sozlamalar tekshirilmaguncha, ushbu hujjat ma'lumot shifrlangan
 
 Bir odam bir nechta vazifani bajarishi mumkin, ammo vazifalar, ism va kirish huquqi fieldworkdan oldin yozma ravishda tasdiqlanishi kerak. Keng jamoaviy yoki barcha-tashkilotga ochiq kirish berilmasin.
 
+### OR-08 bo'yicha ma'lumot toifalariga kirish chegaralari (draft; rollar tasdiqlanmagan)
+
+Quyidagi jadval shartli rollarni ko'rsatadi, aniq odam yoki akkaunt tayinlamaydi. Kodlangan ma'lumot avtomatik ravishda anonim hisoblanmaydi.
+
+| Ma'lumot toifasi | Zarurat bo'lsa ruxsat etilishi mumkin | Standart ravishda kirish berilmasin |
+|---|---|---|
+| Raw va coded research notes | Tasdiqlangan interviewer/researcher; analyst faqat vazifasi uchun zarur bo'lsa va loyiha egasi tasdiqlasa. Loyiha egasiga odatda disclosure-risk tekshirilgan umumiy mavzular beriladi. | Contact monitor, umumiy loyiha/development jamoasi, aloqasiz xodimlar va platforma administratori. Administrator kontentga faqat zarur istisno holatda, tasdiqlangan, vaqt bilan cheklangan va loglangan tartibda kira oladi. |
+| Rozilik qaydlari (agar yaratilsa) | OR-03 bo'yicha tasdiqlangan qayd jarayonini tekshirish uchun tayinlangan custodian va zarur interviewer/researcher yoki owner roli; faqat tasdiqlangan maydonlar. | Analyst, contact monitor, keng jamoa va administrator, agar alohida tasdiqlangan zarurat bo'lmasa. |
+| Ishtirokchi aloqa va scheduling ma'lumoti | OR-06 bo'yicha tasdiqlangan contact monitor; interviewer/researcher faqat scheduling yoki tasdiqlangan follow-up uchun zarur doirada. Notes bilan code-linking ro'yxatiga alohida va yanada cheklangan kirish. | Analyst, umumiy loyiha guruhi va aloqa vazifasi bo'lmagan shaxslar. |
+| Tahlil va umumlashtirilgan xulosalar | Tasdiqlangan analyst, loyiha egasi va aniq vazifali reviewer; faqat kerakli versiya va disclosure-risk ko'rigidan keyin. | Cheklanmagan tashkilot/jamoa ulashuvi. Kichik guruh yoki code saqlangan xulosa anonim deb e'lon qilinmasin. |
+| Backup, eksport va vaqtinchalik nusxalar | Asosiy ma'lumot toifasining ruxsatlari meros bo'lsin; administrator tizimni boshqarsin, lekin kontentni ko'rmasin. Zarur istisno kirish tasdiqlangan, vaqtli va loglangan bo'lsin. | Asl toifaga qaraganda kengroq auditoriya, shared account, tasdiqlanmagan qurilma/xizmat va nazoratsiz eksport. |
+
+### OR-08 access lifecycle va audit nazorati
+
+- Loyiha egasi har bir ma'lumot toifasi, maqsad, rol va kirish doirasini tasdiqlasin; administrator tasdiqlangan ruxsatni named account orqali sozlasin, o'zi uchun ruxsatni tasdiqlamasin.
+- Platform administrator akkaunt, MFA, permission, backup va log konfiguratsiyasini boshqaradi. Data custodian ma'lumotlar inventari va access register'ni yuritadi, ruxsatlar tasdiqqa mosligini tekshiradi; custodian roli kontentga avtomatik kirish bermaydi.
+- Har bir kirish egasi va maqsadi qayd etilsin; MFA mavjud bo'lsa yoqilsin, shared account ishlatilmasin, least privilege qo'llansin. Maxfiylik majburiyati access berilishidan oldin qabul qilinsin.
+- Kirish yangi berilganda, rol o'zgarganda, ish tugaganda, zarurat qolmaganda yoki incidentdan so'ng qayta ko'rib chiqilsin; davriy review oralig'i: **OWNER DECISION REQUIRED**. Vazifa tugashi yoki ruxsat zarurati yo'qolishi bilan access tezda bekor qilinsin.
+- Grant/revocation, autentifikatsiya, access, export/delete, administrator va favqulodda (“break-glass”) amallar loglansin. Log reviewer, ko'rib chiqish oralig'i, log retention va loglarga kim kira olishi: **OWNER DECISION REQUIRED**. Audit log ichiga research content yozilmasin.
+- Ruxsatlarni ko'rib chiqish va tasdiqlash OR-05/06/07/09, platforma tanlovi va retention qoidalariga bog'liq; ular hal bo'lmaguncha kirish ro'yxati hamda role assignment yakunlanmaydi.
+
 ## 5. Research notes va scheduling contact'larni ajratish
 
 - **Official participant contact channel:** [OWNER DECISION REQUIRED — select one official participant channel (project email, project phone/messaging, or controlled interest form); name the monitor and approve access, retention/deletion, and incident escalation.]

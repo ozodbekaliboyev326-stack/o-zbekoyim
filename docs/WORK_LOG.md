@@ -528,3 +528,25 @@ The next AI model must:
 
 **Next authorized task:**
 - The project owner decides whether to select a reviewed storage option or defer, after resolving administrator/access ownership, OR-05/OR-06 dependencies and any required qualified local privacy/legal review. Keep data collection blocked until controls and terms are verified.
+
+### Reviewing OR-08 research data access controls
+
+**Date:** 2026-12-20
+**Source HEAD verified:** `3e3f5e4a2ef6e79cb0c1e475aceafd97cda35a48`
+**Current stage:** Stage 2 - Market and Competitor Research
+**Stage 2 status:** IN_PROGRESS
+**Stage 3 status:** NOT_STARTED
+**Coding authorized:** No
+
+**Completed:**
+- Added a conditional role/data-class access matrix for notes, consent records, participant contacts, findings, backups, exports and temporary copies.
+- Distinguished platform administrator duties from data custodian duties; documented owner approval, least privilege, access review/revocation and audit-log controls.
+- Aligned the data-handling plan and protocol without assigning any person, account or permission.
+- OR-05/06/07/08/09 and DEC-024 remain open; no OR/DEC decision was approved or changed.
+
+**Safeguards:**
+- No participant was contacted or recruited; no interview or data collection occurred.
+- Stage 2 remains in progress; Stage 3 and development have not started.
+
+**Next authorized task:**
+- The project owner decides OR-08 access per data class after OR-05/06/07 roles, channel and platform are resolved, and confirms the access approver, administrator, custodian, review cadence and log reviewer. Keep fieldwork blocked until the approved access list and relevant privacy controls are operational.
