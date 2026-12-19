@@ -19,7 +19,7 @@ The repository is the persistent source of truth. The master context remains the
 |---|---|---|---|
 | 0 | Repository and Documentation Governance | COMPLETED - accepted 2026-12-19 | Repository inventory, document hierarchy, status, decisions, work log and handover |
 | 1 | Product Strategy | COMPLETED - approved 2026-12-19 | Approved strategic foundation: vision, segments, persona/JTBD hypotheses, value propositions, positioning boundaries, candidate metrics and risks |
-| 2 | Market and Competitor Research | IN_PROGRESS | Initial secondary-source scan and cited competitor workflow audit documented; primary consumer/provider evidence remains pending |
+| 2 | Market and Competitor Research | IN_PROGRESS | Initial secondary-source scan, cited competitor workflow audit and persona-centered traceability matrix documented; primary consumer/provider evidence remains pending |
 | 3 | MVP Definition | NOT_STARTED | Approved MVP category, market, journeys, P0/P1/P2 scope and exclusions |
 | 4 | Business Model and Operations | NOT_STARTED | Approved provider, verification, moderation, support and revenue model |
 | 5 | Functional Requirements | NOT_STARTED | User stories, rules, states, validation and acceptance criteria |
@@ -79,4 +79,4 @@ No stage may be marked complete from documentation alone. Completion requires:
 
 ## Next authorized task
 
-Continue Stage 2 - Market and Competitor Research by reviewing the draft [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [PARTICIPANT_INFORMATION_SHEET.md](research/PARTICIPANT_INFORMATION_SHEET.md), [RECRUITMENT_INVITATION.md](research/RECRUITMENT_INVITATION.md) and [RESEARCH_DATA_HANDLING_PLAN.md](research/RESEARCH_DATA_HANDLING_PLAN.md). Resolve owner decisions on consent, contact, storage/access, retention/deletion and interviewer responsibilities before recruitment or fieldwork. Then validate hypotheses and follow up on evidence gaps; do not select an MVP category, launch market, transaction scope, monetization model or KPI target without sufficient evidence and owner approval.
+Continue Stage 2 - Market and Competitor Research by reviewing the [STAGE_2_RESEARCH_TRACEABILITY_MATRIX.md](research/STAGE_2_RESEARCH_TRACEABILITY_MATRIX.md), draft [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [PARTICIPANT_INFORMATION_SHEET.md](research/PARTICIPANT_INFORMATION_SHEET.md), [RECRUITMENT_INVITATION.md](research/RECRUITMENT_INVITATION.md) and [RESEARCH_DATA_HANDLING_PLAN.md](research/RESEARCH_DATA_HANDLING_PLAN.md). Resolve owner decisions on consent, contact, storage/access, retention/deletion and interviewer responsibilities before recruitment or fieldwork. Then, only after approval, validate hypotheses and follow up on evidence gaps; do not select an MVP category, launch market, transaction scope, monetization model or KPI target without sufficient evidence and owner approval.

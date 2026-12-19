@@ -363,3 +363,31 @@ The next AI model must:
 
 **Next authorized task:**
 - Obtain owner review of the existing research protocol and participant pack, including consent, contact, storage/access, retention/deletion and interviewer responsibilities. Do not recruit or begin fieldwork before approval. Then perform approved adult-only primary research; keep Stage 2 open and do not begin Stage 3 or coding.
+
+### Stage 2 research traceability matrix
+
+**Date:** 2026-12-19
+**Current phase:** Phase I - Pre-development
+**Current stage:** Stage 2 - Market and Competitor Research
+**Stage 1 status:** COMPLETED - approved strategic foundation only, 2026-12-19
+**Stage 2 status:** IN_PROGRESS
+**Stage 3 status:** NOT_STARTED
+**Last audited remote commit before this documentation update:** 45f3100933911bbff8fcb83adbf014df4344111e
+**Local/remote status at task start:** Clean and aligned; HEAD and origin/main identical, 0/0 divergence
+**Coding authorized:** No
+
+**Completed:**
+- Created [STAGE_2_RESEARCH_TRACEABILITY_MATRIX.md](research/STAGE_2_RESEARCH_TRACEABILITY_MATRIX.md), with one hypothesis for each of the five Stage 1 consumer personas and seven provider personas.
+- Preserved the source strategy's persona/JTBD wording and noted shared JTBD mappings and uncovered persona/JTBD coverage gaps without inventing a new canonical persona or JTBD.
+- Linked each hypothesis to secondary evidence or an explicit absence of relevant evidence, source documents, low confidence, neutral validation questions, supporting/disconfirming criteria, evidence gaps, related decisions and P0/P1/P2 sequencing.
+- Recorded the priority distribution as 6 P0, 4 P1 and 2 P2; clarified that priority is research sequencing and not a category, market or value judgment.
+- Updated project status and roadmap references. DEC-001, DEC-002, DEC-003, DEC-015, DEC-016 and DEC-026 remain `PROPOSED`; Stage 2 remains `IN_PROGRESS`, Stage 3 remains `NOT_STARTED` and coding remains unauthorized.
+- No participant was contacted, no interview or survey was conducted, and no participant data or findings were created.
+
+**Evidence limits and pending owner review:**
+- Every segment has `NO PRIMARY EVIDENCE`; confidence in every hypothesis is `Low`. Public platform material is not treated as independently verified user/provider outcomes.
+- The matrix is `IN_REVIEW`, not approved. Owner review of the matrix, protocol, participant information, invitation/consent wording and data handling is required before recruitment or fieldwork.
+- No MVP category, launch market, transaction scope, monetization model or North Star target was selected.
+
+**Next authorized task:**
+- Obtain owner review of the matrix and research pack, including consent, contact, storage/access, retention/deletion and interviewer responsibilities. Do not recruit or start fieldwork before approval. After approval, conduct only authorized adult-only research and document actual evidence separately; keep Stage 2 open and do not begin Stage 3 or coding.
