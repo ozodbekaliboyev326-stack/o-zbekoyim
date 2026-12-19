@@ -391,3 +391,30 @@ The next AI model must:
 
 **Next authorized task:**
 - Obtain owner review of the matrix and research pack, including consent, contact, storage/access, retention/deletion and interviewer responsibilities. Do not recruit or start fieldwork before approval. After approval, conduct only authorized adult-only research and document actual evidence separately; keep Stage 2 open and do not begin Stage 3 or coding.
+
+### Stage 2 owner review decision sheet
+
+**Date:** 2026-12-19
+**Current phase:** Phase I - Pre-development
+**Current stage:** Stage 2 - Market and Competitor Research
+**Stage 1 status:** COMPLETED - approved strategic foundation only, 2026-12-19
+**Stage 2 status:** IN_PROGRESS
+**Stage 3 status:** NOT_STARTED
+**Last audited remote commit before this documentation update:** ba2bdeed13a3f7b7d43596fa44132461132140b4
+**Local/remote status at task start:** Clean and aligned; HEAD and origin/main identical, 0/0 divergence
+**Coding authorized:** No
+
+**Completed:**
+- Created [STAGE_2_OWNER_REVIEW_DECISION_SHEET.md](research/STAGE_2_OWNER_REVIEW_DECISION_SHEET.md) with 12 owner-only decisions covering protocol, participant materials, consent, interviewer responsibility, contact, storage, access, retention, withdrawal/deletion, backup/security and incident response.
+- Compared the protocol, participant information sheet, both recruitment invitation variants and data-handling plan. Recorded that adult-only eligibility and no-recording statements align; documented consent, post-interview withdrawal/deletion, participant-facing privacy disclosures, contact ownership and incident-responsibility gaps without resolving them on the owner's behalf.
+- Added benefit/risk trade-offs, affected documents and blank owner-response and approval-date fields for each decision.
+- Updated project status, roadmap and this work log. Did not modify [OPEN_DECISIONS.md](OPEN_DECISIONS.md); all existing decision statuses remain unchanged.
+- No participant was contacted, recruited, interviewed or surveyed, and no personal data was collected.
+
+**Pending owner review before any recruitment or fieldwork:**
+- Decide and record the 12 items in the decision sheet; reconcile all affected drafts, especially consent and post-interview withdrawal/deletion disclosures.
+- Name the responsible interviewer, contact channel, data-access roles and incident lead; approve storage, retention/deletion and backup/security controls.
+- Obtain qualified local privacy/legal/safeguarding review where required. No legal conclusion or incident-notification deadline was inferred.
+
+**Next authorized task:**
+- Have the project owner review the decision sheet and affected research drafts. Keep recruitment, interviews, surveys and data collection blocked until all applicable gates are resolved and approved. Stage 2 remains `IN_PROGRESS`, Stage 3 remains `NOT_STARTED` and coding remains unauthorized.

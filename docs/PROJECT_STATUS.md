@@ -5,7 +5,7 @@
 **Branch:** main
 **Repository implementation:** None
 **Coding authorized:** No
-**Last audited remote commit before this documentation update:** 45f3100933911bbff8fcb83adbf014df4344111e
+**Last audited remote commit before this documentation update:** ba2bdeed13a3f7b7d43596fa44132461132140b4
 **Current phase:** Phase I - Pre-development
 **Current stage:** Stage 2 - Market and Competitor Research
 **Stage status:** IN_PROGRESS
@@ -39,7 +39,7 @@
 
 - Stage 0 was accepted on 2026-12-19.
 - The project owner approved the Stage 1 strategic foundation on 2026-12-19; unresolved product and business decisions remain open.
-- Stage 2 is in progress. The adult-only interview protocol, participant information sheet, two recruitment invitation variants and draft data-handling/retention plan are available in `docs/research/`. All three new participant-pack documents are `DRAFT`; owner approval is pending. A persona-centered research traceability matrix mapping all five consumer and seven provider Stage 1 hypotheses is also prepared `IN_REVIEW`. No recruitment, interviews, participant data collection or findings exist.
+- Stage 2 is in progress. The adult-only interview protocol, participant information sheet, two recruitment invitation variants and draft data-handling/retention plan are available in `docs/research/`. All three new participant-pack documents are `DRAFT`; owner approval is pending. A persona-centered research traceability matrix is `IN_REVIEW`. The Stage 2 owner-review decision sheet is prepared as `DRAFT`, listing 12 unresolved owner decisions and cross-document alignment gaps. No recruitment, interviews, participant data collection or findings exist.
 
 ## Blockers
 
@@ -63,18 +63,18 @@
 
 ## Last completed task
 
-Stage 2 research traceability matrix prepared on 2026-12-19 after verifying `HEAD` and `origin/main` at `45f3100933911bbff8fcb83adbf014df4344111e`. The matrix covers five consumer and seven provider personas, preserves Stage 1 JTBD wording, records only secondary or absent evidence, and leaves all open decisions unchanged.
+Stage 2 owner-review decision sheet prepared on 2026-12-19 after verifying `HEAD` and `origin/main` at `ba2bdeed13a3f7b7d43596fa44132461132140b4`. It consolidates 12 decisions required before fieldwork and reports cross-document alignment gaps without approving decisions or changing the open-decision register.
 
 ## Current unfinished task
 
-Stage 2 is in progress. The desk-research baseline, competitor workflow audit, secondary-research evidence audit, primary research protocol, three participant-pack drafts and persona traceability matrix are documented. Owner review of the matrix, protocol, invitation/consent wording, storage/access, retention/deletion and interviewer responsibilities is required before recruitment; no participant has been contacted and no interview data or findings have been collected.
+Stage 2 is in progress. The desk-research baseline, competitor workflow audit, secondary-research evidence audit, primary research protocol, participant-pack drafts, persona traceability matrix and owner-review decision sheet are documented. The 12 owner decisions, cross-document alignment gaps and any required qualified review must be addressed before recruitment; no participant has been contacted and no interview data or findings have been collected.
 
 ## Files created or updated in the latest documentation task
 
-- [STAGE_2_RESEARCH_TRACEABILITY_MATRIX.md](research/STAGE_2_RESEARCH_TRACEABILITY_MATRIX.md) - mapped all five consumer and seven provider hypotheses to Stage 1 JTBDs, existing secondary evidence, validation questions, gaps, priorities and open decisions; no primary findings or decisions were added.
-- [PROJECT_STATUS.md](PROJECT_STATUS.md) - recorded the matrix, current stage gates and the verified base commit.
-- [PROJECT_EXECUTION_ROADMAP.md](PROJECT_EXECUTION_ROADMAP.md) - included the matrix in Stage 2 evidence and owner-review sequencing.
-- [WORK_LOG.md](WORK_LOG.md) - recorded the matrix scope, evidence limits and next owner-review gate.
+- [STAGE_2_OWNER_REVIEW_DECISION_SHEET.md](research/STAGE_2_OWNER_REVIEW_DECISION_SHEET.md) - consolidated 12 owner decisions and documented consistency gaps across the protocol, participant information sheet, invitations and data-handling plan.
+- [PROJECT_STATUS.md](PROJECT_STATUS.md) - recorded the decision sheet, 12 unresolved owner decisions and current stage gates.
+- [PROJECT_EXECUTION_ROADMAP.md](PROJECT_EXECUTION_ROADMAP.md) - made review of the decision sheet and research-pack approvals the next gate.
+- [WORK_LOG.md](WORK_LOG.md) - recorded the decision sheet, alignment gaps and next owner-review gate.
 
 ## Files from the previous participant-pack task
 
@@ -97,4 +97,4 @@ See [OPEN_DECISIONS.md](OPEN_DECISIONS.md).
 
 ## Next recommended action
 
-Obtain owner review of the [research traceability matrix](research/STAGE_2_RESEARCH_TRACEABILITY_MATRIX.md), [primary research protocol](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [participant information sheet](research/PARTICIPANT_INFORMATION_SHEET.md), [recruitment invitations](research/RECRUITMENT_INVITATION.md) and [data-handling plan](research/RESEARCH_DATA_HANDLING_PLAN.md), including the outstanding consent, contact, storage/access, retention/deletion and interviewer-responsibility decisions. Do not recruit or begin fieldwork before approval. Stage 2 remains in progress, Stage 3 remains not started and coding remains unauthorized.
+Use the [Stage 2 owner-review decision sheet](research/STAGE_2_OWNER_REVIEW_DECISION_SHEET.md) to review the [research traceability matrix](research/STAGE_2_RESEARCH_TRACEABILITY_MATRIX.md), [primary research protocol](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [participant information sheet](research/PARTICIPANT_INFORMATION_SHEET.md), [recruitment invitations](research/RECRUITMENT_INVITATION.md) and [data-handling plan](research/RESEARCH_DATA_HANDLING_PLAN.md). Resolve and record all applicable owner decisions and reconcile participant-facing disclosures before recruitment. Do not recruit or begin fieldwork before approval. Stage 2 remains in progress, Stage 3 remains not started and coding remains unauthorized.

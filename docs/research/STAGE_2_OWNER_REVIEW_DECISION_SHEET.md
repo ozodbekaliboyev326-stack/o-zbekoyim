@@ -1,0 +1,300 @@
+# Stage 2 — Owner Review Decision Sheet
+
+**Document status:** DRAFT
+**Prepared:** 2026-12-19
+**Purpose:** Collect project-owner decisions required before any recruitment or fieldwork
+**Research status:** Stage 2 `IN_PROGRESS`; no participants contacted, interviewed or recorded
+**Eligibility:** Adults aged 18 or older only; this sheet does not authorize research involving minors
+
+## How to use this sheet
+
+Review each item and record a decision, requested edits, or deferral. `OR-01` through `OR-12` are identifiers for this review sheet only; they do not create or change entries in [OPEN_DECISIONS.md](../OPEN_DECISIONS.md).
+
+The options below are for consideration, not approvals or legal advice. Choosing “Defer” means the corresponding activity remains blocked. Do not recruit or collect participant data until all applicable items are decided, the affected documents are aligned and approved, and any required qualified local privacy/legal/safeguarding review has occurred.
+
+For each item, select one response and write any conditions. Leave the approval date blank until the project owner makes the decision.
+
+---
+
+## OR-01 — Approve the research protocol and interview procedure
+
+**Why this is needed:** The protocol governs research scope, adult-only eligibility, sampling, interviewer conduct, consent, note-taking and handling sensitive topics. It must be approved before interviews are planned or started.
+
+**Current state:** [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md) is `DRAFT`. It proposes exploratory one-to-one interviews of approximately 30–45 minutes and an initial planning range of 6–8 adult consumers and 6–8 adult providers. The sample is explicitly not statistically representative. Fieldwork has not started.
+
+| Option | Benefit | Risk or trade-off |
+|---|---|---|
+| Approve the current adult-only protocol, subject to resolving the other decisions in this sheet | Keeps the existing exploratory approach and safeguards intact | The protocol still needs the other approval gates completed; approval alone does not authorize outreach |
+| Approve with written edits | Lets the owner clarify scope, prompts, sampling or interviewer conduct | All related participant-facing materials and procedures must be updated consistently before use |
+| Defer protocol approval | Avoids starting with unresolved requirements | Recruitment, interviews and collection remain blocked |
+
+**Documents affected:** [Primary Research Protocol](STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [Participant Information Sheet](PARTICIPANT_INFORMATION_SHEET.md), [Recruitment Invitation](RECRUITMENT_INVITATION.md), [Data Handling Plan](RESEARCH_DATA_HANDLING_PLAN.md), [Traceability Matrix](STAGE_2_RESEARCH_TRACEABILITY_MATRIX.md).
+
+**Owner response:** ☐ Approve as written ☐ Approve with edits ☐ Defer
+
+**Conditions / requested edits:** ____________________________________________________
+
+**Approval date:** ____________________
+
+## OR-02 — Approve the participant information sheet
+
+**Why this is needed:** Prospective participants need a clear explanation of the study, eligibility, voluntary participation, note-taking, privacy limits, contact route and unresolved withdrawal/deletion process before they decide whether to take part.
+
+**Current state:** [PARTICIPANT_INFORMATION_SHEET.md](PARTICIPANT_INFORMATION_SHEET.md) is `DRAFT`. It states the 18+ rule, approximate duration, no-recording approach and limits on confidentiality. Responsible contact, storage location, access list, retention duration and post-interview withdrawal/deletion process are not yet confirmed.
+
+| Option | Benefit | Risk or trade-off |
+|---|---|---|
+| Approve after the outstanding contact and data-handling decisions are recorded in the sheet | Gives participants a complete, usable explanation | Cannot be completed until OR-06 through OR-10 and relevant handling decisions are made |
+| Approve with wording edits, then reconcile it with the protocol, invitation and data plan | Allows precise, plain-language disclosure | Inconsistent versions could mislead participants if reconciliation is skipped |
+| Defer | Avoids distributing incomplete information | No participant-facing materials or fieldwork may proceed |
+
+**Documents affected:** [Participant Information Sheet](PARTICIPANT_INFORMATION_SHEET.md), [Primary Research Protocol](STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [Recruitment Invitation](RECRUITMENT_INVITATION.md), [Data Handling Plan](RESEARCH_DATA_HANDLING_PLAN.md).
+
+**Owner response:** ☐ Approve as written ☐ Approve with edits ☐ Defer
+
+**Conditions / requested edits:** ____________________________________________________
+
+**Approval date:** ____________________
+
+## OR-03 — Approve voluntary participation and the consent process
+
+**Why this is needed:** The interviewer needs a consistent, understandable process to establish that the adult participant has chosen to take part and agrees to coded note-taking, without implying consent to recording or unrelated data use.
+
+**Current state:** The protocol contains an oral consent script and a coded consent checklist, including confirmation of age 18+, an opportunity for questions and affirmative agreement. The information sheet and invitation describe voluntary participation and the ability to skip questions or stop, but do not fully explain how consent will be obtained or recorded. No consent method has been owner-approved.
+
+| Option | Benefit | Risk or trade-off |
+|---|---|---|
+| Approve the protocol’s verbal explanation and code-only checklist, with the participant materials updated to explain it | Avoids collecting signatures or names and matches the current no-recording plan | Requires a clear, consistently followed checklist and approved handling/retention of that record |
+| Use a written or electronic consent record after qualified privacy/legal review | May provide a more explicit record of agreement | May collect extra identifying data and create additional storage, access, retention and deletion obligations |
+| Defer the consent method | Prevents an unreviewed process from being used | No interviews may start until a method and participant-facing wording are approved |
+
+**Documents affected:** [Primary Research Protocol](STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [Participant Information Sheet](PARTICIPANT_INFORMATION_SHEET.md), [Recruitment Invitation](RECRUITMENT_INVITATION.md), [Data Handling Plan](RESEARCH_DATA_HANDLING_PLAN.md).
+
+**Owner response:** ☐ Approve verbal/code-only process ☐ Request another process ☐ Defer
+
+**Conditions / requested edits:** ____________________________________________________
+
+**Approval date:** ____________________
+
+## OR-04 — Approve the consumer and provider recruitment invitations
+
+**Why this is needed:** Recruitment wording must be neutral, voluntary, adult-only, non-coercive and consistent with the final consent and data-handling terms.
+
+**Current state:** [RECRUITMENT_INVITATION.md](RECRUITMENT_INVITATION.md) contains separate consumer and provider drafts, states that participation is voluntary and that there is no payment, job, customer or other benefit promise, and says interviews will not be recorded. The contact field is an owner-approval placeholder. The invitations do not state a post-interview withdrawal/deletion process because it has not been decided.
+
+| Option | Benefit | Risk or trade-off |
+|---|---|---|
+| Approve both drafts after filling only the owner-approved contact channel and aligning the privacy/withdrawal wording | Preserves separate, audience-appropriate invitations | Must not be distributed until the contact route and final disclosures are approved |
+| Approve one cohort invitation first and defer the other | Allows a narrower, controlled recruitment phase if separately authorized | May bias the research plan or imply one cohort is prioritized without a documented reason |
+| Defer distribution | Avoids premature outreach | No recruitment or participant contact may occur |
+
+**Documents affected:** [Recruitment Invitation](RECRUITMENT_INVITATION.md), [Participant Information Sheet](PARTICIPANT_INFORMATION_SHEET.md), [Primary Research Protocol](STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [Data Handling Plan](RESEARCH_DATA_HANDLING_PLAN.md).
+
+**Owner response:** ☐ Approve both with required edits ☐ Approve one cohort only ☐ Defer
+
+**Conditions / requested edits:** ____________________________________________________
+
+**Approval date:** ____________________
+
+## OR-05 — Appoint the interviewer/researcher and define responsibilities
+
+**Why this is needed:** A named, prepared person must confirm adult eligibility and consent, follow neutral prompts, avoid collecting sensitive details, protect notes and escalate discomfort or incidents.
+
+**Current state:** No interviewer/researcher is named. The protocol describes interviewer conduct, and the data plan assigns proposed minimum roles, but identities, authority, training, confidentiality expectations and escalation responsibility remain `OWNER DECISION REQUIRED`.
+
+| Option | Benefit | Risk or trade-off |
+|---|---|---|
+| The project owner conducts the interviews after reviewing the protocol and safeguards | Clear accountability and direct project context | Requires time and appropriate research/privacy practice; owner status alone does not establish training |
+| Appoint a named internal researcher/interviewer and document their preparation and scope | Can separate interviewing from product decisions and distribute workload | Access and confidentiality must be limited, documented and revoked when no longer needed |
+| Engage a qualified external researcher/interpreter under approved terms | May provide research or language expertise | Adds third-party access, confidentiality, data-location, contract and deletion review needs |
+| Defer appointment | Avoids assigning work without agreement | No interview can be conducted |
+
+**Documents affected:** [Primary Research Protocol](STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [Participant Information Sheet](PARTICIPANT_INFORMATION_SHEET.md), [Data Handling Plan](RESEARCH_DATA_HANDLING_PLAN.md).
+
+**Owner response:** ☐ Owner ☐ Internal researcher ☐ External researcher ☐ Defer
+
+**Name, role, responsibilities and conditions:** __________________________________________
+
+**Approval date:** ____________________
+
+## OR-06 — Approve the official participant contact channel
+
+**Why this is needed:** Participants need a reliable way to ask questions, express interest, raise a concern or request withdrawal. The channel must have a monitored owner and should not solicit sensitive information.
+
+**Current state:** Contact placeholders remain in the participant sheet and both invitations. The data plan does not name a responsible contact or approved channel. No outreach route has been approved.
+
+| Option | Benefit | Risk or trade-off |
+|---|---|---|
+| Use an official project email with a named monitor and restricted access | Separates research contact from personal accounts and is easy to disclose | Mailbox access, retention, forwarding, provider and data location require review |
+| Use an owner-approved project phone or messaging account | May be accessible to participants who prefer messaging | Personal-device exposure, chat backups, contact retention and access controls must be addressed |
+| Use a controlled interest form with minimal fields | Can standardize initial inquiries | A third-party form may collect metadata or store data in an unreviewed location; form fields must avoid sensitive data |
+| Defer channel approval | Avoids unsafe or unmonitored contact | Invitations cannot be distributed and no participant contact may occur |
+
+**Documents affected:** [Participant Information Sheet](PARTICIPANT_INFORMATION_SHEET.md), [Recruitment Invitation](RECRUITMENT_INVITATION.md), [Data Handling Plan](RESEARCH_DATA_HANDLING_PLAN.md), [Primary Research Protocol](STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md).
+
+**Owner response:** ☐ Official email ☐ Project phone/messaging ☐ Controlled form ☐ Defer
+
+**Approved address/number/URL and responsible monitor:** __________________________________
+
+**Approval date:** ____________________
+
+## OR-07 — Select the research-notes storage platform and location
+
+**Why this is needed:** Notes may include personal experiences even when coded. Storage must be approved before any note is created and must support the agreed access, security, backup and deletion rules.
+
+**Current state:** No platform, storage location, data location or configuration has been selected. The protocol prohibits placing raw notes, contact details or consent records in this Git repository, a public issue tracker or an unapproved third-party tool. The data plan explicitly leaves platform selection open; DEC-008 is not changed by this sheet.
+
+| Option | Benefit | Risk or trade-off |
+|---|---|---|
+| Use an organization-managed, access-controlled storage service after reviewing its security, location and terms | Can provide managed access controls and backup features | Vendor, data location, administrator access, backup retention and deletion behavior must be verified |
+| Use an approved, encrypted local or organization-managed device/storage | May reduce reliance on an additional cloud vendor | Device loss, recovery, access management and backup deletion become operational responsibilities |
+| Select another organization-approved platform after a privacy/security review | Allows fit to existing organizational controls | Must assess third-party access, metadata, sub-processors, retention and export/deletion |
+| Defer platform selection | Avoids collecting data into an unreviewed system | No notes or participant data may be collected |
+
+**Documents affected:** [Data Handling Plan](RESEARCH_DATA_HANDLING_PLAN.md), [Primary Research Protocol](STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [Participant Information Sheet](PARTICIPANT_INFORMATION_SHEET.md).
+
+**Owner response:** ☐ Organization-managed service ☐ Approved local storage ☐ Other ☐ Defer
+
+**Platform, storage location, account owner and review conditions:** ___________________________
+
+**Approval date:** ____________________
+
+## OR-08 — Define who may access each data type
+
+**Why this is needed:** Least-privilege access reduces exposure and clarifies who can see coded notes, consent records, scheduling contacts, backups and aggregated findings.
+
+**Current state:** The data plan proposes role separation but lists all people, permissions and access boundaries as `OWNER DECISION REQUIRED`. Research notes and any scheduling contact details are intended to be stored separately. No access list exists.
+
+| Option | Benefit | Risk or trade-off |
+|---|---|---|
+| Named interviewer only accesses raw notes; owner receives reviewed, de-identified themes | Minimizes raw-note exposure | Creates a single point of operational dependency and requires a dependable handover plan |
+| Named interviewer and named analyst access coded notes; separate contact-data custodian handles scheduling details | Supports analysis while separating contact and research data | More users increase exposure; roles, access logs and revocation must be maintained |
+| Give the owner or a small named review group access to coded notes for oversight | Enables direct review of evidence | Broader access may increase re-identification risk, especially for rare roles or sensitive topics |
+| Defer access approval | Avoids undocumented access | No data may be collected until an access list is approved |
+
+**Documents affected:** [Data Handling Plan](RESEARCH_DATA_HANDLING_PLAN.md), [Primary Research Protocol](STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [Participant Information Sheet](PARTICIPANT_INFORMATION_SHEET.md).
+
+**Owner response:** ☐ Interviewer only ☐ Named interviewer and analyst ☐ Small named review group ☐ Defer
+
+**Names/roles, data types, access scope and revocation owner:** ______________________________
+
+**Approval date:** ____________________
+
+## OR-09 — Set a retention period for each data class
+
+**Why this is needed:** Notes, consent checklists, scheduling contacts, analysis extracts and backups may have different purposes and deletion constraints. Participants must not be promised a period that has not been chosen and checked.
+
+**Current state:** No number of days, months or years has been selected for any data class. The data plan explicitly leaves each retention duration open; DEC-024 remains `PROPOSED`. No legal retention conclusion has been made.
+
+| Option | Benefit | Risk or trade-off |
+|---|---|---|
+| Approve a short, fixed period for each data class after the final report or research milestone | Easier to explain and operationalize | A single timing rule may not suit consent records, contacts, notes and backups; duration needs review |
+| Approve separate, purpose-based periods for notes, consent records, scheduling contacts, analysis and backups | Better matches purpose and data minimization | More complex to track; deletion dates and responsibility must be maintained per class |
+| Defer durations until qualified privacy/legal review and platform capabilities are known | Avoids inventing time periods or making unsupported promises | Recruitment and data collection remain blocked |
+
+**Documents affected:** [Data Handling Plan](RESEARCH_DATA_HANDLING_PLAN.md), [Participant Information Sheet](PARTICIPANT_INFORMATION_SHEET.md), [Primary Research Protocol](STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md); related register entry [DEC-024](../OPEN_DECISIONS.md) remains unchanged.
+
+**Owner response:** ☐ Fixed period by class ☐ Different period for each data class ☐ Defer pending review
+
+**Approved periods, trigger dates and reviewer conditions (do not leave unspecified if approving):** ______
+
+**Approval date:** ____________________
+
+## OR-10 — Define post-interview withdrawal and deletion
+
+**Why this is needed:** Participants can skip questions or stop during an interview, but post-interview withdrawal, locating notes, removing analysis copies, handling backups and explaining limits require a clear, consistent process before recruitment.
+
+**Current state:** The protocol says to stop note-taking during an interview and remove notes from working analysis “where practicable”; it requires the post-interview process to be explained consistently in participant materials. The information sheet says the process is not approved and makes no deletion promise. The data plan leaves the withdrawal window/channel, deletion scope, backup handling and responsible person open. The invitations say a participant may stop at any time but do not describe post-interview withdrawal. DEC-024 remains `PROPOSED`.
+
+| Option | Benefit | Risk or trade-off |
+|---|---|---|
+| Allow withdrawal until a defined analysis cutoff, then explain what can and cannot be removed | Gives a clear operational window | A cutoff and any limits must be justified, approved and disclosed before recruitment; backups may persist |
+| Allow requests after analysis with a documented, case-by-case process | May offer flexibility | Harder to locate de-identified or aggregated data; cannot promise removal from every derivative or backup without confirming capability |
+| Defer the withdrawal/deletion terms until platform, retention and qualified review are complete | Avoids promising an unverified outcome | No recruitment, interviews or data collection may start |
+
+**Documents affected:** [Primary Research Protocol](STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [Participant Information Sheet](PARTICIPANT_INFORMATION_SHEET.md), [Recruitment Invitation](RECRUITMENT_INVITATION.md), [Data Handling Plan](RESEARCH_DATA_HANDLING_PLAN.md).
+
+**Owner response:** ☐ Approve a defined withdrawal window ☐ Approve another documented process ☐ Defer
+
+**Window, contact route, data covered, backup treatment and limits to disclose:** ___________________
+
+**Approval date:** ____________________
+
+## OR-11 — Approve backup and minimum security controls
+
+**Why this is needed:** Backups, exports and temporary copies can retain data after a primary file is deleted. The owner must approve the controls and ensure that the selected platform can implement them.
+
+**Current state:** The data plan proposes restricted storage, least privilege and protection in transit/at rest where supported, but no platform, backup policy, encryption configuration, recovery access or backup deletion interval has been verified or approved. It does not claim that any current storage is secure.
+
+| Option | Benefit | Risk or trade-off |
+|---|---|---|
+| Use the selected platform’s managed backup and security controls after verifying settings and deletion behavior | Can reduce manual backup work | Vendor copies, recovery windows and deletion propagation may not match the research retention choice |
+| Use a controlled, encrypted backup administered by a named person | Provides explicit operational ownership | Adds handling steps, key management, access risk and a separate deletion schedule |
+| Do not create a separate backup for this small exploratory dataset | Avoids extra copies and simplifies deletion | Increases risk of permanent loss if the primary storage fails; acceptability requires owner review |
+| Defer backup/security approval | Avoids assuming a control exists | No research data may be stored until controls are approved |
+
+**Documents affected:** [Data Handling Plan](RESEARCH_DATA_HANDLING_PLAN.md), [Primary Research Protocol](STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [Participant Information Sheet](PARTICIPANT_INFORMATION_SHEET.md).
+
+**Owner response:** ☐ Verified managed backup ☐ Controlled encrypted backup ☐ No separate backup ☐ Defer
+
+**Controls, accountable person, recovery access and deletion schedule:** ________________________
+
+**Approval date:** ____________________
+
+## OR-12 — Assign incident and erroneous-data response responsibility
+
+**Why this is needed:** The team needs an accountable person and route for a lost device, unauthorized access, mistaken disclosure, accidental collection of sensitive data or a participant’s information being sent to the wrong place.
+
+**Current state:** The data plan proposes pausing collection/sharing, restricting access and escalating to an incident lead and project owner, but no incident lead, contact route, decision authority or qualified reviewer is named. No reporting deadline or legal notification obligation has been established.
+
+| Option | Benefit | Risk or trade-off |
+|---|---|---|
+| Name the project owner as incident lead and define an alternate | Clear accountability and direct escalation | Owner availability and suitable privacy/security capability must be considered |
+| Name a trained privacy/security lead with the owner as decision-maker | Provides focused operational response | Requires an available, trusted person with access only as necessary |
+| Use an approved organizational incident-response contact, with an internal owner liaison | Can leverage established procedures | Must confirm that the procedure covers this research data and that contacts are available |
+| Defer assignment and do not start fieldwork | Avoids operating without an escalation path | Research remains blocked |
+
+**Documents affected:** [Data Handling Plan](RESEARCH_DATA_HANDLING_PLAN.md), [Primary Research Protocol](STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [Participant Information Sheet](PARTICIPANT_INFORMATION_SHEET.md), [Recruitment Invitation](RECRUITMENT_INVITATION.md).
+
+**Owner response:** ☐ Project owner ☐ Named privacy/security lead ☐ Existing organizational response route ☐ Defer
+
+**Incident lead, alternate, escalation channel and qualified reviewer:** ________________________
+
+**Approval date:** ____________________
+
+---
+
+## Cross-document consistency review
+
+The comparison below records alignment gaps, not owner decisions. No gap is resolved by this sheet. No direct contradiction was identified in the four drafts on adult-only eligibility or the no-audio/video-recording default.
+
+| Topic | Protocol | Participant Information Sheet | Recruitment Invitation | Data Handling Plan | Finding and required owner action |
+|---|---|---|---|---|---|
+| Age eligibility | Adults 18+ only; stop if age is under 18, uncertain or cannot be confirmed | Adults 18+ only; under-18 or uncertain-age people are excluded | Both variants say 18+ | Scope is adult-only | **Aligned.** Keep the same threshold and stop rule in all materials. Do not recruit minors. |
+| Voluntary participation and consent | Oral script and affirmative, code-only consent checklist; skip/stop rights explained | Explains voluntary participation and skip/stop rights, but not the exact consent-recording procedure | Explains voluntary participation and skip/stop rights; no consent capture procedure | Lists a coded consent record, but method and access/retention details remain open | **Alignment gap.** Decide OR-03, then make the participant sheet, invitations and data plan describe the same consent steps and record. |
+| Audio/video recording | No recording planned; any later change needs separate approval and revised consent | States no audio/video recording and no automatic transcription | Both variants state no recording | Audio/video, transcription and participant files are excluded | **Aligned.** Any proposed change requires a new owner-approved process and prior consent; the current sheet does not authorize it. |
+| Withdrawal during and after interview | During interview: stop and remove notes from working analysis where practicable; post-interview process must be defined | Post-interview process is explicitly unapproved; no deletion promise | Says participant may stop at any time, but gives no post-interview withdrawal/deletion route | Withdrawal window, deletion scope, backup handling and responsible person are undecided | **Material disclosure gap, not a confirmed contradiction.** Decide OR-10 and align all four documents before any invitation is sent. Clarify that stopping during the interview and withdrawing after it are different processes. |
+| Privacy, confidentiality and data minimization | Coded notes, no direct identifiers, no sensitive histories, restricted approved storage; no absolute promise | Describes coded notes and limits to confidentiality; storage, access list and retention remain unknown | Asks recipients not to send personal/sensitive data, but does not describe coded notes, access limits or retention | Describes minimum data and proposed controls; platform and people with access remain undecided | **Disclosure gap.** Decide OR-07 through OR-09 and make the invitation and information sheet accurately explain what is collected, who can access it and the limits. Do not claim a control before verifying it. |
+| Storage, retention and deletion | No storage platform or retention period selected; collection is blocked until controls are approved | States platform, access and duration are unknown; makes no deletion-time promise | Does not state storage, retention or deletion terms | Explicit `OWNER DECISION REQUIRED` for platform, retention, deletion and backup copies | **Aligned as unresolved, but fieldwork-blocking.** Decide OR-07 through OR-11 before collecting any participant data. Do not invent a duration or promise complete deletion from backups. |
+| Contact and responsible people | Requires owner approval before outreach; no named researcher or channel | Owner-decision placeholders for responsible person and contact method | Both variants have unfilled owner-approved contact placeholders | Researcher, contact handler, storage administrator and incident lead are unassigned | **Aligned as unresolved.** Decide OR-05, OR-06, OR-08 and OR-12; fill only approved, monitored details before distributing anything. |
+| Accidental sensitive-data collection or incident | Interviewer is told to redirect and omit volunteered sensitive details; no named escalation role | Says interviewer should redirect and not record sensitive details | Warns not to send personal or sensitive information; no incident route | Proposes pause/restrict/escalate steps, but owner, incident lead and external notification decisions are open | **Responsibility gap.** Decide OR-05 and OR-12. Approve an operational response and qualified-review path; this sheet makes no legal notification conclusion. |
+
+### Summary of review findings
+
+- **Direct contradictions found:** None in the four current drafts for age eligibility or recording. The drafts consistently describe an adult-only, no-recording exploratory study.
+- **Alignment gaps to resolve:** Consent capture is not described equally in participant-facing documents; post-interview withdrawal/deletion is undecided and absent from the invitations; the invitation gives less detail about coded notes, access and retention; responsible people and contact routes are unassigned.
+- **Hard blockers:** Protocol/material approval; consent and withdrawal wording; named interviewer and official contact route; approved storage and access; retention/deletion including backups; incident lead and escalation path; any required qualified privacy/legal/safeguarding review.
+- **No fieldwork:** Until the blockers are resolved, do not recruit, contact participants, interview, survey, collect notes or include anyone under 18.
+
+## Approval record and project gate
+
+This sheet is a decision aid, not evidence that any item has been approved. The owner’s choices must be recorded here and the affected drafts updated before use.
+
+| Gate | Owner decision | Date |
+|---|---|---|
+| All applicable OR-01–OR-12 items resolved or explicitly deferred with fieldwork still blocked | ______________________________ | ____________________ |
+| Affected participant-facing and data-handling documents reconciled and approved | ______________________________ | ____________________ |
+| Qualified local privacy/legal/safeguarding review completed where required | ______________________________ | ____________________ |
+| Authorization to begin any recruitment or fieldwork | ______________________________ | ____________________ |
+
+Stage 2 remains `IN_PROGRESS`; Stage 3 remains `NOT_STARTED`; coding remains unauthorized. No status in [OPEN_DECISIONS.md](../OPEN_DECISIONS.md) is changed by completing this sheet.
