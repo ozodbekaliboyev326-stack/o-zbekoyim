@@ -44,6 +44,28 @@
 - Obtain project-owner acceptance of Stage 0.
 - Stage 1 product strategy may begin only after that acceptance.
 
+### Permanent advisor instruction reconciliation
+
+**Current phase:** Phase I - Pre-development
+**Current stage:** Stage 0 - Repository and Documentation Governance
+**Coding authorized:** No
+
+**Completed:**
+- Verified the clean Git working tree and recent governance commits.
+- Compared `ASSISENT.md`, `AGENTS.md`, `.github/copilot-instructions.md`, roadmap, status and decision register.
+- Added cross-references between the permanent advisor, universal agent and GitHub Copilot instructions.
+- Marked the legacy master-context backend open question as superseded by the approved Django direction.
+- Confirmed no application source or implementation command exists.
+
+**Open issues:**
+- Explicit project-owner acceptance of Stage 0.
+- MVP category, launch market and transaction scope.
+- Frontend, database, hosting and legal decisions.
+
+**Next authorized task:**
+- Obtain Stage 0 acceptance.
+- Do not begin Stage 1 or Django development until authorized.
+
 ## Cross-model handover protocol
 
 The next AI model must:

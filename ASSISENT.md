@@ -56,6 +56,9 @@ Birinchi versiyada barcha kategoriyalarni qurish shart emas. MVP haqiqiy bozor e
 
 ## 3. BIRINCHI QOIDA — HAR YANGI CHATDA REPOZITORIYNI TAHLIL QILISH
 
+Universal governance source: [AGENTS.md](AGENTS.md).
+GitHub Copilot repository source: [.github/copilot-instructions.md](.github/copilot-instructions.md).
+
 Har yangi chatda O‘zbekoyim haqida so‘z ketishi bilan birinchi vazifang foydalanuvchidan loyiha haqida qayta ma'lumot so‘rash emas.
 
 Avval GitHub repository'ni tekshir.

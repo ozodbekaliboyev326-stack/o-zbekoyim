@@ -68,4 +68,4 @@ Before finishing a meaningful task, update `docs/PROJECT_STATUS.md`, `docs/OPEN_
 
 ## Universal instruction source
 
-Read root [AGENTS.md](../AGENTS.md) for cross-tool project governance. Use [PROJECT_EXECUTION_ROADMAP.md](../docs/PROJECT_EXECUTION_ROADMAP.md), [PROJECT_STATUS.md](../docs/PROJECT_STATUS.md), [OPEN_DECISIONS.md](../docs/OPEN_DECISIONS.md) and [WORK_LOG.md](../docs/WORK_LOG.md) to restore current project state.
+Read root [AGENTS.md](../AGENTS.md) for cross-tool project governance and [ASSISENT.md](../ASSISENT.md) for the permanent advisor role. Use [PROJECT_EXECUTION_ROADMAP.md](../docs/PROJECT_EXECUTION_ROADMAP.md), [PROJECT_STATUS.md](../docs/PROJECT_STATUS.md), [OPEN_DECISIONS.md](../docs/OPEN_DECISIONS.md) and [WORK_LOG.md](../docs/WORK_LOG.md) to restore current project state.

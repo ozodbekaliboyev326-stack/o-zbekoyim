@@ -31,6 +31,7 @@
 - Security, privacy, verification and monetization reviews.
 - Pre-development audit and open-decision inventory.
 - Cross-model governance files for this session.
+- Permanent assistant instructions and cross-instruction references reconciled.
 
 ## In progress
 
@@ -59,7 +60,7 @@
 
 ## Last completed task
 
-Created pre-development architecture audit documentation and began persistent governance.
+Established permanent advisor governance, reconciled ASSISENT/AGENTS/Copilot instructions and verified the repository state.
 
 ## Current unfinished task
 
@@ -67,7 +68,7 @@ Stage 1 has not started. The next action requires authorization to perform produ
 
 ## Exact files changed by the preceding audit
 
-The audit created 11 documents under `docs/audit/`. Governance work changed `.github/copilot-instructions.md` and added `docs/PROJECT_EXECUTION_ROADMAP.md`, `docs/PROJECT_STATUS.md`, `docs/OPEN_DECISIONS.md` and `docs/WORK_LOG.md`. Related audit and readiness documents were reconciled to Django.
+The audit created 11 documents under `docs/audit/`. Governance work added `AGENTS.md` and `ASSISENT.md`, updated Copilot instructions, and maintained the roadmap, status, decisions and work log.
 
 ## Decisions made
 

@@ -2289,7 +2289,7 @@ The following decisions are NOT FINAL:
 - Logo and visual identity.
 - Final technology stack.
 - Exact frontend framework.
-- Exact backend framework.
+- Exact backend framework — superseded: Django is mandatory by the project-owner permanent instructions.
 - Hosting provider.
 - Final database schema.
 - Payment providers.

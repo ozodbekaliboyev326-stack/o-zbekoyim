@@ -23,6 +23,7 @@
 | Highest product context | [PROJECT_MASTER_CONTEXT.md](../PROJECT_MASTER_CONTEXT.md) | Canonical vision, requirements, architecture context and open questions |
 | Repository behavior | [.github/copilot-instructions.md](../../.github/copilot-instructions.md) | Mandatory implementation behavior |
 | Universal AI behavior | [AGENTS.md](../../AGENTS.md) | Cross-tool governance and pre-task workflow |
+| Permanent assistant behavior | [ASSISENT.md](../../ASSISENT.md) | Project-advisor role, prioritization and handover |
 | Active roadmap | [PROJECT_EXECUTION_ROADMAP.md](../PROJECT_EXECUTION_ROADMAP.md) | Stage sequence and completion gates |
 | Active status | [PROJECT_STATUS.md](../PROJECT_STATUS.md) | Current repository state |
 | Active decisions | [OPEN_DECISIONS.md](../OPEN_DECISIONS.md) | Current approval state |

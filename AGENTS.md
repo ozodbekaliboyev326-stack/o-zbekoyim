@@ -22,6 +22,7 @@ O‘zbekoyim is a women-centered, multi-domain ecosystem, not a beauty-only mark
 6. `docs/WORK_LOG.md` - completed work and cross-model handover.
 7. Relevant specifications, audit documents and approved ADRs.
 8. `.github/copilot-instructions.md` - repository-specific GitHub Copilot behavior.
+9. `ASSISENT.md` - permanent assistant role and project handover behavior.
 
 Historical documents may retain analysis, but must be marked superseded or proposed when they conflict with active documents.
 
@@ -93,6 +94,7 @@ Record current phase/stage, completed work, unfinished work, changed files, deci
 ## Repository automation compatibility
 
 - GitHub Copilot reads `.github/copilot-instructions.md` and repository instructions.
+- `ASSISENT.md` is the permanent project-advisor instruction record.
 - This root `AGENTS.md` provides universal instructions for agent systems that support it.
 - No repository instruction file guarantees loading in every external AI model or tool.
 - Always verify instructions from the repository before changing files.
