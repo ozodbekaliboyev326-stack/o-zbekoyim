@@ -6,9 +6,9 @@
 
 ## Executive assessment
 
-The project has a strong, coherent product-vision document and a clear ecosystem strategy. It is not yet a technical implementation. The repository contains only the master context and contributor instructions, with no application source, package manifest, migrations or test suite.
+The project has a strong, coherent product-vision document and a clear ecosystem strategy. It is not yet a technical implementation. The repository now contains the master context, governance files, readiness documents and pre-development audit documents, but no application source, package manifest, migrations or test suite.
 
-The product should move to a narrow, validated MVP rather than attempt to implement all twelve categories. The recommended foundation is a modular monolith with PostgreSQL, a PWA-first TypeScript frontend and server-side authorization, but those are recommendations that still require a technology decision record.
+The product should move to a narrow, validated MVP rather than attempt to implement all twelve categories. Django is the approved backend direction. PostgreSQL, the frontend, hosting and provider choices remain subject to decision records.
 
 ## Established understanding
 
@@ -95,7 +95,7 @@ The timelines are planning assumptions, not commitments.
 ## Open decisions requiring stakeholder approval
 
 1. Final brand and visual identity.
-2. Final frontend/backend framework.
+2. Final frontend framework, database confirmation and hosting provider.
 3. Hosting, database and object-storage provider.
 4. Initial payment and SMS providers.
 5. MVP categories and launch city.
@@ -110,16 +110,16 @@ No value has been invented for these decisions in this documentation set.
 
 ## Documentation added
 
-- [Repository structure and stack](/D:/o'zbekoyim/docs/repository/REPOSITORY_STRUCTURE_AND_STACK.md)
-- [Product requirements](/D:/o'zbekoyim/docs/product/PRODUCT_REQUIREMENTS.md)
-- [Complete feature map](/D:/o'zbekoyim/docs/product/COMPLETE_FEATURE_MAP.md)
-- [Category architecture](/D:/o'zbekoyim/docs/product/CATEGORY_ARCHITECTURE.md)
-- [Users, roles and journeys](/D:/o'zbekoyim/docs/product/USERS_ROLES_AND_JOURNEYS.md)
-- [Database design](/D:/o'zbekoyim/docs/architecture/DATABASE_DESIGN.md)
-- [System and API architecture](/D:/o'zbekoyim/docs/architecture/SYSTEM_AND_API_ARCHITECTURE.md)
-- [UI/UX sitemap](/D:/o'zbekoyim/docs/design/SITEMAP.md)
-- [Security, privacy and verification](/D:/o'zbekoyim/docs/security/SECURITY_PRIVACY_AND_VERIFICATION.md)
-- [MVP and readiness](/D:/o'zbekoyim/docs/roadmap/MVP_AND_READINESS.md)
+- [Repository structure and stack](repository/REPOSITORY_STRUCTURE_AND_STACK.md)
+- [Product requirements](product/PRODUCT_REQUIREMENTS.md)
+- [Complete feature map](product/COMPLETE_FEATURE_MAP.md)
+- [Category architecture](product/CATEGORY_ARCHITECTURE.md)
+- [Users, roles and journeys](product/USERS_ROLES_AND_JOURNEYS.md)
+- [Database design](architecture/DATABASE_DESIGN.md)
+- [System and API architecture](architecture/SYSTEM_AND_API_ARCHITECTURE.md)
+- [UI/UX sitemap](design/SITEMAP.md)
+- [Security, privacy and verification](security/SECURITY_PRIVACY_AND_VERIFICATION.md)
+- [MVP and readiness](roadmap/MVP_AND_READINESS.md)
 
 ## Recommended next implementation milestone
 

@@ -1773,6 +1773,8 @@ For date and time values, persist timezone-aware timestamps and preserve relevan
 
 # 14. TECHNICAL ARCHITECTURE
 
+> **Current governance supersession:** Django is the mandatory backend direction by the project-owner master instructions. The legacy “TypeScript-compatible backend” wording below is historical and is retained only as original context. PostgreSQL, frontend, API style and provider choices remain subject to approved decisions.
+
 Recommended initial architecture:
 
 **Frontend:**

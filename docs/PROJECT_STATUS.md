@@ -7,7 +7,7 @@
 **Coding authorized:** No
 **Current phase:** Phase I - Pre-development
 **Current stage:** Stage 0 - Repository and Documentation Governance
-**Stage status:** COMPLETED
+**Stage status:** IN_PROGRESS - owner acceptance pending
 **Next stage:** Stage 1 - Product Strategy
 **Next stage status:** NOT_STARTED
 
@@ -34,7 +34,8 @@
 
 ## In progress
 
-- None. Stage 1 is not started.
+- Stage 0 awaits explicit project-owner acceptance.
+- Stage 1 is not started.
 
 ## Blockers
 
@@ -54,6 +55,7 @@
 - [x] Work log and handover protocol verified.
 - [x] Governance links and status labels verified.
 - [x] Conflicting Node/TypeScript backend implications corrected.
+- [ ] Project-owner acceptance of Stage 0 completion.
 
 ## Last completed task
 

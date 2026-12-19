@@ -10,13 +10,25 @@ The repository currently contains:
 
 ```text
 .
+|-- AGENTS.md
 |-- .github/
 |   `-- copilot-instructions.md
 `-- docs/
-    `-- PROJECT_MASTER_CONTEXT.md
+    |-- PROJECT_MASTER_CONTEXT.md
+    |-- PROJECT_EXECUTION_ROADMAP.md
+    |-- PROJECT_STATUS.md
+    |-- OPEN_DECISIONS.md
+    |-- WORK_LOG.md
+    |-- architecture/
+    |-- audit/
+    |-- design/
+    |-- product/
+    |-- repository/
+    |-- roadmap/
+    `-- security/
 ```
 
-No `README`, `src`, application framework, package manifest, test suite, database migration directory, infrastructure configuration or CI/CD workflow is present in the inspected repository snapshot.
+No `README`, `src`, application framework, package manifest, test suite, database migration directory, infrastructure configuration or CI/CD workflow is present in the inspected repository snapshot. The documentation inventory is broader than the original master-context-only snapshot.
 
 ## Existing documentation
 
@@ -62,9 +74,9 @@ This repository instruction summarizes the mandatory development behavior: prese
 The master context identifies candidates rather than approved decisions. The repository cannot justify a final stack commitment yet. A conventional initial implementation, subject to a product and infrastructure decision record, would be:
 
 - **Frontend:** React/Next.js or a comparable TypeScript framework.
-- **Backend:** A TypeScript modular monolith with REST as the initial API style.
+- **Backend:** Django modular monolith. This direction is mandatory by the project-owner master instruction.
 - **Database:** PostgreSQL.
-- **Migrations:** A framework selected with the backend implementation.
+- **Migrations:** Django migrations.
 - **Object storage:** S3-compatible provider or an approved local provider.
 - **Search:** PostgreSQL full-text search and indexes for MVP, with a dedicated search engine deferred until justified.
 - **Authentication:** Phone/OTP plus secure server-managed sessions or a supported identity provider.

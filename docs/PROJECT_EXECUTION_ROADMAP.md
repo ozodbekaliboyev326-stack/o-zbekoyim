@@ -3,7 +3,7 @@
 **Document status:** IN_REVIEW
 **Current phase:** Phase I - Pre-development
 **Current stage:** Stage 0 - Repository and Documentation Governance
-**Stage status:** COMPLETED
+**Stage status:** IN_PROGRESS - owner acceptance pending
 **Next stage:** Stage 1 - Product Strategy
 **Next stage status:** NOT_STARTED
 **Coding authorized:** No
@@ -17,7 +17,7 @@ The repository is the persistent source of truth. The master context remains the
 
 | Stage | Name | Status | Required evidence |
 |---|---|---|---|
-| 0 | Repository and Documentation Governance | COMPLETED | Repository inventory, document hierarchy, status, decisions, work log and handover |
+| 0 | Repository and Documentation Governance | IN_PROGRESS - owner acceptance pending | Repository inventory, document hierarchy, status, decisions, work log and handover |
 | 1 | Product Strategy | NOT_STARTED | Approved vision, personas, segments and measurable outcomes |
 | 2 | Market and Competitor Research | NOT_STARTED | Evidence-based market and provider findings |
 | 3 | MVP Definition | NOT_STARTED | Approved MVP category, market, journeys, P0/P1/P2 scope and exclusions |
@@ -39,7 +39,7 @@ The repository is the persistent source of truth. The master context remains the
 - [x] Existing implementation absence verified.
 - [x] Open decisions consolidated.
 - [x] Governance documents verified for links and status.
-- [x] Stage 0 completion reported to the project owner in the task response.
+- [ ] Stage 0 completion acceptance by the project owner.
 
 Stage 0 is complete only after the checklist and cross-document verification are finished.
 
@@ -79,4 +79,4 @@ No stage may be marked complete from documentation alone. Completion requires:
 
 ## Next authorized task
 
-Complete Stage 0 verification and then proceed to Stage 1 product strategy work only if explicitly authorized within Phase I.
+Obtain project-owner acceptance of Stage 0. Only after that acceptance may Stage 1 product strategy begin.

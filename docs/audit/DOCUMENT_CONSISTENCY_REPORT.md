@@ -22,6 +22,10 @@
 |---|---|---|
 | Highest product context | [PROJECT_MASTER_CONTEXT.md](../PROJECT_MASTER_CONTEXT.md) | Canonical vision, requirements, architecture context and open questions |
 | Repository behavior | [.github/copilot-instructions.md](../../.github/copilot-instructions.md) | Mandatory implementation behavior |
+| Universal AI behavior | [AGENTS.md](../../AGENTS.md) | Cross-tool governance and pre-task workflow |
+| Active roadmap | [PROJECT_EXECUTION_ROADMAP.md](../PROJECT_EXECUTION_ROADMAP.md) | Stage sequence and completion gates |
+| Active status | [PROJECT_STATUS.md](../PROJECT_STATUS.md) | Current repository state |
+| Active decisions | [OPEN_DECISIONS.md](../OPEN_DECISIONS.md) | Current approval state |
 | Consolidated status | [PROJECT_READINESS_REPORT.md](../PROJECT_READINESS_REPORT.md) | Current-state summary |
 | Supporting analysis | Documents under `docs/product`, `docs/architecture`, `docs/design`, `docs/security`, `docs/roadmap` | Proposed analysis and design proposals |
 | Audit findings | `docs/audit` | Independent review of existing documents |
@@ -77,3 +81,18 @@ No broken file references were found in the inspected repository. Several recomm
 - Data classification and retention schedule.
 - Deployment and disaster recovery plan.
 - Test strategy and quality gates.
+
+## Governance corrections completed
+
+| Finding | Resolution |
+|---|---|
+| Universal AI instructions were absent | Added root `AGENTS.md` |
+| Django and TypeScript backend references conflicted | Django is mandatory; superseded Node/TypeScript proposals are explicitly historical |
+| Repository readiness described an incomplete inventory | Updated readiness and repository-stack documents to list governance and audit inventory |
+| Two active decision registers existed | `docs/OPEN_DECISIONS.md` is the active register; audit register is marked historical |
+| Stage 0 could be mistaken for approved completion | Status changed to in-progress with owner acceptance pending |
+| Relative documentation links were not all consistent | Repository Markdown file links were verified; no broken file links remain |
+
+## Remaining stage gate
+
+Stage 0 can move to `COMPLETED` only after the project owner explicitly accepts the repository inventory, governance documents and verification evidence.

@@ -39,11 +39,11 @@
 
 | Option | Advantages | Disadvantages | Operational complexity | Assessment |
 |---|---|---|---|---|
-| Prisma or comparable ORM | Type safety and migrations | Tooling/runtime constraints | Medium | Candidate |
-| Drizzle or comparable SQL-first tool | SQL control and type safety | Schema/migration conventions to establish | Medium | Candidate |
-| Knex/native SQL | Maximum SQL control | More manual type and migration work | Medium-high | Alternative |
+| Django ORM | Native migrations, relations and transaction support | Django-specific conventions | Low-medium | **Recommended candidate** |
+| Django ORM with SQL escape hatches | Supports advanced SQL where needed | Requires review of portability and migration state | Low-medium | Alternative |
+| Raw SQL | Maximum database control | Loses normal ORM maintainability and migration integration | Medium-high | Restricted alternative |
 
-**Status:** Deferred until backend framework and repository conventions are approved.
+**Status:** Django ORM is the recommended direction; final data-access conventions require a Django architecture ADR.
 
 ## Authentication
 

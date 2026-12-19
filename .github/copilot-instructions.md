@@ -65,3 +65,7 @@ Persistent state is maintained in:
 ## Cross-model handover
 
 Before finishing a meaningful task, update `docs/PROJECT_STATUS.md`, `docs/OPEN_DECISIONS.md` and `docs/WORK_LOG.md` when relevant. Include the current stage, completed work, unfinished work, decisions, blockers, changed files and next authorized task.
+
+## Universal instruction source
+
+Read root [AGENTS.md](../AGENTS.md) for cross-tool project governance. Use [PROJECT_EXECUTION_ROADMAP.md](../docs/PROJECT_EXECUTION_ROADMAP.md), [PROJECT_STATUS.md](../docs/PROJECT_STATUS.md), [OPEN_DECISIONS.md](../docs/OPEN_DECISIONS.md) and [WORK_LOG.md](../docs/WORK_LOG.md) to restore current project state.

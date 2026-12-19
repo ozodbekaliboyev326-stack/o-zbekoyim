@@ -1,6 +1,10 @@
 # Open Decisions Register
 
 **Status:** Product-owner approval required
+**Authority status:** HISTORICAL/AUDIT REGISTER
+**Active register:** [docs/OPEN_DECISIONS.md](../OPEN_DECISIONS.md)
+
+Use [docs/OPEN_DECISIONS.md](../OPEN_DECISIONS.md) for the current active decision state. This historical register retains the detailed audit context and must not be used to infer approval.
 **Approval status meanings:** Not decided, In analysis, Recommended, Approved
 
 | ID | Topic | Why it matters | Options | Advantages/disadvantages | Recommended option | Dependencies | Risk of delay | Approval |

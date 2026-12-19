@@ -63,7 +63,7 @@ The project is **not ready for feature development** until a small number of pro
 - Minor safeguarding, consent and transaction restrictions.
 - Final KPI and North Star Metric calculation.
 
-See [OPEN_DECISIONS_REGISTER.md](OPEN_DECISIONS_REGISTER.md).
+See the active [OPEN_DECISIONS.md](../OPEN_DECISIONS.md). The historical audit register is [OPEN_DECISIONS_REGISTER.md](OPEN_DECISIONS_REGISTER.md).
 
 ## Recommended next action
 
