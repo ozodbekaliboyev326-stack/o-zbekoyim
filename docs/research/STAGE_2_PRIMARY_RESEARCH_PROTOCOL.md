@@ -92,6 +92,7 @@ No recording is planned. Any future request to record requires separate owner ap
 - Keep scheduling details, if unavoidable, separate from research notes and delete them according to the pre-approved handling plan. Do not promise a retention period until one has been approved.
 - Define who may access notes, where they are stored, how withdrawal is handled and when notes are deleted before recruitment begins. If these controls are not ready, defer data collection.
 - Before any recruitment or fieldwork, the project owner must approve the data-class access matrix and its role scopes. Until that approval and the related controls are in place, do not begin fieldwork or collect participant data.
+- Before recruitment or fieldwork, the project owner must also approve a retention trigger and period for every data class, the withdrawal/deletion process, backup expiry/limitations and participant-facing wording. The OR-09 ranges in the owner decision sheet are examples only; complete any required qualified local review first.
 - Report aggregated themes and participant codes. Remove or generalize details that could identify a participant, provider, organization or third party.
 
 The project’s data-retention decision remains open; this protocol does not establish a retention period or change [DEC-024](../OPEN_DECISIONS.md). No participant data has been collected.
@@ -258,7 +259,7 @@ Do not recruit or collect research data until each applicable item is reviewed a
 - [ ] Neutral participant invitation and non-coercive recruitment route.
 - [ ] Consent wording and the withdrawal/deletion explanation.
 - [ ] Interviewer, language support and escalation arrangements.
-- [ ] Approved restricted storage, access list and retention/deletion schedule.
+- [ ] Owner-approved restricted storage, access matrix, per-data-class retention triggers/periods, deletion and backup schedule.
 - [ ] Any proposed incentive or reimbursement.
 - [ ] Any proposed change to the no-recording default.
 - [ ] Qualified privacy/legal/safeguarding review where required, especially before sensitive-domain or minor-facing research.

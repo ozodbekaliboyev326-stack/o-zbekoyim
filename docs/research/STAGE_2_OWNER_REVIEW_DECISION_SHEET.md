@@ -226,6 +226,48 @@ The roles below are conditional and unnamed. Coded information is not automatica
 
 **Current state:** No number of days, months or years has been selected for any data class. The data plan explicitly leaves each retention duration open; DEC-024 remains `PROPOSED`. No legal retention conclusion has been made.
 
+**Illustrative time ranges below are options for owner review only, not a legal recommendation or an approved schedule.** Each period would start from the proposed trigger shown and must be replaced with an owner-approved trigger and duration after any required qualified local review.
+
+#### Coded research notes
+
+- **Purpose and trigger:** Support analysis, interpretation and audit of findings. Candidate trigger: analysis close or final report approval; the owner must select one.
+- **Short / medium / long examples:** Up to 3 months / 6–12 months / 24 months or longer after the selected trigger.
+- **Deletion and role:** Delete working notes, versions, exports and temporary copies under an approved procedure. A designated researcher/custodian could perform and record deletion; no person is assigned. Backup expiry is a separate OR-11/platform dependency.
+- **Participant explanation:** Explain the approved period, trigger, coded-note handling and any limits on removing material already incorporated into analysis. Do not promise deletion from backups until verified.
+- **Qualified local review:** Confirm applicable requirements for research notes, coded data, any sensitive information, data location and participant rights; no compliance conclusion is made here.
+
+#### Consent records (only if an approved process creates them)
+
+- **Purpose and trigger:** Evidence that the approved consent process was followed. Candidate trigger: last interview or formal study close; the owner must select and define it.
+- **Short / medium / long examples:** 90 days / 1 year / 5 years after the selected trigger. These are comparison examples only; the 5-year option must not be used without qualified local review establishing a valid need and safeguards.
+- **Deletion and role:** Delete only the minimum approved record fields from primary storage, versions, exports and temporary copies. A designated custodian could execute/record deletion; backup expiry and any legal hold need separate review. No consent record may be created before OR-03 terms are approved.
+- **Participant explanation:** State whether a record is created, what it contains, who can access it, the approved retention trigger/period and any deletion limits before consent.
+- **Qualified local review:** Required before selecting a duration, especially if a legal or accountability requirement is proposed. This analysis does not assert such a requirement exists.
+
+#### Participant contact and scheduling data
+
+- **Purpose and trigger:** Arrange an interview and handle only approved follow-up or withdrawal requests. Candidate trigger: the last necessary contact or end of the owner-approved withdrawal window, whichever the owner selects.
+- **Short / medium / long examples:** Within 7 days / 30 days / 90 days after the selected trigger. Avoid collecting the data if no approved need exists.
+- **Deletion and role:** The approved channel monitor could delete the contact record and local/export copies; a custodian could verify completion. Keep contact data separate from notes. Backups and channel-provider copies may persist until their verified expiry.
+- **Participant explanation:** Identify the purpose, channel, deletion trigger/period, and any provider or backup limitation before requesting contact details.
+- **Qualified local review:** Review collection necessity, contact-channel/provider terms, location/transfers, participant rights and any applicable notice or deletion requirements.
+
+#### Analysis extracts and aggregated findings
+
+- **Purpose and trigger:** Retain only what is needed to validate the analysis and report results. Candidate trigger: final report approval or study close; the owner must select one. Coded extracts may remain linkable and should not be treated as anonymous.
+- **Short / medium / long examples:** 3 months / 12 months / 24 months or longer after the selected trigger. Consider a separate shorter period for coded extracts and a distinct rule for disclosure-reviewed, non-identifying aggregates.
+- **Deletion and role:** A designated analyst/researcher could remove coded extracts and working files; the authorized reviewer could confirm that retained aggregates meet the approved disclosure-risk standard. Roles are not assigned. Include exports and temporary copies; backup expiry remains separate.
+- **Participant explanation:** Explain the intended use and retention of analysis material, distinguishing coded extracts from aggregated outputs; do not promise anonymity solely because names are removed.
+- **Qualified local review:** Review re-identification risk, especially for small groups, rare roles or sensitive topics, and any proposed reuse or extended retention.
+
+#### Backups, exports and temporary copies
+
+- **Purpose and trigger:** Backups may support recovery; exports/temporary copies may support an approved analysis or transfer. Candidate trigger for backups: deletion of the primary source; for temporary copies: completion of the approved processing task.
+- **Short / medium / long examples:** Backup expiry within 30 days / 90 days / up to 12 months after source deletion. Temporary copies should be deleted promptly after use, with 7 days as an illustrative outer limit. These choices depend on verified platform capability and are not promises.
+- **Deletion and role:** A platform administrator could execute technical expiry/deletion and a custodian could record verification, without automatic content access. Confirm versions, trash, replicas, exports, devices, restore points and third-party copies; do not claim complete deletion until each relevant path is verified.
+- **Participant explanation:** State any known backup delay or deletion limitation in plain language. Do not promise immediate or universal deletion from backups.
+- **Qualified local review:** Review backup duration, data location/transfers, processor terms, recovery needs, deletion propagation and whether any exception is necessary.
+
 | Option | Benefit | Risk or trade-off |
 |---|---|---|
 | Approve a short, fixed period for each data class after the final report or research milestone | Easier to explain and operationalize | A single timing rule may not suit consent records, contacts, notes and backups; duration needs review |
@@ -236,7 +278,7 @@ The roles below are conditional and unnamed. Coded information is not automatica
 
 **Owner response:** ☐ Fixed period by class ☐ Different period for each data class ☐ Defer pending review
 
-**Approved periods, trigger dates and reviewer conditions (do not leave unspecified if approving):** ______
+**Owner-selected period and trigger for each data class, deletion role/process, backup expiry, participant wording and specialist-review conditions (leave unapproved until owner signs):** ______
 
 **Approval date:** ____________________
 

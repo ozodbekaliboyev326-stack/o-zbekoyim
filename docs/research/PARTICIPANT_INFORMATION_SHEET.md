@@ -24,7 +24,7 @@ Qatnashish yoki qatnashmaslik o'zingizning tanlovingiz. Suhbat davomida istalgan
 
 **Rozilik olish usuli va qayd etish:** [OWNER DECISION REQUIRED — og'zaki, yozma yoki elektron usul, ishtirokchiga beriladigan tasdiqlangan tushuntirish va ijobiy rozilik qanday qayd etilishi.]
 
-Suhbatdan keyin ishtirokni qaytarib olish, qaydlarni topish va o'chirish bo'yicha aniq tartib hali tasdiqlanmagan. Bu tartib, muddat va murojaat kanali loyiha egasi tomonidan tasdiqlanib, ishtirokchilarni jalb qilishdan oldin sizga tushuntiriladi. Hozircha suhbatdan keyingi o'chirish muddati yoki natijani kafolatlovchi va'da berilmaydi.
+Suhbatdan keyin ishtirokni qaytarib olish, qaydlarni topish va o'chirish bo'yicha aniq tartib hali tasdiqlanmagan. Kodlangan qaydlar, rozilik qaydi (agar yaratilsa), aloqa ma'lumoti, tahlil materiallari va backup nusxalari uchun muddatlar alohida belgilanmagan. Loyiha egasi tasdiqlagan muddatlar, ularning qachondan hisoblanishi va backup nusxalarini o'chirishdagi cheklovlar sizga ishtirok etishga qaror qilishdan oldin tushuntiriladi. Hozircha suhbatdan keyingi o'chirish muddati yoki natijani kafolatlovchi va'da berilmaydi.
 
 ## Suhbatda nimalar so'raladi?
 

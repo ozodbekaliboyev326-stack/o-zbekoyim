@@ -550,3 +550,24 @@ The next AI model must:
 
 **Next authorized task:**
 - The project owner decides OR-08 access per data class after OR-05/06/07 roles, channel and platform are resolved, and confirms the access approver, administrator, custodian, review cadence and log reviewer. Keep fieldwork blocked until the approved access list and relevant privacy controls are operational.
+
+### Reviewing OR-09 research-data retention options
+
+**Date:** 2026-12-20
+**Source HEAD verified:** `ad74c8a8e69d3908aee8654df7280eb3c838f327`
+**Current stage:** Stage 2 - Market and Competitor Research
+**Stage 2 status:** IN_PROGRESS
+**Stage 3 status:** NOT_STARTED
+**Coding authorized:** No
+
+**Completed:**
+- Documented illustrative short, medium and long retention options, purposes/triggers, deletion roles/methods, backup implications, participant explanations and specialist-review questions for each requested data class.
+- Aligned the data-handling plan, protocol, participant information sheet and both recruitment invitation variants; no retention duration or legal requirement was selected.
+- OR-05/06/07/08/09 remain unresolved and DEC-024 remains `PROPOSED`; no OR/DEC decision was approved or changed.
+
+**Safeguards:**
+- No participant was contacted or recruited; no interview or data collection occurred.
+- Stage 2 remains in progress; Stage 3 and development have not started.
+
+**Next authorized task:**
+- The project owner reviews the OR-09 options with qualified local privacy/legal advice where required, selects or defers per-data-class terms, and resolves platform/backup dependencies before approving participant-facing materials. Keep recruitment and fieldwork blocked.

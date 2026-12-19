@@ -102,17 +102,21 @@ Quyidagi jadval shartli rollarni ko'rsatadi, aniq odam yoki akkaunt tayinlamaydi
 
 DEC-024 — data retention/deletion — `PROPOSED` holatida qoladi. Ushbu research uchun hech qanday kun, oy yoki yil miqdoridagi saqlash muddati belgilanmaydi.
 
+Quyidagi diapazonlar OR-09 muhokamasi uchun **faqat misol**; ular tasdiqlangan muddat, yuridik tavsiya yoki amaldagi reja emas. To'liq variantlar va ko'rik savollari [Owner Review Decision Sheet](STAGE_2_OWNER_REVIEW_DECISION_SHEET.md)da keltirilgan. Loyiha egasi har bir toifa uchun muddat va boshlanish triggerini, deletion mas'uliyatini va backup muddatini alohida tasdiqlashi kerak.
+
 Fieldwork boshlanishidan avval loyiha egasi, zarur bo'lsa malakali mutaxassis bilan, har bir ma'lumot turiga alohida quyidagilarni tasdiqlashi kerak:
 
-| Ochiq qaror | Holat |
-|---|---|
-| Research notes'ni saqlash muddati va boshlanish nuqtasi | **OWNER DECISION REQUIRED** |
-| Agar yaratilsa, rozilik qaydini saqlash muddati va huquqiy talablar | **OWNER DECISION REQUIRED** |
-| Scheduling contact'larni o'chirish sanasi | **OWNER DECISION REQUIRED** |
-| Participant suhbatdan keyin withdrawal so'rashi mumkin bo'lgan muddat/kanal | **OWNER DECISION REQUIRED** |
-| Raw notes, coded extracts va aggregate findings o'chirilish qoidasi | **OWNER DECISION REQUIRED** |
-| Backup va uchinchi tomon nusxalaridan o'chirish muddati/imkoniyati | **OWNER DECISION REQUIRED** |
-| O'chirishni kim bajarishi va bajarilganini qayd etish | **OWNER DECISION REQUIRED** |
+| Ma'lumot turi | Maqsad va taklif etilgan trigger | Qisqa / o'rta / uzoq misol variantlari | O'chirish va nusxalar bo'yicha talab |
+|---|---|---|---|
+| Coded research notes | Tahlil va xulosalarni tekshirish; trigger — analysis close yoki final report approval (owner tanlaydi). | 3 oygacha / 6–12 oy / 24+ oy triggerdan keyin. | Ishchi nusxa, versiya, eksport va vaqtinchalik nusxalar o'chirilishi qayd etilsin; backup expiry alohida belgilanadi. |
+| Rozilik qaydlari (agar OR-03 jarayoni ularni yaratsa) | Rozilik jarayoni bajarilganini tasdiqlash; trigger — last interview yoki study close (owner tanlaydi). | 90 kun / 1 yil / 5 yil triggerdan keyin; uzoq variant faqat mutaxassis ko'rigidan keyin ko'rib chiqilsin. | Faqat owner-approved minimal qayd maydonlari saqlansin. Qayd yaratish, muddat va o'chirish OR-03 hamda malakali ko'rikka bog'liq. |
+| Ishtirokchi aloqa va scheduling ma'lumoti | Suhbatni kelishish va tasdiqlangan follow-up; trigger — oxirgi zarur aloqa yoki tasdiqlangan withdrawal oynasi tugashi. | 7 kun / 30 kun / 90 kun triggerdan keyin. | Alohida saqlansin; tasdiqlangan monitor o'chirishni bajarsin, custodian tekshiruvni qayd etsin. Channel/provider backup nusxalari alohida tekshiriladi. |
+| Analysis extracts va aggregated findings | Tahlilni tekshirish va hisobot; trigger — final report approval yoki study close. | 3 oy / 12 oy / 24+ oy triggerdan keyin. | Coded extracts va disclosure-reviewed agregatlarni alohida boshqaring; coded ma'lumot anonim deb faraz qilinmasin. |
+| Backups, exports va temporary copies | Recovery yoki tasdiqlangan tahlil/transfer; backup triggeri — primary source o'chirilishi, temporary copy triggeri — vazifa tugashi. | Backup: 30 kun / 90 kun / 12 oygacha source deletion'dan keyin; exports manba data-class muddatini meros oladi; temporary copies: ishlatilgach tezda, 7 kun faqat misol outer limit. | Platforma admini texnik expiry/deletion'ni bajarishi mumkin, custodian bajarilganini tekshirishi mumkin; platforma, versiya, trash, qurilma va uchinchi tomon nusxalari tekshirilmaguncha to'liq o'chirish va'da qilinmasin. |
+
+Har bir muddat, trigger, withdrawal oynasi, mas'ul rol, o'chirish dalili, backup istisnosi va ishtirokchiga beriladigan matn: **OWNER DECISION REQUIRED**. OR-05/06/07/08 va OR-11 bog'liqliklari (tayinlanmagan mas'ullar, aloqa kanali, platforma, taklif qilingan access matrix va backup qobiliyati) hal bo'lmaguncha amaliy deletion jadvali tuzilmaydi. Malakali mahalliy privacy/legal ko'rigi talab qilinishi mumkin; bu reja qonuniy muddat yoki muvofiqlik xulosasini bermaydi.
+
+Participant suhbatdan keyin withdrawal/deletion so'rashi mumkin bo'lgan muddat va kanal: **OWNER DECISION REQUIRED**. Raw notes, coded extracts, aggregate findings va consent records'ni o'chirish doirasi, backup va uchinchi tomon nusxalarining kechikishi, o'chirishni bajaruvchi hamda bajarilganini qayd etish ham alohida tasdiqlansin.
 
 Suhbat paytida qatnashchi to'xtash yoki savoldan voz kechishni so'rasa, suhbat darhol to'xtatiladi va keyingi qayd olinmaydi. Suhbatdan keyingi withdrawal/deletion va'dasi hozir berilmaydi: participant code orqali qaydlarni topish, qisman tahlil qilingan ma'lumot, zaxira nusxalari va butunlay o'chirish imkoniyati bo'yicha jarayon tasdiqlanishi lozim. Bu tartib Information Sheet va rozilik matnida recruitmentdan oldin bir xil qilib tushuntiriladi.
 
