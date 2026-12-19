@@ -22,6 +22,8 @@ Ushbu tadqiqot kattalarning tegishli mahsulot, xizmat, bilim yoki imkoniyatni qa
 
 Qatnashish yoki qatnashmaslik o'zingizning tanlovingiz. Suhbat davomida istalgan savolga javob bermaslik, tanaffus qilish yoki suhbatni istalgan payt to'xtatish mumkin. Buning uchun sabab ko'rsatish shart emas va rad etish kundalik xizmatlar yoki munosabatlaringizga ta'sir qilmaydi.
 
+**Rozilik olish usuli va qayd etish:** [OWNER DECISION REQUIRED — og'zaki, yozma yoki elektron usul, ishtirokchiga beriladigan tasdiqlangan tushuntirish va ijobiy rozilik qanday qayd etilishi.]
+
 Suhbatdan keyin ishtirokni qaytarib olish, qaydlarni topish va o'chirish bo'yicha aniq tartib hali tasdiqlanmagan. Bu tartib, muddat va murojaat kanali loyiha egasi tomonidan tasdiqlanib, ishtirokchilarni jalb qilishdan oldin sizga tushuntiriladi. Hozircha suhbatdan keyingi o'chirish muddati yoki natijani kafolatlovchi va'da berilmaydi.
 
 ## Suhbatda nimalar so'raladi?
@@ -33,6 +35,8 @@ Suhbat taxminan 30–45 daqiqa davom etishi rejalashtirilgan. Bu taxminiy vaqt b
 ## Qanday ma'lumot qayd etiladi?
 
 Ishtirok etishga rozilik bersangiz, tadqiqotchi suhbat mazmunidan qisqa, kod bilan belgilangan qaydlar olishi mumkin. Qaydlar ehtiyoj, maqsad, amaldagi muqobillar, qiyinchiliklar, tanlov mezonlari va umumiy natija kabi mavzularni qamrab olishi mumkin. Zarur bo'lsa, faqat keng toifa yoki hudud qayd etiladi.
+
+Rozilik qaydi yaratiladimi va unda qanday ma'lumot bo'lishi, qayerda saqlanishi, unga kim kirishi hamda qancha muddat saqlanishi hali belgilanmagan: [OWNER DECISION REQUIRED]. Bu shartlar tasdiqlanmaguncha ushbu varaqa tarqatilmaydi va rozilik qaydi yaratilmaydi.
 
 Quyidagilar so'ralmaydi yoki qayd etilmaydi:
 

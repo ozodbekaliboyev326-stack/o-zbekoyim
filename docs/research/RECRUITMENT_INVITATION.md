@@ -12,6 +12,8 @@ Assalomu alaykum. O'zbekoyim loyihasi kattalar mahsulot xarid qilish, go'zallik 
 
 Ishtirok etish ixtiyoriy: savolga javob bermaslik yoki suhbatni istalgan vaqtda to'xtatish mumkin. Bu reklama yoki sotuv suhbati emas. Ishtirok evaziga pul, ish, mijoz yoki boshqa manfaat va'da qilinmaydi. Iltimos, ushbu taklifga shaxsiy hujjatlar, aloqa ma'lumotlari yoki boshqa sezgir ma'lumotlarni yubormang. Suhbat yozib olinmaydi.
 
+**Rozilik olish usuli va qayd etish:** [OWNER DECISION REQUIRED — tasdiqlangan rozilik usuli va ishtirokchiga beriladigan tushuntirish; tafsilotlar ma'lumot varaqasi bilan moslashtiriladi.]
+
 **Suhbatdan keyingi ishtirokni qaytarib olish va qaydlarni o'chirish:** [OWNER DECISION REQUIRED — tasdiqlangan murojaat kanali, muddat, qaydlarni o'chirish doirasi, zaxira nusxalariga ta'siri va cheklovlar]
 
 **Qiziqish bildirish uchun aloqa usuli:** [OWNER DECISION REQUIRED — faqat loyiha egasi tasdiqlagandan keyin to'ldiriladi]
@@ -23,6 +25,8 @@ Ushbu matn va aloqa usuli tasdiqlanmaguncha taklifni tarqatmang. Ishtirokchi bil
 Assalomu alaykum. O'zbekoyim loyihasi O'zbekistondagi kattalar mustaqil faoliyat, tashkilot yoki biznes orqali mahsulot, xizmat, ta'lim, tadbir yoki boshqa imkoniyatlarni qanday taklif qilishi va kundalik ishlarini qanday boshqarishini tushunish uchun tadqiqotga tayyorgarlik ko'rmoqda. Yaqinda shu kabi ish jarayonida qatnashgan 18 yosh va undan katta provayderlar bilan taxminan 30–45 daqiqalik suhbat rejalashtirilmoqda.
 
 Ishtirok etish ixtiyoriy: savolga javob bermaslik yoki suhbatni istalgan vaqtda to'xtatish mumkin. Bu reklama, sotuv yoki provayderlarni ro'yxatdan o'tkazish suhbati emas. Ishtirok evaziga pul, ish, mijoz yoki boshqa manfaat va'da qilinmaydi. Iltimos, mijozlar, xodimlar yoki tashkilotingiz haqidagi maxfiy ma'lumotlarni, hujjatlarni yoki shaxsiy ma'lumotlarni yubormang. Suhbat yozib olinmaydi.
+
+**Rozilik olish usuli va qayd etish:** [OWNER DECISION REQUIRED — tasdiqlangan rozilik usuli va ishtirokchiga beriladigan tushuntirish; tafsilotlar ma'lumot varaqasi bilan moslashtiriladi.]
 
 **Suhbatdan keyingi ishtirokni qaytarib olish va qaydlarni o'chirish:** [OWNER DECISION REQUIRED — tasdiqlangan murojaat kanali, muddat, qaydlarni o'chirish doirasi, zaxira nusxalariga ta'siri va cheklovlar]
 

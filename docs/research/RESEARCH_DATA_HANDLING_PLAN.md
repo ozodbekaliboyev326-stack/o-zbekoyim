@@ -18,7 +18,7 @@ Bu hujjat huquqiy xulosa emas va O'zbekiston qonunchiligi bo'yicha saqlash, ma'l
 | Ma'lumot turi | Rejalashtirilgan eng kam tarkib | Qaror va nazorat |
 |---|---|---|
 | Kodlangan research notes | `C-##` yoki `P-##` kodi, cohort, sana, keng rol/domain, ishtirokchining yaqinda boshdan kechirgan holati, ehtiyoj, muqobil usul, qiyinchilik, umumiy natija va tahlil kodi | Research notes saqlanadigan platforma va javobgar: **OWNER DECISION REQUIRED** |
-| Rozilik qaydi | Participant code, 18+ tasdig'i, rozilik cheklisti bajarilgani, sana; imzo yoki ism qayd etilmasin | Rozilik qaydi uchun saqlash joyi, kirish va muddat: **OWNER DECISION REQUIRED**; huquqiy saqlash talabi mutaxassis bilan aniqlansin |
+| Rozilik qaydi (agar yaratilsa) | Qayd yaratilishi va undagi eng kam maydonlar: **OWNER DECISION REQUIRED**; participant code, 18+ tasdig'i, checklist, sana, imzo yoki ism hozircha tasdiqlangan maydonlar emas | Rozilik usuli, qayd tarkibi, saqlash joyi, ruxsatli shaxslar, muddat va o'chirish: **OWNER DECISION REQUIRED**; zarur ko'rik malakali mutaxassis bilan aniqlansin |
 | Recruitment/scheduling aloqa ma'lumoti | Iloji bo'lsa umuman yig'ilmaydi; zarur bo'lsa faqat ishtirokchi bilan vaqt kelishish uchun eng kam aloqa usuli | Research notes'dan alohida saqlash, javobgar, platforma, kirish va o'chirish vaqti: **OWNER DECISION REQUIRED** |
 | Tahlil va umumlashtirilgan natijalar | Participant code'lariga bog'langan mavzular, qarama-qarshi dalillar va cheklovlar; shaxs/tashkilotni aniqlovchi tafsilotlarsiz | Repo yoki boshqa joyda saqlash/ulashishdan oldin disclosure-risk review va loyiha egasi roziligi; platforma: **OWNER DECISION REQUIRED** |
 | Zaxira nusxalari | Faqat tasdiqlangan saqlash vositasi avtomatik yoki qo'lda backup yaratsa | Backup mavjudligi, joyi, shifrlanishi, kirish huquqi va muddati: **OWNER DECISION REQUIRED** |
@@ -79,7 +79,7 @@ Fieldwork boshlanishidan avval loyiha egasi, zarur bo'lsa malakali mutaxassis bi
 | Ochiq qaror | Holat |
 |---|---|
 | Research notes'ni saqlash muddati va boshlanish nuqtasi | **OWNER DECISION REQUIRED** |
-| Rozilik qaydini saqlash muddati va huquqiy talablar | **OWNER DECISION REQUIRED** |
+| Agar yaratilsa, rozilik qaydini saqlash muddati va huquqiy talablar | **OWNER DECISION REQUIRED** |
 | Scheduling contact'larni o'chirish sanasi | **OWNER DECISION REQUIRED** |
 | Participant suhbatdan keyin withdrawal so'rashi mumkin bo'lgan muddat/kanal | **OWNER DECISION REQUIRED** |
 | Raw notes, coded extracts va aggregate findings o'chirilish qoidasi | **OWNER DECISION REQUIRED** |
@@ -121,7 +121,7 @@ Quyidagilar tasdiqlanmaguncha hujjatlar DRAFT bo'lib qoladi va tadqiqot boshlanm
 
 - [ ] Research protocol va faqat 18+ ishtirokchi qoidasi.
 - [ ] Participant Information Sheet va recruitment invitation matnlari.
-- [ ] Rozilik matni, withdrawal va deletion tushuntirishi.
+- [ ] Rozilik usuli va matni, rozilik qaydi yaratilishi/tarkibi/saqlanishi/kirish huquqi, withdrawal va deletion tushuntirishi.
 - [ ] Storage platformasi/data location va minimal xavfsizlik sozlamalari.
 - [ ] Mas'ul shaxslar, ruxsatli foydalanuvchilar va incident aloqa kanali.
 - [ ] Har bir ma'lumot toifasining retention/deletion jadvali, jumladan backup va uchinchi tomon nusxalari.

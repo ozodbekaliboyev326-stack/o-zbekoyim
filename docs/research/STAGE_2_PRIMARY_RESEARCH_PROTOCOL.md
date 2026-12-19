@@ -66,19 +66,17 @@ Use purposive variation rather than claiming population coverage. A participant 
 
 ## 5. Voluntary informed consent
 
-Read this plain-language introduction before each interview and allow questions:
+Before any interview, the participant must receive an owner-approved explanation, have an opportunity to ask questions and affirmatively agree before the interview begins. The consent method has not been selected.
 
-> We are preparing research about how adults in Uzbekistan currently find or provide products, services, learning and other opportunities. We would like to hear about your own recent experience, including what was difficult or did not work. This is an exploratory interview, not a sales call, and there is no product or benefit you are being promised. Taking part is your choice. You may skip any question, pause or stop at any time, without giving a reason. We will take brief coded notes without your name or direct identifiers and will not audio- or video-record this interview. Please avoid sharing identity numbers, account details, customer names or sensitive personal records. We will report themes without naming or intentionally identifying you and will generalize identifying context. Do you confirm that you are 18 or older, understand this explanation, and voluntarily agree to take part and for us to take these coded notes?
+**Consent method and capture:** [OWNER DECISION REQUIRED — select oral, written or electronic consent, and approve the participant-facing wording and how affirmative consent is captured.]
 
-Record only a participant code and the consent checklist below; do not record a signature, full name or date of birth in interview notes.
+**Consent record:** [OWNER DECISION REQUIRED — decide whether a separate record is created and define its minimum fields. Do not assume a coded checklist, date, age-confirmation entry, signature or name.]
 
-- [ ] Participant confirmed age 18 or older.
-- [ ] Purpose, voluntary participation, note-taking and no-recording default explained.
-- [ ] Participant had an opportunity to ask questions.
-- [ ] Participant gave affirmative consent to participate and take coded notes without direct identifiers.
-- [ ] Interviewer noted any topic boundaries requested by the participant.
+**Consent-record handling:** [OWNER DECISION REQUIRED — define storage location, authorized access, retention and deletion. Do not create or collect a consent record until these terms are approved.]
 
-If any required confirmation is declined or unclear, do not start or continue and do not retain interview content. Consent can be withdrawn during the interview; stop note-taking and remove that participant’s notes from the working analysis where practicable. The exact withdrawal and deletion process must be explained consistently in the approved participant invitation and data-handling plan.
+The approved explanation must cover the study purpose, voluntary participation, the right to skip questions or stop, coded note-taking, the no-recording default and relevant privacy limits. Consent to participate does not authorize audio/video recording or unrelated data use.
+
+If consent is declined or unclear, do not start or continue and do not retain substantive interview content. Consent can be withdrawn during the interview; stop note-taking and remove that participant’s notes from the working analysis where practicable. The exact post-interview withdrawal and deletion process must be explained consistently in the approved participant invitation and data-handling plan.
 
 No recording is planned. Any future request to record requires separate owner approval, a revised consent script and approved storage, access and deletion controls before it is offered.
 
@@ -176,7 +174,7 @@ Create one note sheet per interview only after the data-handling plan is approve
 | Cohort / role | Consumer or provider; note a secondary role only if volunteered |
 | Date and broad mode | Date; in-person or remote; no exact location |
 | Language | Language used, without inferring ethnicity or identity |
-| Eligibility / consent | 18+ confirmed; consent checklist complete; no signature |
+| Eligibility / consent | Confirm 18+ before interview; any eligibility/consent record fields and method are `OWNER DECISION REQUIRED`; do not assume a checklist; no date of birth or ID |
 | Broad context | Relevant need/provider domain and broad region only if necessary |
 | Recent episode | What triggered the need/work, in the participant’s own words or a clearly marked paraphrase |
 | Goal and alternatives | Desired outcome and current options/channels |

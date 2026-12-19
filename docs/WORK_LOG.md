@@ -464,3 +464,24 @@ The next AI model must:
 
 **Next authorized task:**
 - The project owner resolves OR-10, including the withdrawal window, channel, data scope, backup treatment and limits to disclose. Keep fieldwork blocked until the related materials are reconciled and approved.
+
+### Aligning the OR-03 consent draft
+
+**Date:** 2026-12-19
+**Source HEAD verified:** `03ea64f7a03fe3892d52655c1b0503dd558579b1`
+**Current stage:** Stage 2 - Market and Competitor Research
+**Stage 2 status:** IN_PROGRESS
+**Stage 3 status:** NOT_STARTED
+**Coding authorized:** No
+
+**Completed:**
+- Marked oral, written or electronic consent method and approved wording as owner decisions; no method was selected.
+- Left consent-record creation and contents, storage, access, retention and deletion open across the protocol, participant materials and data-handling plan.
+- Updated OR-03 and its cross-document comparison; no OR or DEC decision was approved or changed.
+
+**Safeguards:**
+- No recruitment, participant contact, interview or data collection occurred.
+- Research documents remain drafts; Stage 2 remains in progress and Stage 3 has not started.
+
+**Next authorized task:**
+- The project owner resolves OR-03, including the consent method, approved wording and whether/what consent record is created. Define its storage, access and retention before any participant-facing material is approved or fieldwork begins.
