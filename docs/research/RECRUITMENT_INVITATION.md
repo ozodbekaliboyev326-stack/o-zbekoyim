@@ -1,0 +1,27 @@
+# Ishtirokchilar uchun taklif matnlari
+
+**Hujjat holati:** DRAFT
+**Yosh talabi:** Faqat 18 yosh va undan kattalar
+**Tarqatish holati:** Loyiha egasi tasdig'igacha yuborilmasin
+
+Quyidagi ikki matn alohida auditoriyalar uchun yozilgan. Tarqatishdan oldin mas'ul shaxs va aloqa usuli loyiha egasi tomonidan tasdiqlanishi kerak. Hozircha hech kim bilan bog'lanilmagan.
+
+## Iste'molchi uchun taklif
+
+Assalomu alaykum. O'zbekoyim loyihasi kattalar mahsulot xarid qilish, go'zallik va shaxsiy parvarish, sog'liq, ta'lim, ish va tadbirkorlik, tadbirlar, uy va oila, moliyaviy-huquqiy yordam, onalik, turmush tarzi yoki hamjamiyatga oid ehtiyojlarini qanday hal qilishini tushunish uchun tadqiqotga tayyorgarlik ko'rmoqda. Yaqinda shunday ehtiyojni hal qilgan 18 yosh va undan katta insonlar bilan taxminan 30–45 daqiqalik suhbat rejalashtirilmoqda.
+
+Ishtirok etish ixtiyoriy: savolga javob bermaslik yoki suhbatni istalgan vaqtda to'xtatish mumkin. Bu reklama yoki sotuv suhbati emas. Ishtirok evaziga pul, ish, mijoz yoki boshqa manfaat va'da qilinmaydi. Iltimos, ushbu taklifga shaxsiy hujjatlar, aloqa ma'lumotlari yoki boshqa sezgir ma'lumotlarni yubormang. Suhbat yozib olinmaydi.
+
+**Qiziqish bildirish uchun aloqa usuli:** [OWNER DECISION REQUIRED — faqat loyiha egasi tasdiqlagandan keyin to'ldiriladi]
+
+Ushbu matn va aloqa usuli tasdiqlanmaguncha taklifni tarqatmang. Ishtirokchi bilan bog'lanish faqat tasdiqlangan kanal orqali amalga oshirilishi mumkin.
+
+## Provayder uchun taklif
+
+Assalomu alaykum. O'zbekoyim loyihasi O'zbekistondagi kattalar mustaqil faoliyat, tashkilot yoki biznes orqali mahsulot, xizmat, ta'lim, tadbir yoki boshqa imkoniyatlarni qanday taklif qilishi va kundalik ishlarini qanday boshqarishini tushunish uchun tadqiqotga tayyorgarlik ko'rmoqda. Yaqinda shu kabi ish jarayonida qatnashgan 18 yosh va undan katta provayderlar bilan taxminan 30–45 daqiqalik suhbat rejalashtirilmoqda.
+
+Ishtirok etish ixtiyoriy: savolga javob bermaslik yoki suhbatni istalgan vaqtda to'xtatish mumkin. Bu reklama, sotuv yoki provayderlarni ro'yxatdan o'tkazish suhbati emas. Ishtirok evaziga pul, ish, mijoz yoki boshqa manfaat va'da qilinmaydi. Iltimos, mijozlar, xodimlar yoki tashkilotingiz haqidagi maxfiy ma'lumotlarni, hujjatlarni yoki shaxsiy ma'lumotlarni yubormang. Suhbat yozib olinmaydi.
+
+**Qiziqish bildirish uchun aloqa usuli:** [OWNER DECISION REQUIRED — faqat loyiha egasi tasdiqlagandan keyin to'ldiriladi]
+
+Ushbu matn va aloqa usuli tasdiqlanmaguncha taklifni tarqatmang. Ishtirokchi bilan bog'lanish faqat tasdiqlangan kanal orqali amalga oshirilishi mumkin.

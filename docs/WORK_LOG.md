@@ -303,3 +303,33 @@ The next AI model must:
 
 **Next authorized task:**
 - Obtain owner review of the protocol and fieldwork safeguards. Only after approval, conduct consent-based adult interviews and document actual evidence separately; do not infer findings or close open decisions from the protocol.
+
+### Stage 2 participant research pack preparation
+
+**Date:** 2026-12-19
+**Current phase:** Phase I - Pre-development
+**Current stage:** Stage 2 - Market and Competitor Research
+**Stage 1 status:** COMPLETED - approved strategic foundation only, 2026-12-19
+**Stage 2 status:** IN_PROGRESS
+**Stage 3 status:** NOT_STARTED
+**Last audited remote commit before this documentation update:** 67a9921cd51a6794ed177ff2ff2f36763bcaae3
+**Local/remote status at task start:** Clean and aligned; HEAD and origin/main identical, 0/0 divergence
+**Coding authorized:** No
+
+**Completed:**
+- Re-read the governance documents, Stage 2 protocol and relevant master-context privacy, safeguarding and research requirements.
+- Created [PARTICIPANT_INFORMATION_SHEET.md](research/PARTICIPANT_INFORMATION_SHEET.md), a participant-facing Uzbek-language DRAFT with adult-only eligibility, consent-related information, privacy limitations and unfilled contact fields.
+- Created [RECRUITMENT_INVITATION.md](research/RECRUITMENT_INVITATION.md) with separate neutral Uzbek consumer and provider invitations and an owner-approved contact placeholder.
+- Created [RESEARCH_DATA_HANDLING_PLAN.md](research/RESEARCH_DATA_HANDLING_PLAN.md) with data categories, separation, proposed controls, retention/withdrawal, backup, third-party and incident-response sections.
+- Marked each new document `DRAFT` and made storage platform, responsible people, access, retention/deletion, withdrawal and incident-contact details `OWNER DECISION REQUIRED`.
+- Updated project status, roadmap next-step guidance and this work log. Left the open-decision register unchanged.
+- No participant was contacted, no interview or survey was conducted, and no real participant data was created or collected.
+
+**Pending owner review before any recruitment or fieldwork:**
+- Research protocol, invitation wording, consent wording and interviewer responsibilities.
+- Data storage and access, retention/deletion and withdrawal process.
+- Responsible contact, incident lead and any third-party service decisions.
+- Qualified privacy/legal review where required; this pack makes no legal conclusions.
+
+**Next authorized task:**
+- Obtain owner review of all four research-pack documents and record the required data-handling decisions before outreach. Do not recruit, interview or collect data until approval; Stage 2 remains `IN_PROGRESS`, Stage 3 remains `NOT_STARTED` and coding remains unauthorized.

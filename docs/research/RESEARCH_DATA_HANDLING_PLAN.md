@@ -1,0 +1,131 @@
+# Tadqiqot ma'lumotlarini boshqarish va saqlash rejasi
+
+**Hujjat holati:** DRAFT
+**Qo'llanish doirasi:** Stage 2 adult-only exploratory research
+**Fieldwork holati:** Boshlanmagan; ishtirokchi ma'lumoti yig'ilmagan
+**Tasdiq:** Loyiha egasi va zarur bo'lsa malakali privacy/legal mutaxassisi ko'rigi kutilmoqda
+
+## 1. Maqsad va cheklovlar
+
+Ushbu reja [Stage 2 Primary Research Protocol](STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md) asosidagi iste'molchi va provayder suhbatlarida ma'lumotni minimallashtirish, ajratish, cheklangan kirish, saqlash va o'chirish talablarini belgilash uchun tayyorlangan draftdir.
+
+**Saqlash platformasi, mas'ul shaxs, ruxsat etilgan foydalanuvchilar, saqlash muddatlari, o'chirish va incident xabar berish muddatlari hali tanlanmagan. Bularning barchasi `OWNER DECISION REQUIRED`.** Ular aniqlanib, loyiha egasi tomonidan tasdiqlanmaguncha recruitment, suhbat va ma'lumot yig'ish boshlanmasin.
+
+Bu hujjat huquqiy xulosa emas va O'zbekiston qonunchiligi bo'yicha saqlash, ma'lumot joylashuvi yoki incident xabar berish talablari haqida qaror bermaydi.
+
+## 2. Ma'lumotlar ro'yxati
+
+| Ma'lumot turi | Rejalashtirilgan eng kam tarkib | Qaror va nazorat |
+|---|---|---|
+| Kodlangan research notes | `C-##` yoki `P-##` kodi, cohort, sana, keng rol/domain, ishtirokchining yaqinda boshdan kechirgan holati, ehtiyoj, muqobil usul, qiyinchilik, umumiy natija va tahlil kodi | Research notes saqlanadigan platforma va javobgar: **OWNER DECISION REQUIRED** |
+| Rozilik qaydi | Participant code, 18+ tasdig'i, rozilik cheklisti bajarilgani, sana; imzo yoki ism qayd etilmasin | Rozilik qaydi uchun saqlash joyi, kirish va muddat: **OWNER DECISION REQUIRED**; huquqiy saqlash talabi mutaxassis bilan aniqlansin |
+| Recruitment/scheduling aloqa ma'lumoti | Iloji bo'lsa umuman yig'ilmaydi; zarur bo'lsa faqat ishtirokchi bilan vaqt kelishish uchun eng kam aloqa usuli | Research notes'dan alohida saqlash, javobgar, platforma, kirish va o'chirish vaqti: **OWNER DECISION REQUIRED** |
+| Tahlil va umumlashtirilgan natijalar | Participant code'lariga bog'langan mavzular, qarama-qarshi dalillar va cheklovlar; shaxs/tashkilotni aniqlovchi tafsilotlarsiz | Repo yoki boshqa joyda saqlash/ulashishdan oldin disclosure-risk review va loyiha egasi roziligi; platforma: **OWNER DECISION REQUIRED** |
+| Zaxira nusxalari | Faqat tasdiqlangan saqlash vositasi avtomatik yoki qo'lda backup yaratsa | Backup mavjudligi, joyi, shifrlanishi, kirish huquqi va muddati: **OWNER DECISION REQUIRED** |
+
+### Yig'ilmaydigan ma'lumot
+
+- To'liq ism, tug'ilgan sana, shaxsiy identifikatsiya raqami yoki shaxsni tasdiqlovchi hujjat.
+- Uy manzili, parol, authentication code, shaxsiy xabar yoki aniq geolokatsiya.
+- Mijoz, bemor, o'quvchi, xodim yoki boshqa uchinchi shaxsning ismi, kontakti yoki maxfiy ma'lumoti.
+- Tibbiy hujjatlar/tashxis, huquqiy ish hujjatlari, bank/soliq ma'lumotlari yoki boshqa sezgir hujjatlar.
+- Audio/video yozuv, avtomatik transkripsiya, ekran tasviri yoki ishtirokchi yuborgan fayllar.
+- Tadqiqot maqsadi uchun zarur bo'lmagan gender, aniq yosh, daromad, etnik kelib chiqish yoki boshqa sezgir atributlar.
+
+Ishtirokchi bunday ma'lumotni o'zi aytib yuborsa, suhbatdosh tafsilotlarni yozmasdan mavzuni umumiy savolga qaytarsin. Agar qaydga tasodifan kirsa, ishlov berish/olib tashlash yo'li loyiha egasi tasdiqlagan incident va deletion tartibiga muvofiq bo'lsin.
+
+## 3. Saqlash joyi va minimal texnik talablar
+
+**Platforma yoki storage joyi: `OWNER DECISION REQUIRED`.** Hosting/data location bo'yicha mavjud DEC-008 holati o'zgartirilmaydi. Saqlash joyi tanlanmaguncha ishtirokchi ma'lumoti to'planmasin.
+
+Tasdiqlanishi kerak bo'lgan minimal nazoratlar:
+
+- Shaxsiy akkauntlar va umumiy linklardan ko'ra, ruxsat bilan boshqariladigan, himoyalangan saqlash muhiti.
+- Saqlanayotgan va uzatilayotgan ma'lumotni himoyalash imkoniyati; talab va sozlamalarni vakolatli mutaxassis tekshirishi.
+- Least-privilege kirish, kuchli autentifikatsiya, kirish huquqini muntazam ko'rib chiqish va ishdan ketganda darhol bekor qilish.
+- Fayl nusxalari, eksportlar va lokal qurilmalardagi vaqtinchalik nusxalarni nazorat qilish.
+- Qayta tiklash uchun backup zarur bo'lsa, asosiy ma'lumot bilan bir xil darajada cheklangan kirish va alohida deletion muddati.
+- Raw notes, consent records va scheduling contacts'ni Git repository, public issue tracker, ochiq cloud folder, shaxsiy email yoki tasdiqlanmagan uchinchi tomon xizmatiga joylamaslik.
+
+Texnik vosita va sozlamalar tekshirilmaguncha, ushbu hujjat ma'lumot shifrlangan yoki xavfsiz platformada saqlanadi deb da'vo qilmaydi.
+
+## 4. Mas'uliyat va kirish huquqlari
+
+| Vazifa | Taklif etilayotgan eng kam vakolat | Egasi |
+|---|---|---|
+| Research notes yaratish va tahlil qilish | Faqat tasdiqlangan interviewer/researcher; faqat o'ziga kerakli kodlangan notes | Ism va vakolat: **OWNER DECISION REQUIRED** |
+| Saqlash joyi va ruxsatlarni boshqarish | Tasdiqlangan data/storage administrator; research mazmuniga kirishi zarur bo'lmasa, mazmunni ko'rmasin | Ism va vakolat: **OWNER DECISION REQUIRED** |
+| Recruitment/scheduling ma'lumoti | Alohida saqlangan vaqtinchalik kontaktlarga faqat zarur bo'lgan vakolatli xodim | Ism va vakolat: **OWNER DECISION REQUIRED** |
+| Rozilik va withdrawal murojaatlari | Tasdiqlangan mas'ul shaxs qabul qilib, kelishilgan jarayon bo'yicha yo'naltiradi | Mas'ul shaxs va aloqa yo'li: **OWNER DECISION REQUIRED** |
+| Privacy/security incident | Belgilangan incident lead ma'lumotni cheklaydi va kerakli qaror egalariga xabar beradi | Incident lead va aloqa kanali: **OWNER DECISION REQUIRED** |
+| Yakuniy hisobotni chiqarish | Disclosure-risk tekshiruvidan keyin vakolatli reviewer va loyiha egasi ko'rib chiqadi | Reviewer va tasdiqlovchi: **OWNER DECISION REQUIRED** |
+
+Bir odam bir nechta vazifani bajarishi mumkin, ammo vazifalar, ism va kirish huquqi fieldworkdan oldin yozma ravishda tasdiqlanishi kerak. Keng jamoaviy yoki barcha-tashkilotga ochiq kirish berilmasin.
+
+## 5. Research notes va scheduling contact'larni ajratish
+
+- Har bir suhbat uchun participant code ishlatilsin; ism va aloqa ma'lumoti research notes ichiga yozilmasin.
+- Scheduling kontaktlari zarur bo'lmasa yig'ilmasin. Zarur bo'lsa, alohida tasdiqlangan joyda, alohida ruxsat bilan saqlansin.
+- Contact ro'yxatiga participant code qo'yish zarurati, uni notes bilan qayta bog'lash imkoniyati va kimda bo'lishi: **OWNER DECISION REQUIRED**.
+- Contact ma'lumoti qachon o'chirilishi: **OWNER DECISION REQUIRED**. Muddat belgilanmaguncha uni yig'ish taqiqlanadi.
+- Intervyu taklifiga javob berish uchun odamdan chatga shaxsiy/sezgir ma'lumot yuborish so'ralmasin; tasdiqlangan kontakt kanali hali yo'q.
+
+## 6. Saqlash muddati, withdrawal va o'chirish
+
+DEC-024 — data retention/deletion — `PROPOSED` holatida qoladi. Ushbu research uchun hech qanday kun, oy yoki yil miqdoridagi saqlash muddati belgilanmaydi.
+
+Fieldwork boshlanishidan avval loyiha egasi, zarur bo'lsa malakali mutaxassis bilan, har bir ma'lumot turiga alohida quyidagilarni tasdiqlashi kerak:
+
+| Ochiq qaror | Holat |
+|---|---|
+| Research notes'ni saqlash muddati va boshlanish nuqtasi | **OWNER DECISION REQUIRED** |
+| Rozilik qaydini saqlash muddati va huquqiy talablar | **OWNER DECISION REQUIRED** |
+| Scheduling contact'larni o'chirish sanasi | **OWNER DECISION REQUIRED** |
+| Participant suhbatdan keyin withdrawal so'rashi mumkin bo'lgan muddat/kanal | **OWNER DECISION REQUIRED** |
+| Raw notes, coded extracts va aggregate findings o'chirilish qoidasi | **OWNER DECISION REQUIRED** |
+| Backup va uchinchi tomon nusxalaridan o'chirish muddati/imkoniyati | **OWNER DECISION REQUIRED** |
+| O'chirishni kim bajarishi va bajarilganini qayd etish | **OWNER DECISION REQUIRED** |
+
+Suhbat paytida qatnashchi to'xtash yoki savoldan voz kechishni so'rasa, suhbat darhol to'xtatiladi va keyingi qayd olinmaydi. Suhbatdan keyingi withdrawal/deletion va'dasi hozir berilmaydi: participant code orqali qaydlarni topish, qisman tahlil qilingan ma'lumot, zaxira nusxalari va butunlay o'chirish imkoniyati bo'yicha jarayon tasdiqlanishi lozim. Bu tartib Information Sheet va rozilik matnida recruitmentdan oldin bir xil qilib tushuntiriladi.
+
+Jarayon tasdiqlanmaguncha ishtirokchi jalb qilinmasin va suhbat o'tkazilmasin.
+
+## 7. Backup va uchinchi tomon servislar
+
+- Backup siyosati, saqlash joyi, shifrlash, kirish va avtomatik nusxalarni o'chirish sanasi: **OWNER DECISION REQUIRED**.
+- Backup yaratilsa, u alohida boshqariladigan nusxa deb qaralsin; asosiy faylni o'chirish backup'dan ham o'chdi degani emas.
+- Audio/video va avtomatik transkripsiya rejalashtirilmagan. Bulutli transkripsiya, AI yordamchisi yoki generativ AI'ga participant notes yuborish taqiqlansin, toki loyiha egasi aniq tasdiqlab, privacy/security va vendor shartlari tekshirilmaguncha.
+- Videoaloqa, tarjima, survey yoki fayl almashish vositalari hali tanlanmagan. Uchinchi tomon ishlatilishidan oldin provayder, data location, kim kira olishi, retention/deletion, sub-processor va breach shartlari ko'rib chiqilsin.
+- Interpreterni jalb qilish zarur bo'lsa, uning maxfiylik majburiyati, ishtirokchi roziligi va ma'lumotga kirish doirasi oldindan tasdiqlansin.
+- Uchinchi tomon servisi tanlash va tasdiqlash uchun mas'ul shaxs: **OWNER DECISION REQUIRED**.
+
+## 8. Ma'lumot yo'qolishi yoki ruxsatsiz kirish
+
+Bu bo'lim incident response'ning taklif etilayotgan minimal yo'nalishidir; u tasdiqlangan incident siyosati yoki huquqiy bildirish muddati emas.
+
+Ma'lumot yo'qolishi, noto'g'ri ulashilishi, ruxsatsiz kirish yoki noto'g'ri shaxsga yuborilishi gumon qilinsa:
+
+1. Yangi yig'ish va ulashishni vaqtincha to'xtatib, mavjud kirish huquqlarini xavfsiz tarzda cheklash.
+2. Belgilangan incident lead va loyiha egasiga tasdiqlangan maxfiy kanal orqali zudlik bilan xabar berish. Mas'ul shaxs/kanal: **OWNER DECISION REQUIRED**.
+3. Voqea va ko'rilgan choralarni xavfsiz qayd etish; keraksiz nusxa yaratmaslik va dalillarni o'zgartirmaslik.
+4. Qaysi ma'lumot, nusxa, xizmat va ishtirokchilar ta'sirlanganini faqat vakolatli shaxslar aniqlashi.
+5. Malakali privacy/security/legal mutaxassisi bilan xavfni va har qanday tashqi xabarnoma majburiyatini baholash; o'zboshimchalik bilan qonuniy muddat yoki majburiyat e'lon qilmaslik.
+6. Ishtirokchilarga xabar berish zarurati, mazmuni, kim yuborishi va qachon yuborishi bo'yicha loyiha egasi hamda mutaxassis qarorini olish.
+7. Qayta boshlashdan oldin sababni bartaraf etish, kirishlarni tekshirish va loyiha egasi tasdig'ini olish.
+
+Incident lead, eskalatsiya yo'li, javob va xabarnoma muddati, tashqi aloqa egasi hamda qayta boshlash vakolati: **OWNER DECISION REQUIRED**. Bu reja hech qanday yuridik xulosa bermaydi.
+
+## 9. Fieldworkdan oldingi owner approval gate
+
+Quyidagilar tasdiqlanmaguncha hujjatlar DRAFT bo'lib qoladi va tadqiqot boshlanmaydi:
+
+- [ ] Research protocol va faqat 18+ ishtirokchi qoidasi.
+- [ ] Participant Information Sheet va recruitment invitation matnlari.
+- [ ] Rozilik matni, withdrawal va deletion tushuntirishi.
+- [ ] Storage platformasi/data location va minimal xavfsizlik sozlamalari.
+- [ ] Mas'ul shaxslar, ruxsatli foydalanuvchilar va incident aloqa kanali.
+- [ ] Har bir ma'lumot toifasining retention/deletion jadvali, jumladan backup va uchinchi tomon nusxalari.
+- [ ] Uchinchi tomon servislaridan foydalanish yoki foydalanmaslik.
+- [ ] Intervyu o'tkazuvchi va zarur maxfiylik/huquqiy ko'rik.
+
+**Hozirgi holat:** saqlash platformasi, mas'ul shaxs, kirish ro'yxati, muddatlar, withdrawal/deletion jarayoni va incident aloqa yo'li belgilanmagan. Ularning barchasi **OWNER DECISION REQUIRED**.

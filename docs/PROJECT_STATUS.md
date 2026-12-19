@@ -5,7 +5,7 @@
 **Branch:** main
 **Repository implementation:** None
 **Coding authorized:** No
-**Last audited remote commit before this documentation update:** 496db97a270d1251d068ed8e5aee5ee2d3fed4da
+**Last audited remote commit before this documentation update:** 67a9921cd51a6794ed177ff2ff2f36763bcaae3b
 **Current phase:** Phase I - Pre-development
 **Current stage:** Stage 2 - Market and Competitor Research
 **Stage status:** IN_PROGRESS
@@ -39,7 +39,7 @@
 
 - Stage 0 was accepted on 2026-12-19.
 - The project owner approved the Stage 1 strategic foundation on 2026-12-19; unresolved product and business decisions remain open.
-- Stage 2 is in progress. The initial secondary-source report and cited public-source competitor workflow audit are available in `docs/research/`. The adult-only interview protocol is drafted at [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md); no recruitment, interviews, participant data collection or findings exist.
+- Stage 2 is in progress. The adult-only interview protocol, participant information sheet, two recruitment invitation variants and draft data-handling/retention plan are available in `docs/research/`. All three new participant-pack documents are `DRAFT`; owner approval is pending. No recruitment, interviews, participant data collection or findings exist.
 
 ## Blockers
 
@@ -63,17 +63,20 @@
 
 ## Last completed task
 
-Stage 2 adult-only primary research protocol was prepared after verifying `HEAD` and `origin/main` at `496db97a270d1251d068ed8e5aee5ee2d3fed4da`; fieldwork has not started.
+Stage 2 participant research pack drafts were prepared after verifying `HEAD` and `origin/main` at `67a9921cd51a6794ed177ff2ff2f36763bcaae3b`; fieldwork has not started.
 
 ## Current unfinished task
 
-Stage 2 is in progress. The desk-research baseline, competitor audit and draft primary research protocol are documented. Owner review and approved data-handling arrangements are required before recruitment; no participant has been contacted and no interview data or findings have been collected.
+Stage 2 is in progress. The desk-research baseline, competitor audit, primary research protocol and three participant-pack drafts are documented. Owner review of wording, consent, storage/access, retention/deletion and interviewer responsibilities is required before recruitment; no participant has been contacted and no interview data or findings have been collected.
 
 ## Files created or updated in the latest documentation task
 
-- [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md) - added an adult-only exploratory interview protocol with consent, privacy, guides, coding and reporting structure.
-- [PROJECT_STATUS.md](PROJECT_STATUS.md) - recorded the protocol, no-fieldwork status and latest audited remote commit.
-- [WORK_LOG.md](WORK_LOG.md) - recorded preparation scope, safeguards and next steps.
+- [PARTICIPANT_INFORMATION_SHEET.md](research/PARTICIPANT_INFORMATION_SHEET.md) - drafted participant-facing information, rights, privacy limitations and unfilled contact fields.
+- [RECRUITMENT_INVITATION.md](research/RECRUITMENT_INVITATION.md) - drafted separate neutral consumer and provider invitations with an owner-approved contact placeholder.
+- [RESEARCH_DATA_HANDLING_PLAN.md](research/RESEARCH_DATA_HANDLING_PLAN.md) - documented proposed data categories and handling controls; storage, access, retention, deletion and incident owners remain undecided.
+- [PROJECT_EXECUTION_ROADMAP.md](PROJECT_EXECUTION_ROADMAP.md) - made owner review of the research pack and outstanding data decisions the next gate before outreach.
+- [PROJECT_STATUS.md](PROJECT_STATUS.md) - recorded the three drafts, no-fieldwork status and latest audited remote commit.
+- [WORK_LOG.md](WORK_LOG.md) - recorded preparation scope, safeguards and pending owner decisions.
 
 ## Decisions made
 
@@ -87,4 +90,4 @@ See [OPEN_DECISIONS.md](OPEN_DECISIONS.md).
 
 ## Next recommended action
 
-Continue Stage 2 with consent-based consumer/provider research and targeted follow-up to the unknowns in [COMPETITOR_WORKFLOW_AUDIT.md](research/COMPETITOR_WORKFLOW_AUDIT.md). Stage 3 remains not started and coding remains unauthorized.
+Obtain owner review of the [participant information sheet](research/PARTICIPANT_INFORMATION_SHEET.md), [recruitment invitations](research/RECRUITMENT_INVITATION.md) and [data-handling plan](research/RESEARCH_DATA_HANDLING_PLAN.md), including the outstanding retention, storage, access and contact-owner decisions. Do not recruit or begin fieldwork before approval. Stage 2 remains in progress, Stage 3 remains not started and coding remains unauthorized.

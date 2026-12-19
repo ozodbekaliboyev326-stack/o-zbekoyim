@@ -1,0 +1,69 @@
+# Ishtirokchi uchun ma'lumot varaqasi
+
+**Hujjat holati:** DRAFT
+**Maqsadli ishtirokchilar:** Faqat 18 yosh va undan kattalar
+**Suhbat davomiyligi:** Taxminan 30–45 daqiqa
+**Holat:** Loyiha egasi tasdig'ini kutmoqda; hozircha tarqatilmaydi
+
+## Tadqiqot nima haqida?
+
+O'zbekoyim O'zbekistondagi ayollar va qizlar uchun mo'ljallangan, ko'p yo'nalishli raqamli ekotizimdir. Uning uzoq muddatli yo'nalishlariga mahsulotlar, go'zallik va shaxsiy parvarish, sog'liq va farovonlik, ta'lim, kasb va bandlik, tadbirkorlik, tadbirlar, uy va oila xizmatlari, moliyaviy va huquqiy yordam, onalik va oila, turmush tarzi va hobbi, hamjamiyat va ko'mak kiradi. Bularning barchasi bitta suhbatda muhokama qilinishi shart emas; ro'yxat MVP yoki ustuvor kategoriya tanlanganini anglatmaydi.
+
+Ushbu tadqiqot kattalarning tegishli mahsulot, xizmat, bilim yoki imkoniyatni qanday izlashini; provayderlarning o'z takliflarini qanday tanitishi va boshqarishini; hamda bu jarayonlarda qanday ehtiyoj va qiyinchiliklar bo'lishini tushunishga qaratilgan. Bu reklama yoki sotuv suhbati emas. Tadqiqot hozircha biror kategoriya, shahar yoki biznes modelini tanlamaydi.
+
+## Kimlar qatnashishi mumkin?
+
+- Tadqiqotda faqat **18 yosh yoki undan kattalar** qatnashishi mumkin.
+- Iste'molchi suhbatiga O'zbekistonda tegishli mahsulot, xizmat, ta'lim yoki boshqa imkoniyatni yaqinda izlagan yoki tanlagan kattalar taklif qilinishi mumkin.
+- Provayder suhbatiga mahsulot, xizmat, kurs, tadbir yoki boshqa imkoniyatni taklif qilish, mijoz/qatnashchilarni topish yoxud kundalik ish jarayonlarini boshqarishda yaqinda qatnashgan kattalar taklif qilinishi mumkin.
+- 18 yoshga to'lmaganlar, yoshi 18 dan kattaligi tasdiqlanmaganlar yoki yoshi noaniq bo'lganlar jalb qilinmaydi. Ota-ona yoki vasiy roziligi bu tadqiqot doirasida voyaga yetmaganlarni qatnashtirishga ruxsat bermaydi.
+
+## Ishtirok ixtiyoriy
+
+Qatnashish yoki qatnashmaslik o'zingizning tanlovingiz. Suhbat davomida istalgan savolga javob bermaslik, tanaffus qilish yoki suhbatni istalgan payt to'xtatish mumkin. Buning uchun sabab ko'rsatish shart emas va rad etish kundalik xizmatlar yoki munosabatlaringizga ta'sir qilmaydi.
+
+Suhbatdan keyin ishtirokni qaytarib olish, qaydlarni topish va o'chirish bo'yicha aniq tartib hali tasdiqlanmagan. Bu tartib, muddat va murojaat kanali loyiha egasi tomonidan tasdiqlanib, ishtirokchilarni jalb qilishdan oldin sizga tushuntiriladi. Hozircha suhbatdan keyingi o'chirish muddati yoki natijani kafolatlovchi va'da berilmaydi.
+
+## Suhbatda nimalar so'raladi?
+
+Sizdan yaqinda yuz bergan, o'zingiz boshdan kechirgan vaziyat haqida gapirib berish so'ralishi mumkin: nimani izlaganingiz yoki qanday taklifni taqdim etganingiz, qaysi yo'llarni sinab ko'rganingiz, nimani tanlaganingiz va natija qanday bo'lgani.
+
+Suhbat taxminan 30–45 daqiqa davom etishi rejalashtirilgan. Bu taxminiy vaqt bo'lib, suhbatni davom ettirishga majbur emassiz.
+
+## Qanday ma'lumot qayd etiladi?
+
+Ishtirok etishga rozilik bersangiz, tadqiqotchi suhbat mazmunidan qisqa, kod bilan belgilangan qaydlar olishi mumkin. Qaydlar ehtiyoj, maqsad, amaldagi muqobillar, qiyinchiliklar, tanlov mezonlari va umumiy natija kabi mavzularni qamrab olishi mumkin. Zarur bo'lsa, faqat keng toifa yoki hudud qayd etiladi.
+
+Quyidagilar so'ralmaydi yoki qayd etilmaydi:
+
+- To'liq ism, shaxsiy identifikatsiya raqami, tug'ilgan sana yoki hujjat nusxasi.
+- Uy manzili, akkaunt paroli, mijoz, bemor, o'quvchi yoki hamkasblarning ismi va aloqa ma'lumotlari.
+- Tibbiy hujjatlar, tashxis, huquqiy ish tafsilotlari, bank/soliq ma'lumotlari yoki boshqa shaxsiy va sezgir hujjatlar.
+- Shaxsiy xabarlar, ekran tasvirlari yoki boshqa odamga tegishli ma'lumotlar.
+
+Shaxsiy yoki sezgir tafsilotlarni o'zingiz aytib yuborsangiz, tadqiqotchi suhbatni umumiy mavzuga qaytaradi va bunday tafsilotlarni qaydlarga kiritmasligi kerak.
+
+## Audio va video yozuvi
+
+Suhbat audio yoki videoga yozilmaydi. Suhbatni yozib olish yoki avtomatik transkripsiya qilish ushbu loyihaning hozirgi rejasiga kirmaydi. Bunday o'zgarish bo'lsa, u alohida tasdiqlanishi va sizdan oldindan alohida rozilik olinishi kerak.
+
+## Ma'lumotlardan foydalanish
+
+Kodlangan qaydlar iste'molchi va provayderlarning ehtiyojlari, amaldagi usullari va qiyinchiliklarini tushunish uchun tahlil qilinishi rejalashtirilgan. Natijalar umumiy mavzular shaklida beriladi; ism va bevosita aniqlovchi ma'lumotlar kiritilmaydi, tanib olishga olib kelishi mumkin bo'lgan tafsilotlar umumlashtiriladi.
+
+Suhbatlar statistika, butun bozor vakilligi yoki sizning fikringizni tasdiqlash uchun ishlatilmaydi. Ishtirok etish mahsulot, xizmat, ish, mijoz, imtiyoz yoki kelajakdagi qarorlarga ta'sir ko'rsatishni va'da qilmaydi.
+
+## Maxfiylik va uning cheklovlari
+
+Tadqiqot qaydlarida ismingiz bo'lmasligi va ularga kirish cheklanishi rejalashtirilgan, biroq saqlash joyi, kirish huquqiga ega shaxslar va saqlash muddati hali loyiha egasi tomonidan belgilanmagan. Shu sababli hozircha mutlaq maxfiylik yoki ma'lumotni ma'lum muddatda o'chirish haqida va'da berilmaydi.
+
+Keng kontekst ham ba'zan kimligini bilishga yordam berishi mumkin. Hisobotda bunday tafsilotlar olib tashlanishi yoki umumlashtirilishi kerak. Huquqiy talablar va maxfiylikning boshqa cheklovlari bo'yicha malakali mutaxassis ko'rigi talab etilishi mumkin; bu varaqa huquqiy maslahat emas.
+
+## Savollar va aloqa
+
+**Mas'ul shaxs:** [OWNER DECISION REQUIRED — tasdiqlangan mas'ul shaxs]
+**Aloqa usuli:** [OWNER DECISION REQUIRED — tasdiqlangan aloqa kanali]
+
+Mas'ul shaxs va aloqa kanali loyiha egasi tomonidan tasdiqlanmaguncha, ushbu varaqa ishtirokchilarga tarqatilmaydi va tadqiqotga ro'yxatdan o'tish uchun ishlatilmaydi.
+
+**Muhim:** Ushbu hujjat DRAFT. Loyiha egasi tadqiqot protokoli, invitation, rozilik matni, ma'lumotlarni saqlash/kirish, saqlash muddati va o'chirish tartibi hamda intervyu o'tkazuvchining mas'uliyatini ko'rib chiqmaguncha recruitment va fieldwork boshlanmaydi.
