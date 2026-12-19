@@ -63,7 +63,7 @@
 
 ## Last completed task
 
-Stage 2 OR-03 consent-method and consent-record disclosures aligned on 2026-12-19 after fetching `origin` and verifying local `main` and `origin/main` at `03ea64f7a03fe3892d52655c1b0503dd558579b1`, with a clean worktree and no divergence. OR-03 remains unresolved; Stage 2, Stage 3, coding authorization and all open-decision statuses were preserved.
+Stage 2 OR-05 researcher/interviewer responsibilities aligned on 2026-12-19 after fetching `origin` and verifying local `main` and `origin/main` at `5de05578ac704b92785efdb66bf452426db3141a`, with a clean worktree and no divergence. OR-05 remains unresolved; Stage 2, Stage 3, coding authorization and all open-decision statuses were preserved.
 
 ## Current unfinished task
 
@@ -71,13 +71,12 @@ Stage 2 is in progress. The desk-research baseline, competitor workflow audit, s
 
 ## Files created or updated in the latest documentation task
 
-- [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md) - marked the consent method and record handling as owner decisions; removed wording that treated an oral checklist as selected.
-- [PARTICIPANT_INFORMATION_SHEET.md](research/PARTICIPANT_INFORMATION_SHEET.md) - added open consent-method and consent-record handling disclosures.
-- [RECRUITMENT_INVITATION.md](research/RECRUITMENT_INVITATION.md) - added consent-method placeholders to both draft invitations.
-- [RESEARCH_DATA_HANDLING_PLAN.md](research/RESEARCH_DATA_HANDLING_PLAN.md) - left consent-record creation, fields, storage, access and retention undecided.
-- [STAGE_2_OWNER_REVIEW_DECISION_SHEET.md](research/STAGE_2_OWNER_REVIEW_DECISION_SHEET.md) - updated OR-03 and its cross-document comparison without making an owner decision.
+- [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md) - aligned researcher duties, preparation, confidentiality and incident escalation while leaving appointment details open.
+- [PARTICIPANT_INFORMATION_SHEET.md](research/PARTICIPANT_INFORMATION_SHEET.md) - disclosed researcher responsibilities and unresolved identity, preparation and contact details.
+- [RESEARCH_DATA_HANDLING_PLAN.md](research/RESEARCH_DATA_HANDLING_PLAN.md) - aligned role assignment, confidentiality obligations and incident reporting.
+- [STAGE_2_OWNER_REVIEW_DECISION_SHEET.md](research/STAGE_2_OWNER_REVIEW_DECISION_SHEET.md) - updated OR-05, OR-12 and the responsibility comparison without appointing anyone.
 - [PROJECT_STATUS.md](PROJECT_STATUS.md) - recorded the latest documentation task and preserved current stage gates.
-- [WORK_LOG.md](WORK_LOG.md) - recorded the OR-03 clarification without changing historical entries.
+- [WORK_LOG.md](WORK_LOG.md) - recorded the OR-05 clarification without changing historical entries.
 
 ## Files from the previous participant-pack task
 

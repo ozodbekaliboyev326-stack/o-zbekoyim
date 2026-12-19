@@ -485,3 +485,24 @@ The next AI model must:
 
 **Next authorized task:**
 - The project owner resolves OR-03, including the consent method, approved wording and whether/what consent record is created. Define its storage, access and retention before any participant-facing material is approved or fieldwork begins.
+
+### Aligning the OR-05 researcher responsibilities
+
+**Date:** 2026-12-19
+**Source HEAD verified:** `5de05578ac704b92785efdb66bf452426db3141a`
+**Current stage:** Stage 2 - Market and Competitor Research
+**Stage 2 status:** IN_PROGRESS
+**Stage 3 status:** NOT_STARTED
+**Coding authorized:** No
+
+**Completed:**
+- Aligned the researcher/interviewer baseline duties, required preparation topics and confidentiality commitment across the protocol, participant information sheet and data-handling plan.
+- Clarified that suspected incidents are promptly reported to the designated incident lead and project owner using an approved confidential channel.
+- Updated OR-05, OR-12 and the owner-sheet comparison. Names, titles, appointment, preparation evidence, confidentiality terms and incident contact details remain owner decisions; no OR or DEC decision was approved or changed.
+
+**Safeguards:**
+- No person was appointed or contacted; no recruitment, interview or data collection occurred.
+- Stage 2 remains in progress; Stage 3 and development have not started.
+
+**Next authorized task:**
+- The project owner resolves OR-05 and OR-12: appoint the researcher/interviewer and incident lead, approve role scope and preparation evidence, confidentiality obligations and the confidential incident-reporting route. Keep fieldwork blocked until the related materials and any required reviews are complete.

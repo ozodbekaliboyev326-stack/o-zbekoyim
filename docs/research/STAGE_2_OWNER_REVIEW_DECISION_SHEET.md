@@ -100,7 +100,7 @@ For each item, select one response and write any conditions. Leave the approval 
 
 **Why this is needed:** A named, prepared person must confirm adult eligibility and consent, follow neutral prompts, avoid collecting sensitive details, protect notes and escalate discomfort or incidents.
 
-**Current state:** No interviewer/researcher is named. The protocol describes interviewer conduct, and the data plan assigns proposed minimum roles, but identities, authority, training, confidentiality expectations and escalation responsibility remain `OWNER DECISION REQUIRED`.
+**Current state:** No interviewer/researcher is named. The protocol, participant sheet and data plan now use the same proposed baseline: follow the approved protocol/consent process; use adult-only, neutral and data-minimizing practice; complete owner-approved preparation; accept confidentiality obligations before contact or data access; and report incidents promptly to the designated incident lead and project owner. The person's identity/title, scope, preparation evidence, confidentiality commitment and incident route remain `OWNER DECISION REQUIRED`.
 
 | Option | Benefit | Risk or trade-off |
 |---|---|---|
@@ -113,7 +113,7 @@ For each item, select one response and write any conditions. Leave the approval 
 
 **Owner response:** ☐ Owner ☐ Internal researcher ☐ External researcher ☐ Defer
 
-**Name, role, responsibilities and conditions:** __________________________________________
+**Name/title, role scope and duties, preparation evidence, confidentiality commitment, incident-reporting route and conditions:** __________________________________________
 
 **Approval date:** ____________________
 
@@ -245,7 +245,7 @@ For each item, select one response and write any conditions. Leave the approval 
 
 **Why this is needed:** The team needs an accountable person and route for a lost device, unauthorized access, mistaken disclosure, accidental collection of sensitive data or a participant’s information being sent to the wrong place.
 
-**Current state:** The data plan proposes pausing collection/sharing, restricting access and escalating to an incident lead and project owner, but no incident lead, contact route, decision authority or qualified reviewer is named. No reporting deadline or legal notification obligation has been established.
+**Current state:** The protocol and data plan require the researcher/interviewer to pause collection or sharing as appropriate and promptly report a suspected incident to the designated incident lead and project owner through an approved confidential channel. No incident lead, route, decision authority or qualified reviewer is named. No legal notification obligation has been established.
 
 | Option | Benefit | Risk or trade-off |
 |---|---|---|
@@ -276,8 +276,8 @@ The comparison below records alignment gaps, not owner decisions. No gap is reso
 | Withdrawal during and after interview | During interview: stop and remove notes from working analysis where practicable; post-interview process must be defined | Post-interview process is explicitly unapproved; no deletion promise | Owner-decision placeholder is present; final process and terms are not yet stated | Withdrawal window, deletion scope, backup handling and responsible person are undecided | **Unresolved fieldwork blocker, not a confirmed contradiction.** Decide OR-10 and replace the placeholder with approved terms consistently before any invitation is sent. Clarify that stopping during the interview and withdrawing after it are different processes. |
 | Privacy, confidentiality and data minimization | Coded notes, no direct identifiers, no sensitive histories, restricted approved storage; no absolute promise | Describes coded notes and limits to confidentiality; storage, access list and retention remain unknown | Asks recipients not to send personal/sensitive data, but does not describe coded notes, access limits or retention | Describes minimum data and proposed controls; platform and people with access remain undecided | **Disclosure gap.** Decide OR-07 through OR-09 and make the invitation and information sheet accurately explain what is collected, who can access it and the limits. Do not claim a control before verifying it. |
 | Storage, retention and deletion | No storage platform or retention period selected; collection is blocked until controls are approved | States platform, access and duration are unknown; makes no deletion-time promise | Does not state storage, retention or deletion terms | Explicit `OWNER DECISION REQUIRED` for platform, retention, deletion and backup copies | **Aligned as unresolved, but fieldwork-blocking.** Decide OR-07 through OR-11 before collecting any participant data. Do not invent a duration or promise complete deletion from backups. |
-| Contact and responsible people | Requires owner approval before outreach; no named researcher or channel | Owner-decision placeholders for responsible person and contact method | Both variants have unfilled owner-approved contact placeholders | Researcher, contact handler, storage administrator and incident lead are unassigned | **Aligned as unresolved.** Decide OR-05, OR-06, OR-08 and OR-12; fill only approved, monitored details before distributing anything. |
-| Accidental sensitive-data collection or incident | Interviewer is told to redirect and omit volunteered sensitive details; no named escalation role | Says interviewer should redirect and not record sensitive details | Warns not to send personal or sensitive information; no incident route | Proposes pause/restrict/escalate steps, but owner, incident lead and external notification decisions are open | **Responsibility gap.** Decide OR-05 and OR-12. Approve an operational response and qualified-review path; this sheet makes no legal notification conclusion. |
+| Contact and responsible people | Researcher/interviewer and escalation duties described; names, titles and channel remain owner decisions | Researcher/interviewer and incident escalation are described; names, titles and contact channel remain placeholders | Both variants have unfilled owner-approved contact placeholders | Researcher, contact handler, storage administrator and incident lead are unassigned | **Aligned as unresolved.** Decide OR-05, OR-06, OR-08 and OR-12; fill only approved, monitored details before distributing anything. |
+| Accidental sensitive-data collection or incident | Researcher/interviewer must redirect/omit sensitive details and report suspected incidents to the designated incident lead and project owner; identities/channel unassigned | Researcher/interviewer must avoid sensitive details and promptly report suspected incidents to the designated incident lead and project owner; identities/channel unassigned | Warns not to send personal or sensitive information; no incident route | Researcher/interviewer reports to incident lead and project owner; identities, channel and external-notification decisions remain open | **Responsibility path aligned, assignees unresolved.** Decide OR-05 and OR-12; approve the people and channel and any required qualified review. This sheet makes no legal-notification conclusion. |
 
 ### Summary of review findings
 

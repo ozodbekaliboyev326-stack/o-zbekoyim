@@ -53,11 +53,13 @@ Texnik vosita va sozlamalar tekshirilmaguncha, ushbu hujjat ma'lumot shifrlangan
 
 | Vazifa | Taklif etilayotgan eng kam vakolat | Egasi |
 |---|---|---|
+| Tadqiqotchi/intervyuer tayinlash va tayyorlash | Tasdiqlangan protokol va rozilik tartibi, 18+ eligibility, betaraf intervyu, privacy/data minimization, ishtirokchi noqulayligi va hodisa eskalatsiyasi bo'yicha tasdiqlangan tayyorgarlikdan o'tgan shaxs | Shaxs, lavozim, vakolat doirasi, tayyorgarlik dalili va tasdiqlovchi: **OWNER DECISION REQUIRED** |
 | Research notes yaratish va tahlil qilish | Faqat tasdiqlangan interviewer/researcher; faqat o'ziga kerakli kodlangan notes | Ism va vakolat: **OWNER DECISION REQUIRED** |
+| Maxfiylik majburiyati | Tadqiqotchi/intervyuer ishtirokchi bilan bog'lanish yoki ma'lumotga kirishdan oldin tasdiqlangan maxfiylik talablarini qabul qiladi va ularga amal qiladi | Majburiyat doirasi/shakli va bajarilganini tekshiruvchi: **OWNER DECISION REQUIRED** |
 | Saqlash joyi va ruxsatlarni boshqarish | Tasdiqlangan data/storage administrator; research mazmuniga kirishi zarur bo'lmasa, mazmunni ko'rmasin | Ism va vakolat: **OWNER DECISION REQUIRED** |
 | Recruitment/scheduling ma'lumoti | Alohida saqlangan vaqtinchalik kontaktlarga faqat zarur bo'lgan vakolatli xodim | Ism va vakolat: **OWNER DECISION REQUIRED** |
 | Rozilik va withdrawal murojaatlari | Tasdiqlangan mas'ul shaxs qabul qilib, kelishilgan jarayon bo'yicha yo'naltiradi | Mas'ul shaxs va aloqa yo'li: **OWNER DECISION REQUIRED** |
-| Privacy/security incident | Belgilangan incident lead ma'lumotni cheklaydi va kerakli qaror egalariga xabar beradi | Incident lead va aloqa kanali: **OWNER DECISION REQUIRED** |
+| Privacy/security incident | Tadqiqotchi/intervyuer yig'ish yoki ulashishni zarur bo'lsa to'xtatib, hodisa haqida belgilangan incident lead va loyiha egasiga tasdiqlangan maxfiy kanal orqali zudlik bilan xabar beradi; incident lead javobni muvofiqlashtiradi | Incident lead, loyiha egasi bilan vazifa taqsimoti va aloqa kanali: **OWNER DECISION REQUIRED** |
 | Yakuniy hisobotni chiqarish | Disclosure-risk tekshiruvidan keyin vakolatli reviewer va loyiha egasi ko'rib chiqadi | Reviewer va tasdiqlovchi: **OWNER DECISION REQUIRED** |
 
 Bir odam bir nechta vazifani bajarishi mumkin, ammo vazifalar, ism va kirish huquqi fieldworkdan oldin yozma ravishda tasdiqlanishi kerak. Keng jamoaviy yoki barcha-tashkilotga ochiq kirish berilmasin.
@@ -106,7 +108,7 @@ Bu bo'lim incident response'ning taklif etilayotgan minimal yo'nalishidir; u tas
 Ma'lumot yo'qolishi, noto'g'ri ulashilishi, ruxsatsiz kirish yoki noto'g'ri shaxsga yuborilishi gumon qilinsa:
 
 1. Yangi yig'ish va ulashishni vaqtincha to'xtatib, mavjud kirish huquqlarini xavfsiz tarzda cheklash.
-2. Belgilangan incident lead va loyiha egasiga tasdiqlangan maxfiy kanal orqali zudlik bilan xabar berish. Mas'ul shaxs/kanal: **OWNER DECISION REQUIRED**.
+2. Tadqiqotchi/intervyuer belgilangan incident lead va loyiha egasiga tasdiqlangan maxfiy kanal orqali zudlik bilan xabar beradi. Mas'ul shaxslar/kanal: **OWNER DECISION REQUIRED**.
 3. Voqea va ko'rilgan choralarni xavfsiz qayd etish; keraksiz nusxa yaratmaslik va dalillarni o'zgartirmaslik.
 4. Qaysi ma'lumot, nusxa, xizmat va ishtirokchilar ta'sirlanganini faqat vakolatli shaxslar aniqlashi.
 5. Malakali privacy/security/legal mutaxassisi bilan xavfni va har qanday tashqi xabarnoma majburiyatini baholash; o'zboshimchalik bilan qonuniy muddat yoki majburiyat e'lon qilmaslik.

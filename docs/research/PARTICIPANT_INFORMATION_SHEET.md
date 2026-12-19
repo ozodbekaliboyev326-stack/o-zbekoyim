@@ -57,6 +57,16 @@ Kodlangan qaydlar iste'molchi va provayderlarning ehtiyojlari, amaldagi usullari
 
 Suhbatlar statistika, butun bozor vakilligi yoki sizning fikringizni tasdiqlash uchun ishlatilmaydi. Ishtirok etish mahsulot, xizmat, ish, mijoz, imtiyoz yoki kelajakdagi qarorlarga ta'sir ko'rsatishni va'da qilmaydi.
 
+## Tadqiqotchi va javobgarlik
+
+**Tadqiqotchi/intervyuer:** [OWNER DECISION REQUIRED — loyiha egasi tasdiqlagan shaxs, lavozim va vazifa doirasi]
+
+Tadqiqotchi faqat tasdiqlangan protokol va rozilik tartibiga amal qilishi, 18+ talabini tekshirishi, betaraf savollar berishi, maxfiy yoki aniqlovchi tafsilotlarni qayd etmasligi va faqat tasdiqlangan ma'lumot bilan ishlash tartibidan foydalanishi kerak. Ishtirokchi noqulaylik sezsa, suhbatni to'xtatishi yoki tanaffus qilishi mumkin.
+
+Tadqiqotchi ishtirokchi bilan bog'lanish yoki ma'lumotga kirishdan oldin loyiha egasi tasdiqlagan tayyorgarlikdan o'tishi va maxfiylik majburiyatini qabul qilishi kerak. Tayyorgarlik mezoni, dalili va majburiyat shakli: [OWNER DECISION REQUIRED].
+
+Ma'lumot yo'qolishi, ruxsatsiz kirish, noto'g'ri ulashish yoki xato ma'lumot yig'ish gumoni bo'lsa, tadqiqotchi tegishli yig'ish/ulashishni to'xtatib, belgilangan incident lead (hodisa bo'yicha mas'ul) va loyiha egasiga tasdiqlangan maxfiy kanal orqali zudlik bilan xabar berishi kerak. Mas'ullar, lavozimlar va kanal: [OWNER DECISION REQUIRED].
+
 ## Maxfiylik va uning cheklovlari
 
 Tadqiqot qaydlarida ismingiz bo'lmasligi va ularga kirish cheklanishi rejalashtirilgan, biroq saqlash joyi, kirish huquqiga ega shaxslar va saqlash muddati hali loyiha egasi tomonidan belgilanmagan. Shu sababli hozircha mutlaq maxfiylik yoki ma'lumotni ma'lum muddatda o'chirish haqida va'da berilmaydi.

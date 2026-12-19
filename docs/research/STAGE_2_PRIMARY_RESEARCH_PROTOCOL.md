@@ -96,6 +96,14 @@ The project’s data-retention decision remains open; this protocol does not est
 
 ## 7. Interview format and interviewer practice
 
+### Researcher/interviewer appointment and accountability
+
+- Named researcher/interviewer, title, authority and scope: **OWNER DECISION REQUIRED**. This protocol does not appoint anyone.
+- The appointed person must follow the approved protocol and consent process; confirm adult eligibility; use neutral prompts; avoid collecting identifying or sensitive details; take only approved coded notes; pause or stop if a participant is uncomfortable; and use only approved data-handling arrangements.
+- Before recruitment, the project owner must verify the person's preparation for the approved protocol, adult eligibility and consent, neutral interviewing, privacy and data minimization, participant discomfort/safeguarding, approved storage, incident response, and any language/interpreter needs. Required preparation level and evidence: **OWNER DECISION REQUIRED**.
+- Before participant contact or data access, the person must accept and follow the project owner's approved confidentiality obligations. Their scope, form and verification record: **OWNER DECISION REQUIRED**.
+- If an incident or erroneous data collection is suspected, the researcher/interviewer must pause collection or sharing as appropriate and promptly notify the designated incident lead and project owner through the approved confidential channel. Names, titles, channel and escalation details: **OWNER DECISION REQUIRED**. Do not make independent legal-notification decisions.
+
 - Suggested format: one-to-one, semi-structured conversation of approximately 30–45 minutes. Treat duration as a planning estimate, not a participant obligation.
 - Let the participant choose an available interview language. Do not assume language fluency; use a competent interpreter only if separately arranged with privacy safeguards and participant agreement.
 - Ask about a specific, recent experience before asking general opinions. Use neutral follow-ups such as “What happened next?” and “Can you give an example?”
