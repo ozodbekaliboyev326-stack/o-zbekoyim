@@ -73,7 +73,7 @@ Stage 2 is in progress. The desk-research baseline, competitor workflow audit, s
 
 - [STAGE_2_OWNER_REVIEW_DECISION_SHEET.md](research/STAGE_2_OWNER_REVIEW_DECISION_SHEET.md) - added OR-08 conditional data-class access boundaries and lifecycle controls; no access option was approved.
 - [RESEARCH_DATA_HANDLING_PLAN.md](research/RESEARCH_DATA_HANDLING_PLAN.md) - documented conditional role/data-class permissions, admin/custodian separation and audit controls.
-- [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md) - aligned notes storage with the approved least-privilege access list.
+- [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md) - documented the proposed least-privilege data-class access matrix, pending owner approval.
 - [PROJECT_STATUS.md](PROJECT_STATUS.md) - recorded the latest documentation task and preserved current stage gates.
 - [WORK_LOG.md](WORK_LOG.md) - recorded the OR-08 review without changing previous entries.
 
