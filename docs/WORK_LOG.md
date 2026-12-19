@@ -506,3 +506,25 @@ The next AI model must:
 
 **Next authorized task:**
 - The project owner resolves OR-05 and OR-12: appoint the researcher/interviewer and incident lead, approve role scope and preparation evidence, confidentiality obligations and the confidential incident-reporting route. Keep fieldwork blocked until the related materials and any required reviews are complete.
+
+### Reviewing OR-07 research storage platform options
+
+**Date:** 2026-12-19
+**Source HEAD verified:** `08d980e96bf6310deb62fa3efad79f4eedd1b3d3`
+**Current stage:** Stage 2 - Market and Competitor Research
+**Stage 2 status:** IN_PROGRESS
+**Stage 3 status:** NOT_STARTED
+**Coding authorized:** No
+
+**Completed:**
+- Compared organization-managed cloud, approved encrypted local/organization-managed storage, another privacy/security-reviewed platform and deferral in the owner decision sheet.
+- Documented verification areas for data locations, encryption/authentication, MFA/least privilege, administrator and third-party access, logs, backups/recovery, export/deletion, data separation, operating cost and qualified local review.
+- Added minimum storage controls to the data-handling plan and kept OR-06 participant contact data separate from research storage.
+- Made a conditional, non-binding recommendation; did not select a provider or approve an OR/DEC decision. DEC-008 and DEC-024 remain unchanged.
+
+**Safeguards:**
+- No participant data was collected; no recruitment, contact, interview or fieldwork occurred.
+- Stage 2 remains in progress; Stage 3 and development have not started.
+
+**Next authorized task:**
+- The project owner decides whether to select a reviewed storage option or defer, after resolving administrator/access ownership, OR-05/OR-06 dependencies and any required qualified local privacy/legal review. Keep data collection blocked until controls and terms are verified.

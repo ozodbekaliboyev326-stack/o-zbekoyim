@@ -36,15 +36,18 @@ Ishtirokchi bunday ma'lumotni o'zi aytib yuborsa, suhbatdosh tafsilotlarni yozma
 
 ## 3. Saqlash joyi va minimal texnik talablar
 
-**Platforma yoki storage joyi: `OWNER DECISION REQUIRED`.** Hosting/data location bo'yicha mavjud DEC-008 holati o'zgartirilmaydi. Saqlash joyi tanlanmaguncha ishtirokchi ma'lumoti to'planmasin.
+**Platforma yoki storage joyi: `OWNER DECISION REQUIRED`.** OR-07 variantlari [Owner Review Decision Sheet](STAGE_2_OWNER_REVIEW_DECISION_SHEET.md)da tahlil qilinadi; bu ro'yxat platforma yoki provayderni tanlamaydi. Hosting/data location bo'yicha mavjud DEC-008 va retention/deletion bo'yicha DEC-024 holatlari o'zgartirilmaydi. Saqlash joyi va minimal nazoratlar tasdiqlanmaguncha ishtirokchi ma'lumoti to'planmasin. OR-06 kontakt kanali tadqiqot notes storage bilan avtomatik ravishda bir platforma deb olinmasin.
 
 Tasdiqlanishi kerak bo'lgan minimal nazoratlar:
 
 - Shaxsiy akkauntlar va umumiy linklardan ko'ra, ruxsat bilan boshqariladigan, himoyalangan saqlash muhiti.
-- Saqlanayotgan va uzatilayotgan ma'lumotni himoyalash imkoniyati; talab va sozlamalarni vakolatli mutaxassis tekshirishi.
-- Least-privilege kirish, kuchli autentifikatsiya, kirish huquqini muntazam ko'rib chiqish va ishdan ketganda darhol bekor qilish.
-- Fayl nusxalari, eksportlar va lokal qurilmalardagi vaqtinchalik nusxalarni nazorat qilish.
-- Qayta tiklash uchun backup zarur bo'lsa, asosiy ma'lumot bilan bir xil darajada cheklangan kirish va alohida deletion muddati.
+- Asosiy, qayta ishlash, support va backup ma'lumotlarining location'ini aniqlash; provider, administrator va subprocessor kirishlarini tekshirish.
+- Saqlanayotgan va uzatilayotgan ma'lumotni shifrlash hamda kuchli autentifikatsiya imkoniyatlarini sozlamalar bilan tekshirish.
+- Hisobga asoslangan kirishda MFA, least-privilege ruxsatlar, alohida foydalanuvchi akkauntlari, ruxsatlarni davriy ko'rib chiqish va rol tugaganda darhol bekor qilish.
+- Kirish, eksport va administrator amallari uchun audit log imkoniyatini, kim ko'rib chiqishi va loglar qancha saqlanishini belgilash.
+- Fayl nusxalari, eksportlar va lokal qurilmalardagi vaqtinchalik nusxalarni nazorat qilish; platformadan ma'lumotni eksport qilish va asosiy nusxa, versiya, eksport, qurilma hamda backup'lardan o'chirish imkoniyatini oldindan tekshirish.
+- Qayta tiklash uchun backup zarur bo'lsa, joylashuvi va tiklash sinovini hujjatlashtirish; asosiy ma'lumot bilan bir xil darajada cheklangan kirish va alohida deletion muddati belgilash.
+- Research notes, rozilik qaydlari (agar yaratilsa) va OR-06 kontakt ma'lumotlarini alohida saqlash/ruxsat chegaralari hamda mustaqil retention/deletion qoidalari bilan boshqarish.
 - Raw notes, consent records va scheduling contacts'ni Git repository, public issue tracker, ochiq cloud folder, shaxsiy email yoki tasdiqlanmagan uchinchi tomon xizmatiga joylamaslik.
 
 Texnik vosita va sozlamalar tekshirilmaguncha, ushbu hujjat ma'lumot shifrlangan yoki xavfsiz platformada saqlanadi deb da'vo qilmaydi.
