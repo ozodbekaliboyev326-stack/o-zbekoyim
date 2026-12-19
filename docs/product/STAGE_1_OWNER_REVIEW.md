@@ -1,10 +1,11 @@
 # O‘zbekoyim Stage 1 — Owner Review
 
-**Document status:** IN_REVIEW
+**Document status:** APPROVED
 **Stage:** Phase I - Stage 1 - Product Strategy
-**Stage status:** IN_PROGRESS
+**Stage status:** APPROVED
 **Coding authorized:** No
-**Purpose:** Request project-owner review. This document does not approve Stage 1.
+**Owner decision date:** 2026-12-19
+**Purpose:** Record the project owner's Stage 1 strategic-foundation approval. This does not approve unresolved product or business decisions.
 
 ## 1. Stage 1 summary
 
@@ -195,9 +196,11 @@ The following active decisions remain open:
 
 PostgreSQL remains in analysis; Django remains the mandatory backend direction.
 
+The owner approval does not approve or resolve these decisions.
+
 ## 17. Stage 1 acceptance checklist
 
-Owner review should confirm or reject each item:
+The checklist is retained as review criteria, not as a second approval gate. The owner's decision and its exact scope are recorded in section 18.
 
 - [ ] Canonical Vision and Mission are used without alteration.
 - [ ] Consumer personas represent research hypotheses, not proven market facts.
@@ -209,19 +212,16 @@ Owner review should confirm or reject each item:
 - [ ] Cancellation, refund, deduplication and domain-outcome rules are acceptable for further analysis.
 - [ ] Strategic risks and resolution stages are understood.
 - [ ] DEC-001, DEC-002, DEC-003, DEC-015, DEC-016 and DEC-026 remain open.
-- [ ] Stage 1 should remain `IN_PROGRESS` until the next explicit review decision.
 
 ## 18. Owner approval section
 
-This section is intentionally left for the project owner.
-
-- **Review decision:** Pending
+- **Review decision:** APPROVED
 - **Decision owner:** Project owner
-- **Decision date:** -
-- **Reviewer comments:** -
-- **Stage 1 status:** IN_REVIEW
-- **Approved scope:** -
-- **Rejected or returned items:** -
-- **Next authorized stage:** Stage 2 only after separate approval
+- **Decision date:** 2026-12-19
+- **Decision basis:** The owner replied “boshla” after being offered approval or revision of the Stage 1 strategy.
+- **Stage 1 status:** APPROVED
+- **Approved scope:** Vision and Mission; consumer and provider segments; persona and JTBD hypotheses; value propositions; positioning boundaries; candidate metrics; strategic risks.
+- **Not approved:** DEC-001 (MVP category), DEC-002 (initial launch market), DEC-003 (initial transaction scope), DEC-015 (commission model), DEC-016 (subscription model) and DEC-026 (North Star Metric). No MVP category, launch city, transaction model, monetization decision or KPI target is selected.
+- **Next authorized stage:** Stage 2 - Market and Competitor Research.
 
-The agent has not approved or completed Stage 1.
+The approval records the strategic foundation only; it is not an approval of the remaining open decisions or application development.

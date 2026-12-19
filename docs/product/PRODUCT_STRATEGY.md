@@ -1,6 +1,8 @@
 # O‘zbekoyim Product Strategy
 
-**Document status:** IN_REVIEW
+**Document status:** APPROVED
+**Owner approval date:** 2026-12-19
+**Approval scope:** Strategic foundation only; this does not approve any open MVP, market, transaction, monetization or KPI decision.
 **Current stage:** Phase I - Stage 1 - Product Strategy
 **Canonical source:** [PROJECT_MASTER_CONTEXT.md](../PROJECT_MASTER_CONTEXT.md)
 **Roadmap:** [PROJECT_EXECUTION_ROADMAP.md](../PROJECT_EXECUTION_ROADMAP.md)
@@ -11,6 +13,8 @@
 O‘zbekoyim is a women-centered digital ecosystem for Uzbekistan that connects users with products, services, education, employment, entrepreneurship, events and communities through one account and a unified discovery experience.
 
 This document defines Stage 1 strategy only. It does not approve an MVP category, launch city, transaction model, monetization model or final technology provider.
+
+The project owner approved this strategic foundation on 2026-12-19. Approval covers the Vision and Mission, consumer and provider segments, persona and JTBD hypotheses, value propositions, positioning boundaries, candidate metrics and strategic risks. It does not close any item in [OPEN_DECISIONS.md](../OPEN_DECISIONS.md).
 
 ## 1A. Vision
 

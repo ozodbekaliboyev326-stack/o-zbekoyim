@@ -2,9 +2,9 @@
 
 **Document status:** IN_REVIEW
 **Current phase:** Phase I - Pre-development
-**Current stage:** Stage 1 - Product Strategy
+**Current stage:** Stage 2 - Market and Competitor Research
 **Stage status:** IN_PROGRESS
-**Next stage:** Stage 2 - Market and Competitor Research
+**Next stage:** Stage 3 - MVP Definition
 **Next stage status:** NOT_STARTED
 **Coding authorized:** No
 **Source hierarchy:** This roadmap implements [PROJECT_MASTER_CONTEXT.md](PROJECT_MASTER_CONTEXT.md) and the project owner's master instructions.
@@ -18,8 +18,8 @@ The repository is the persistent source of truth. The master context remains the
 | Stage | Name | Status | Required evidence |
 |---|---|---|---|
 | 0 | Repository and Documentation Governance | COMPLETED - accepted 2026-12-19 | Repository inventory, document hierarchy, status, decisions, work log and handover |
-| 1 | Product Strategy | IN_PROGRESS | Approved vision, personas, segments and measurable outcomes |
-| 2 | Market and Competitor Research | NOT_STARTED | Evidence-based market and provider findings |
+| 1 | Product Strategy | COMPLETED - approved 2026-12-19 | Approved strategic foundation: vision, segments, persona/JTBD hypotheses, value propositions, positioning boundaries, candidate metrics and risks |
+| 2 | Market and Competitor Research | IN_PROGRESS | Initial secondary-source scan documented; primary consumer/provider evidence and systematic competitor audit remain pending |
 | 3 | MVP Definition | NOT_STARTED | Approved MVP category, market, journeys, P0/P1/P2 scope and exclusions |
 | 4 | Business Model and Operations | NOT_STARTED | Approved provider, verification, moderation, support and revenue model |
 | 5 | Functional Requirements | NOT_STARTED | User stories, rules, states, validation and acceptance criteria |
@@ -79,4 +79,4 @@ No stage may be marked complete from documentation alone. Completion requires:
 
 ## Next authorized task
 
-Complete the Stage 1 Product Strategy document and prepare it for project-owner review. Do not start Stage 2.
+Continue Stage 2 - Market and Competitor Research by validating the hypotheses in [STAGE_2_MARKET_AND_COMPETITOR_RESEARCH.md](research/STAGE_2_MARKET_AND_COMPETITOR_RESEARCH.md) with consumer/provider research and a systematic competitor audit. Do not select an MVP category, launch market, transaction scope, monetization model or KPI target without sufficient evidence and owner approval.

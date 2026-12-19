@@ -181,6 +181,61 @@
 - Request owner review and approval of Stage 1.
 - Do not begin Stage 2 until approval is recorded as an owner decision.
 
+### Stage 1 strategic approval and Stage 2 initiation
+
+**Current phase:** Phase I - Pre-development
+**Current stage:** Stage 2 - Market and Competitor Research
+**Stage 1 status:** APPROVED - strategic foundation only, 2026-12-19
+**Stage 2 status:** IN_PROGRESS
+**Latest verified remote commit before these edits:** 5136b756dcc942cd8b5bfb5718ba9b75f1ed36dc
+**Local/remote status at task start:** Aligned; 0/0 divergence
+**Coding authorized:** No
+
+**Owner-approved Stage 1 scope:**
+- Vision and Mission.
+- Consumer and provider segments.
+- Persona and JTBD hypotheses.
+- Value propositions and positioning boundaries.
+- Candidate metrics and strategic risks.
+
+**Not approved; remains open:** DEC-001, DEC-002, DEC-003, DEC-015, DEC-016 and DEC-026. No MVP category, launch city, transaction model, monetization choice or KPI target was selected.
+
+**Completed in this task:**
+- Recorded the owner-reported “boshla” response on 2026-12-19 as approval of the Stage 1 strategic foundation and authorization to begin Stage 2.
+- Updated the Product Strategy and owner-review decision records with the approval date, scope and exclusions.
+- Synchronized roadmap and project status: Stage 1 `COMPLETED`, Stage 2 `IN_PROGRESS`, Stage 3 `NOT_STARTED`; coding remains unauthorized.
+- Checked the repository, Downloads and session handoff files for the supplied Stage 2 research Markdown file; it was not present, so no research text was fabricated or copied.
+
+**Pending:**
+- The expected downloaded source remains unavailable; after the owner requested authoring the file, an original secondary-source report was created in the following entry.
+- Complete primary consumer/provider research and a systematic competitor audit. The secondary scan alone does not complete Stage 2.
+- Commit and push remain conditional on full validation.
+
+**Next authorized task:**
+- Validate the desk-research baseline and continue Stage 2 evidence gathering. Do not mark Stage 2 complete or begin Stage 3/MVP definition.
+
+### Stage 2 initial desk-research baseline
+
+**Current phase:** Phase I - Pre-development
+**Current stage:** Stage 2 - Market and Competitor Research
+**Stage 1 status:** COMPLETED - approved 2026-12-19
+**Stage 2 status:** IN_PROGRESS
+**Coding authorized:** No
+
+**Completed:**
+- After the expected downloaded research source was not found, followed the owner's instruction to create an original research document rather than claim a verbatim copy.
+- Added `docs/research/STAGE_2_MARKET_AND_COMPETITOR_RESEARCH.md` with an initial secondary-source scan, dated observations, a preliminary competitor/substitute map, evidence caveats, open questions and further-research steps.
+- Used public sources including the World Bank API, DataReportal, Uzbekistan's National Statistics Committee and selected platform pages. Company-scale claims are labeled self-reported; no market size, market share, demand, conversion, or forecast was invented.
+- Kept DEC-001, DEC-002, DEC-003, DEC-015, DEC-016 and DEC-026 `PROPOSED`; no MVP category, city, transaction model, monetization choice or KPI target was selected.
+- Updated the roadmap and status to reflect the report while keeping Stage 2 `IN_PROGRESS` and Stage 3 `NOT_STARTED`.
+
+**Remaining:**
+- Validate the desk-research hypotheses with primary consumer/provider research and a systematic competitor audit.
+- Keep Stage 2 open until its full evidence and acceptance gate is met. Do not begin Stage 3 or application coding.
+
+**Next authorized task:**
+- Review the dated sources and carry out the Stage 2 primary research and structured competitor audit described in the report.
+
 ## Cross-model handover protocol
 
 The next AI model must:
