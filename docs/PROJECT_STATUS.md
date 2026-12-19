@@ -5,7 +5,7 @@
 **Branch:** main
 **Repository implementation:** None
 **Coding authorized:** No
-**Last audited remote commit before this documentation update:** 39588248f811243a6a876793acffc708bf62effd
+**Last audited remote commit before this documentation update:** 496db97a270d1251d068ed8e5aee5ee2d3fed4da
 **Current phase:** Phase I - Pre-development
 **Current stage:** Stage 2 - Market and Competitor Research
 **Stage status:** IN_PROGRESS
@@ -39,7 +39,7 @@
 
 - Stage 0 was accepted on 2026-12-19.
 - The project owner approved the Stage 1 strategic foundation on 2026-12-19; unresolved product and business decisions remain open.
-- Stage 2 is in progress. The initial secondary-source report is available at [STAGE_2_MARKET_AND_COMPETITOR_RESEARCH.md](research/STAGE_2_MARKET_AND_COMPETITOR_RESEARCH.md), and a cited public-source competitor workflow audit is available at [COMPETITOR_WORKFLOW_AUDIT.md](research/COMPETITOR_WORKFLOW_AUDIT.md). Primary consumer/provider research remains outstanding.
+- Stage 2 is in progress. The initial secondary-source report and cited public-source competitor workflow audit are available in `docs/research/`. The adult-only interview protocol is drafted at [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md); no recruitment, interviews, participant data collection or findings exist.
 
 ## Blockers
 
@@ -63,19 +63,17 @@
 
 ## Last completed task
 
-Stage 2 competitor workflow desk audit was documented after verifying `HEAD` and `origin/main` at `39588248f811243a6a876793acffc708bf62effd`; primary consumer/provider research remains outstanding.
+Stage 2 adult-only primary research protocol was prepared after verifying `HEAD` and `origin/main` at `496db97a270d1251d068ed8e5aee5ee2d3fed4da`; fieldwork has not started.
 
 ## Current unfinished task
 
-Stage 2 is in progress. The desk-research baseline and a systematic public-source competitor workflow audit are documented; their hypotheses require validation with consumers and providers. The originally expected download was not found and was not copied.
+Stage 2 is in progress. The desk-research baseline, competitor audit and draft primary research protocol are documented. Owner review and approved data-handling arrangements are required before recruitment; no participant has been contacted and no interview data or findings have been collected.
 
-## Files created or updated in this audit
+## Files created or updated in the latest documentation task
 
-- [COMPETITOR_WORKFLOW_AUDIT.md](research/COMPETITOR_WORKFLOW_AUDIT.md) - new dated public-source comparison and evidence register.
-- [STAGE_2_MARKET_AND_COMPETITOR_RESEARCH.md](research/STAGE_2_MARKET_AND_COMPETITOR_RESEARCH.md) - linked the audit and added the concise competitor inventory.
-- [PROJECT_EXECUTION_ROADMAP.md](PROJECT_EXECUTION_ROADMAP.md) - kept Stage 2 in progress and recorded remaining primary research.
-- [PROJECT_STATUS.md](PROJECT_STATUS.md) - synchronized the audited remote commit and current Stage 2 status.
-- [WORK_LOG.md](WORK_LOG.md) - recorded this audit and its limitations.
+- [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md) - added an adult-only exploratory interview protocol with consent, privacy, guides, coding and reporting structure.
+- [PROJECT_STATUS.md](PROJECT_STATUS.md) - recorded the protocol, no-fieldwork status and latest audited remote commit.
+- [WORK_LOG.md](WORK_LOG.md) - recorded preparation scope, safeguards and next steps.
 
 ## Decisions made
 

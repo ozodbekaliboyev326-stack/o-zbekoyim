@@ -276,3 +276,30 @@ The next AI model must:
 
 **Next authorized task:**
 - Conduct consent-based consumer/provider research and targeted public-source follow-up to the audit’s unanswered questions. Do not infer opportunity from a competitor feature gap or begin Stage 3 without the required evidence and owner review.
+
+### Stage 2 primary research protocol preparation
+
+**Date:** 2026-12-19
+**Current phase:** Phase I - Pre-development
+**Current stage:** Stage 2 - Market and Competitor Research
+**Stage 1 status:** COMPLETED - approved strategic foundation only, 2026-12-19
+**Stage 2 status:** IN_PROGRESS
+**Stage 3 status:** NOT_STARTED
+**Last audited remote commit before this documentation update:** 496db97a270d1251d068ed8e5aee5ee2d3fed4da
+**Local/remote status at task start:** Clean and aligned; HEAD and origin/main identical, 0/0 divergence
+**Coding authorized:** No
+
+**Completed:**
+- Reviewed the project governance, master context, Stage 1 strategy, open decisions and existing Stage 2 research materials before preparing the protocol.
+- Created [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md) for exploratory adult consumer/provider interviews, including interview guides, voluntary consent, privacy/data minimization, sampling, note-taking, evidence coding and findings-report structure.
+- Listed 6–8 consumers and 6–8 providers as an initial planning range only; explicitly stated that this is not a statistically representative sample.
+- Set an adult-only eligibility rule: do not recruit or interview anyone under 18 without separate explicit approval and qualified safeguarding/legal review.
+- Updated project status, roadmap next-step guidance and this work log. Kept all six specified open decisions unchanged as `PROPOSED`.
+- No participants were contacted, no interviews were conducted, no personal data was collected, and no findings were created. No application code, migrations or dependencies were changed.
+
+**Pending:**
+- Project-owner review of the draft protocol and approval of recruitment, consent, privacy/storage and retention arrangements before any fieldwork.
+- Primary consumer/provider evidence; Stage 2 remains `IN_PROGRESS` and Stage 3 remains `NOT_STARTED`.
+
+**Next authorized task:**
+- Obtain owner review of the protocol and fieldwork safeguards. Only after approval, conduct consent-based adult interviews and document actual evidence separately; do not infer findings or close open decisions from the protocol.
