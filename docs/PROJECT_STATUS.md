@@ -5,7 +5,7 @@
 **Branch:** main
 **Repository implementation:** None
 **Coding authorized:** No
-**Last audited remote commit before this documentation update:** 67a9921cd51a6794ed177ff2ff2f36763bcaae3b
+**Last audited remote commit before this documentation update:** 2b108dafb1a675ac950b3fb9eb571b30882a1610
 **Current phase:** Phase I - Pre-development
 **Current stage:** Stage 2 - Market and Competitor Research
 **Stage status:** IN_PROGRESS
@@ -63,13 +63,19 @@
 
 ## Last completed task
 
-Stage 2 participant research pack drafts were prepared after verifying `HEAD` and `origin/main` at `67a9921cd51a6794ed177ff2ff2f36763bcaae3b`; fieldwork has not started.
+Stage 2 secondary-research evidence audit completed on 2026-12-19 after verifying `HEAD` and `origin/main` at `2b108dafb1a675ac950b3fb9eb571b30882a1610`. The audit reopened 56 distinct external URLs, documented source limits and conflicts, and found no evidence sufficient to select an MVP or close Stage 2.
 
 ## Current unfinished task
 
-Stage 2 is in progress. The desk-research baseline, competitor audit, primary research protocol and three participant-pack drafts are documented. Owner review of wording, consent, storage/access, retention/deletion and interviewer responsibilities is required before recruitment; no participant has been contacted and no interview data or findings have been collected.
+Stage 2 is in progress. The desk-research baseline, competitor workflow audit, secondary-research evidence audit, primary research protocol and three participant-pack drafts are documented. Owner review of protocol, invitation/consent wording, storage/access, retention/deletion and interviewer responsibilities is required before recruitment; no participant has been contacted and no interview data or findings have been collected.
 
 ## Files created or updated in the latest documentation task
+
+- [STAGE_2_SECONDARY_RESEARCH_EVIDENCE_AUDIT.md](research/STAGE_2_SECONDARY_RESEARCH_EVIDENCE_AUDIT.md) - independently rechecked the 56 cited external URLs, separated published observations from unverified claims and documented market/workflow evidence gaps.
+- [PROJECT_STATUS.md](PROJECT_STATUS.md) - recorded the evidence audit, current stage gates and the verified base commit.
+- [WORK_LOG.md](WORK_LOG.md) - recorded the dated audit and its limitations.
+
+## Files from the previous participant-pack task
 
 - [PARTICIPANT_INFORMATION_SHEET.md](research/PARTICIPANT_INFORMATION_SHEET.md) - drafted participant-facing information, rights, privacy limitations and unfilled contact fields.
 - [RECRUITMENT_INVITATION.md](research/RECRUITMENT_INVITATION.md) - drafted separate neutral consumer and provider invitations with an owner-approved contact placeholder.
@@ -90,4 +96,4 @@ See [OPEN_DECISIONS.md](OPEN_DECISIONS.md).
 
 ## Next recommended action
 
-Obtain owner review of the [participant information sheet](research/PARTICIPANT_INFORMATION_SHEET.md), [recruitment invitations](research/RECRUITMENT_INVITATION.md) and [data-handling plan](research/RESEARCH_DATA_HANDLING_PLAN.md), including the outstanding retention, storage, access and contact-owner decisions. Do not recruit or begin fieldwork before approval. Stage 2 remains in progress, Stage 3 remains not started and coding remains unauthorized.
+Obtain owner review of the [primary research protocol](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [participant information sheet](research/PARTICIPANT_INFORMATION_SHEET.md), [recruitment invitations](research/RECRUITMENT_INVITATION.md) and [data-handling plan](research/RESEARCH_DATA_HANDLING_PLAN.md), including the outstanding consent, contact, storage/access, retention/deletion and interviewer-responsibility decisions. Do not recruit or begin fieldwork before approval. Stage 2 remains in progress, Stage 3 remains not started and coding remains unauthorized.
