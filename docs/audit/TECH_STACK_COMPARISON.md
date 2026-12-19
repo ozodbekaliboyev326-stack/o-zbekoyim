@@ -3,6 +3,8 @@
 **Status:** Proposed comparison
 **No option is approved until an Architecture Decision Record is accepted.**
 
+**Mandatory direction:** Django is the required backend framework under the project-owner master instructions. Node.js/TypeScript alternatives in this document are historical pre-development proposals only and must not be selected as a backend implementation.
+
 ## Frontend
 
 | Option | Advantages | Disadvantages | Operational complexity | Assessment |
@@ -17,11 +19,11 @@
 
 | Option | Advantages | Disadvantages | Operational complexity | Assessment |
 |---|---|---|---|---|
-| Node.js/TypeScript modular monolith | Shared type ecosystem, fast iteration | Runtime and architecture discipline | Medium | **Recommended candidate** |
-| Other TypeScript framework | Faster setup or stronger conventions | Repository no preference | Medium | Alternative |
-| Java/.NET/Python | Strong domain ecosystems | More stack diversity and staffing impact | Medium-high | Alternative |
+| Django modular monolith | Mandatory framework; strong ORM, admin and ecosystem | Team Django expertise and configuration discipline required | Medium | **Required backend direction** |
+| Django REST Framework or comparable API style | Mature API, authentication and schema ecosystem | DRF-specific conventions and dependencies | Medium | Proposed API implementation |
+| Django plus server-rendered templates or a separate frontend | Flexible initial UI integration | Contract and separation choices remain | Medium | Proposed frontend integration option |
 
-**Status:** Proposed. The repository has no evidence of an existing implementation or team preference.
+**Status:** Django is approved as the project-owner backend direction. Deployment details, API style and Django add-ons require later ADR approval.
 
 ## Database
 

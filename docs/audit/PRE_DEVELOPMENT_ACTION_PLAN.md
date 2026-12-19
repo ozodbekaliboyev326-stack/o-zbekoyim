@@ -29,7 +29,7 @@
 
 ## Phase 3: Architecture decisions
 
-1. Approve frontend framework, backend framework and hosting.
+1. Confirm Django modular-monolith implementation details and hosting.
 2. Approve PostgreSQL as the database or document a replacement decision.
 3. Select ORM/data-access approach.
 4. Approve modular-monolith module package boundaries.

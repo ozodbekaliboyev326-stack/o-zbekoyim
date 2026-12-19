@@ -48,11 +48,13 @@ These workflows must not be collapsed into a universal order model.
 
 ### Technical direction
 
+The project-owner master instructions now mandate Django as the backend direction. Django is not a suggestion in this repository.
+
 The context recommends:
 
 - Modular monolith.
 - PostgreSQL.
-- React/Next.js or comparable TypeScript frontend.
+- A React/Next.js or comparable frontend/PWA approach, subject to approval.
 - REST or another consistently documented API.
 - PWA initially and native applications later.
 - PostgreSQL search initially.

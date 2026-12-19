@@ -52,6 +52,7 @@ Supporting documents must not override the master context or convert open questi
 
 | Finding | Documents involved | Required correction |
 |---|---|---|
+| Earlier audit text treated Node/TypeScript as a backend candidate | Audit tech-stack/open-decisions and readiness report | Mark as superseded: Django is the mandatory backend direction |
 | Supporting documents use “recommended initial stack” as an implementation direction | Repository, system and tech documents | Explicitly mark as proposal, not approval |
 | “P0” elements include some roadmap ideas not yet demand-validated | MVP/readiness and master roadmap | Add user problem and approval state to every P0 feature |
 | The sitemap implies a final information architecture | Sitemap and master context | Mark as proposed navigation pending UX research |
