@@ -100,6 +100,154 @@ Users under 18 require age-sensitive safeguards. Exact thresholds, consent rules
 
 The MVP must not require all provider types to exist simultaneously.
 
+## 4A. Consumer personas — research hypotheses
+
+These personas describe likely needs and must be validated through research. They are not confirmed market statistics or interview findings.
+
+### Persona C1: Student or university applicant
+
+- **General profile:** 15-24; may be studying, preparing for university or entering employment.
+- **Goals:** Find affordable learning, compare courses and discover scholarships or career paths.
+- **Needs:** Clear information, accessible prices, credible instructors and simple account journeys.
+- **Problems:** Fragmented Telegram, social-media and institution information; difficulty comparing quality and legitimacy.
+- **Current alternatives:** Personal contacts, social networks, direct school or course searches.
+- **Platform value:** One searchable learning and opportunity environment with transparent terms.
+- **Adoption barriers:** Price sensitivity, trust in certificates, limited digital confidence and privacy concerns.
+- **Successful outcome:** Select and complete a suitable course, application or career exploration activity.
+
+### Persona C2: Working professional seeking growth
+
+- **General profile:** 25-44; employed or changing roles; values efficiency and trust.
+- **Goals:** Improve skills, find suitable employment and access professional support.
+- **Needs:** Searchable vacancies, credible providers, schedule visibility and clear outcomes.
+- **Problems:** Repeated applications across channels, unclear job terms and unreliable professional profiles.
+- **Current alternatives:** Job boards, professional groups, employer websites and personal networks.
+- **Platform value:** Integrated career discovery, applications and professional learning.
+- **Adoption barriers:** Duplicate profiles, weak employer verification and unclear salary or work conditions.
+- **Successful outcome:** Submit a relevant application or complete a verified learning or professional connection.
+
+### Persona C3: Entrepreneur or business owner
+
+- **General profile:** Independent founder or manager seeking customers, talent, partners or advice.
+- **Goals:** Acquire customers, improve operations and grow income.
+- **Needs:** Qualified providers, trusted business tools, networking and transparent opportunities.
+- **Problems:** Fragmented suppliers, difficult customer trust, limited digital management and uncertain advice quality.
+- **Current alternatives:** Social-media commerce, WhatsApp/Telegram groups, offline associations and existing partners.
+- **Platform value:** A managed provider profile, business discovery and scalable operational tools.
+- **Adoption barriers:** Fees, account complexity, low buyer demand and migration effort.
+- **Successful outcome:** Gain a qualified inquiry, customer or useful business connection through the platform.
+
+### Persona C4: Parent or caregiver
+
+- **General profile:** Mother or primary caregiver seeking family, health, education or home support.
+- **Goals:** Find reliable and safe services while managing time and family constraints.
+- **Needs:** Clear eligibility, location, price, provider credentials and safeguarding information.
+- **Problems:** Finding reliable providers, comparing terms and protecting personal or child information.
+- **Current alternatives:** Family recommendations, local groups and direct provider contacts.
+- **Platform value:** Trustworthy discovery with transparent prices and age-sensitive controls.
+- **Adoption barriers:** Concern for minors, healthcare misinformation and inability to verify provider credentials.
+- **Successful outcome:** Safely identify or complete an appropriate family, education or home-service outcome.
+
+### Persona C5: Sensitive-service user
+
+- **General profile:** Adult or younger user seeking health, wellbeing, legal or financial support.
+- **Goals:** Find qualified help while avoiding misinformation and unauthorized disclosure.
+- **Needs:** Credentials, scope, price, privacy and clear separation from unqualified advice.
+- **Problems:** Difficult verification, sensitive information exposure and ambiguous professional responsibility.
+- **Current alternatives:** Clinics, lawyers, accountants, hospitals and personal referrals.
+- **Platform value:** A verified specialist directory with restricted information handling and clear service boundaries.
+- **Adoption barriers:** Legal uncertainty, consent complexity, privacy concerns and service sensitivity.
+- **Successful outcome:** Make an informed, appropriate contact or complete a verified consultation.
+
+## 4B. Provider personas — research hypotheses
+
+### Persona P1: Independent professional
+
+- **Business goal:** Attract suitable clients and manage independent services.
+- **Needs:** Professional profile, portfolio, availability, pricing, inquiries and verified reviews.
+- **Problems:** Fragmented marketing, unqualified inquiries and difficult schedule management.
+- **Why join:** Centralized demand, trust claims and repeat customer management.
+- **Obstacles:** Verification burden, fee sensitivity and privacy of client communication.
+- **Hypothesis outcome:** Converts profile views into qualified, completed services.
+
+### Persona P2: Small business owner
+
+- **Business goal:** Increase discovery and sales with limited staff.
+- **Needs:** Catalog, branches, orders or appointments, customer history and simple reporting.
+- **Problems:** Social channels do not provide structured inventory, CRM or reconciliation.
+- **Why join:** Lower technical barrier and organized customer acquisition.
+- **Obstacles:** Subscription cost, setup effort and channel migration.
+- **Hypothesis outcome:** Publishes reliable inventory and receives measurable customer outcomes.
+
+### Persona P3: Multi-branch organization
+
+- **Business goal:** Standardize operations across branches and teams.
+- **Needs:** Organization hierarchy, branch scope, delegated permissions and consolidated reporting.
+- **Problems:** Staff access leakage, duplicate records and inconsistent catalog data.
+- **Why join:** Central governance with local operational flexibility.
+- **Obstacles:** Migration complexity and enterprise-grade permission needs.
+- **Hypothesis outcome:** Runs consistent catalog and customer operations across branches.
+
+### Persona P4: Education provider or instructor
+
+- **Business goal:** Publish courses and reach committed students.
+- **Needs:** Course catalog, schedules, instructors, enrollment, progress and authorized certificates.
+- **Problems:** Enrollment, payment and learning records remain fragmented.
+- **Why join:** One learning lifecycle and verifiable course information.
+- **Obstacles:** Accreditation, certificate trust, content ownership and LMS requirements.
+- **Hypothesis outcome:** Achieves enrollment and course-completion outcomes.
+
+### Persona P5: Employer or recruiter
+
+- **Business goal:** Find qualified candidates and manage applications.
+- **Needs:** Vacancy publishing, candidate documents, application status and interview scheduling.
+- **Problems:** High-volume unstructured inquiries and privacy of candidate data.
+- **Why join:** Transparent job matching and controlled applicant management.
+- **Obstacles:** Low candidate supply, salary transparency and employer verification.
+- **Hypothesis outcome:** Progress qualified applicants to interview or final employment status.
+
+### Persona P6: Event organizer
+
+- **Business goal:** Sell or register participants and manage event operations.
+- **Needs:** Event schedules, capacity, tickets, attendance, participant communication and refunds.
+- **Problems:** Ticket inventory, attendance records and cancellations are disconnected.
+- **Why join:** A controlled end-to-end event lifecycle.
+- **Obstacles:** Ticket fees, low event volume and organizer technical confidence.
+- **Hypothesis outcome:** Completes registrations and validates attendance reliably.
+
+### Persona P7: Institutional or regulated provider
+
+- **Business goal:** Participate while maintaining legal, licensing and professional responsibilities.
+- **Needs:** Evidence review, restricted records, category compliance and clear public claims.
+- **Problems:** Platform verification does not align with regulatory obligations.
+- **Why join:** Compliant visibility and protected handling of sensitive information.
+- **Obstacles:** Legal review, document access, audit and retention requirements.
+- **Hypothesis outcome:** Publishes approved profiles without misleading qualification claims.
+
+## 4C. Jobs To Be Done
+
+### Consumer JTBD
+
+| Situation | Goal | Current alternatives | Main inconvenience | O‘zbekoyim response | Candidate outcome |
+|---|---|---|---|---|---|
+| I need a local service | Find and compare a suitable provider | Social posts and personal referrals | Hard to compare price, terms and trust | Structured listing and verification | A qualified appointment or safe direct contact |
+| I need to learn a skill | Select and complete a useful course | Telegram, school pages and contacts | Unclear curriculum and completion criteria | Course discovery and learning progress | Enrollment or course completion |
+| I seek employment | Find a suitable vacancy | Job boards and private groups | Repeated applications and unclear requirements | Vacancy and application workflow | Interview or application decision |
+| I need family or health support | Identify an appropriate qualified provider | Offline and personal referrals | Sensitive information and credential uncertainty | Restricted profiles and safeguarding | Informed professional contact |
+| I want to grow my business | Find mentorship or support | Associations and informal networks | Fragmented opportunities | Opportunity and mentor discovery | A useful mentor or partner connection |
+| I want community | Join people with shared interests | Social networks and groups | Noise, spam and weak governance | Moderated communities | Meaningful participation |
+
+### Provider JTBD
+
+| Situation | Goal | Current alternatives | Main inconvenience | O‘zbekoyim response | Candidate outcome |
+|---|---|---|---|---|---|
+| I offer an independent service | Gain qualified customers | Social media and personal referrals | Marketing and scheduling are separate | Profile, availability and inquiries | Completed service |
+| I manage a business | Publish and operate my catalog | Social pages and spreadsheets | No inventory or customer history | Organization tools and Business Studio | Managed sales or bookings |
+| I run courses | Manage enrollment and learning | Messaging and offline forms | Fragmented student records | Course and LMS workflows | Enrollment and completion |
+| I organize events | Register participants | Messaging and manual tickets | Capacity and attendance errors | Ticketing and validation | Verified attendance |
+| I hire staff | Receive relevant applicants | Boards and recruiters | Candidate data and status are fragmented | Vacancy and application pipeline | Interview or employment decision |
+| I operate a regulated practice | Communicate approved qualifications | Direct clinic or firm profile | Verification and privacy are unclear | Scoped verification and restricted evidence | Legally safe qualified visibility |
+
 ## 5. Product goals
 
 ### 5.1 Consumer outcomes
@@ -149,6 +297,89 @@ Technical goals support product outcomes but do not replace market validation or
 | Find work or income | Job, freelance and opportunity discovery | Application quality and completed connections |
 | Grow a business | Mentorship and business support resources | Provider participation and useful outcomes |
 | Connect safely | Communities and moderated support | Engagement quality and safety reports |
+
+## 7A. Consumer value proposition
+
+**Core promise:** Find relevant, understandable and trustworthy opportunities through one women-centered ecosystem.
+
+- **Relevant:** Search and category navigation are designed around real life, career, education and service needs.
+- **Understandable:** Prices, terms, schedules and provider information are structured and visible.
+- **Trustworthy:** Verification is explicit, reviews are associated with qualifying activity where possible and moderation is available.
+- **Manageable:** One account can preserve orders, bookings, learning, applications, events and preferences.
+- **Safe:** Sensitive communication and minor-facing interactions receive stronger safeguards.
+
+Consumer research must test whether users interpret this promise as useful discovery or as a guarantee of provider quality. It does not promise guaranteed outcomes.
+
+## 7B. Provider value proposition
+
+**Core promise:** Give providers a structured digital presence and operational tools without forcing unrelated domains into the wrong workflow.
+
+- Independents receive profile, discovery and appointment or inquiry capability.
+- Businesses receive organization, team, catalog and operational management capability.
+- Education providers receive course, enrollment and progress tools.
+- Event organizers receive registration, capacity and attendance tools.
+- Employers receive application and interview workflow tools.
+- Verified providers receive appropriate trust indicators while retaining clear disclaimers.
+
+Provider value depends on sufficient demand, listing quality and operational responsiveness. A profile alone is not enough to promise sales or recruitment.
+
+## 7C. Organization value proposition
+
+**Core promise:** Manage multi-user, multi-profile and possibly multi-branch operations with scoped permissions and auditable activity.
+
+Organizations receive:
+
+- Controlled membership and role assignment.
+- Branch and team boundaries.
+- Domain-specific operational data.
+- Shared customer, listing or opportunity records.
+- Restricted sensitive-document access.
+- Consistent public identity and verification claims.
+
+Organization value is not validated until real branches and team workflows are tested.
+
+## 7D. Ecosystem value proposition
+
+**Core promise:** Reduce fragmentation across women's products, services, education, work and community needs.
+
+The ecosystem differentiates itself through integration and shared trust infrastructure, not by claiming that every module is equally mature.
+
+Long-term value requires:
+
+- Shared identity and organization management.
+- Reusable review, verification and moderation foundations.
+- Database-driven taxonomy and localization.
+- Separate domain workflows.
+- Progressive category expansion.
+- A consistent trust standard across independent providers and institutions.
+
+## 7E. Anti-value proposition
+
+O‘zbekoyim must not be presented as:
+
+- A guarantee of provider quality or regulatory compliance.
+- A medical, legal or financial decision-maker.
+- A social network whose primary value is content volume.
+- An automatic employment or course-placement service.
+- A beauty-only or commerce-only application.
+- A platform that guarantees funding, investment or government grants.
+- A substitute for qualified healthcare or emergency services.
+- A system that monetizes or exploits data about minors or sensitive users.
+
+The platform's visible language must separate information, verification and completed outcomes.
+
+## 7F. Product positioning
+
+| Alternative | O‘zbekoyim's distinction | Qualification |
+|---|---|---|
+| Ordinary marketplace | Integrates commerce with services, education, jobs and communities | Only categories and workflows actually provided should be emphasized |
+| Beauty booking platform | Beauty is one service category, not the platform identity | Must not dominate navigation or positioning |
+| Online shop | Discovery and trust extend beyond products to opportunities and services | Commerce is one possible MVP transaction |
+| Social network | Community is built around useful, moderated and professional interests | No claim that social features are the core of launch |
+| Business directory | Supports structured profiles and meaningful transactions or contacts | Directory-only value may be lower until supply and outcomes are proven |
+| Education platform | Learning is part of a broader life and career ecosystem | LMS depth must not be implied before implementation |
+
+Without market research, these distinctions are positioning hypotheses, not proven competitive advantages.
 
 ## 8. Strategic constraints
 
@@ -221,6 +452,57 @@ Potential ecosystem indicators:
 
 Exact baselines and targets remain open until evidence is available.
 
+### 11A. Candidate metric methodology
+
+#### North Star — Monthly Successful Outcomes
+
+- **What is measured:** Count of distinct, qualifying outcomes completed in a calendar month.
+- **Candidate formula:** Count unique outcome IDs grouped by outcome type and month.
+- **Required events:** `outcome_created`, `outcome_completed`, `outcome_cancelled`, `outcome_refunded`.
+- **Included only by type after approval:** Purchase, completed service, completed consultation, course completion, event attendance, application-to-interview or employment evidence, verified professional connection.
+- **Excluded currently:** Registrations, listing views, messages, account creation and unverified community participation.
+- **Deduplication:** One outcome ID per verified completed transaction or participation. Repeated items within one order or course must use explicit outcome rules.
+- **Misinterpretation risk:** A high outcome count may reflect low-value or automated activity; outcome definitions and fraud controls are mandatory.
+- **Status:** Proposed candidate, DEC-026 remains open.
+
+#### Search-to-qualified-inquiry
+
+- **What is measured:** Proportion of search sessions that produce a category-appropriate inquiry.
+- **Candidate formula:** Qualified inquiries divided by search sessions for the same period.
+- **Required events:** Anonymous/search identity, search result view, listing detail view and inquiry submission.
+- **Excluded:** Accidental clicks, duplicate submissions and bot traffic.
+- **Misinterpretation risk:** A qualified inquiry can be low quality if provider requirements are undefined.
+- **Status:** Proposed candidate.
+
+#### Verified-provider activation
+
+- **What is measured:** Providers who complete the approved verification level and publish one compliant listing.
+- **Candidate formula:** Verified activated providers divided by providers who enter onboarding.
+- **Required events:** Onboarding started, verification resolved and listing published.
+- **Excluded:** Providers with incomplete or expired evidence.
+- **Misinterpretation risk:** Verification proves only the stated status, not service quality.
+- **Status:** Proposed candidate.
+
+#### Listing freshness
+
+- **What is measured:** Active listings with prices or terms updated within a category-defined period.
+- **Candidate formula:** Fresh listings divided by active listings.
+- **Required events:** Listing status, price confirmation and terms confirmation timestamps.
+- **Excluded:** Archived or inactive listings.
+- **Misinterpretation risk:** A recent update does not prove accuracy.
+- **Status:** Proposed candidate.
+
+#### 30-day return usage
+
+- **What is measured:** Users with a qualifying successful outcome who return within 30 days.
+- **Candidate formula:** Repeated eligible users divided by eligible users in the cohort month.
+- **Required events:** Stable user identity and qualifying outcome completion.
+- **Excluded:** Bots, staff and unverified activity.
+- **Misinterpretation risk:** Returning due to disputes or dissatisfaction can look positive if outcome quality is not segmented.
+- **Status:** Proposed candidate.
+
+No numerical target is approved. Candidate metrics require instrumentation and privacy review before reporting.
+
 ## 12. North Star direction
 
 The master context proposes **Monthly Successful Outcomes** as the North Star.
@@ -235,6 +517,24 @@ This is only a strategic direction. The final calculation must define:
 - How direct-contact outcomes are verified, if included.
 
 No KPI target or forecast is approved at this stage.
+
+## 12A. Strategic risks
+
+| Risk | Severity | Impact | Mitigation strategy |
+|---|---|---|---|
+| MVP scope expands across all twelve categories | CRITICAL/HIGH | Weak launch, operational fragmentation and supply gaps | Enforce one or two validated categories and one dominant domain workflow |
+| Marketplace supply exceeds or lags real demand | HIGH | Empty discovery or poor provider experience | Validate provider supply and user demand before selection |
+| Platform overstates provider verification or quality | CRITICAL/HIGH | Fraud, reputational harm and unsafe decisions | Separate account, business, qualification, license and transaction statuses |
+| Direct private communication exposes minors | CRITICAL | Safeguarding and legal harm | Restrict contact, commercial solicitation and sensitive communication until rules are approved |
+| Health, legal or financial advice becomes unqualified | CRITICAL | Physical, financial or legal harm | Qualified-provider verification, disclaimers and no AI professional replacement |
+| Personal or verification documents are exposed | CRITICAL | Privacy breach and identity theft | Private storage, scoped access, signed access and audit logging |
+| One universal listing or transaction model is introduced | HIGH | Domain business rules become distorted | Separate commerce, booking, LMS, event, career and community workflows |
+| Monetization is introduced before demand | HIGH | Provider resistance and distorted rankings | Defer commission/subscription decisions and disclose free or paid services transparently |
+| Sponsored placement mimics organic recommendations | HIGH | Loss of trust | Clear labels, ranking separation and moderation |
+| Localization is incomplete or inconsistent | MEDIUM/HIGH | Low usability and misleading translations | Centralized translation ownership and Uzbek Latin/Cyrillic/Russian review |
+| KPI dashboard rewards registrations instead of outcomes | MEDIUM/HIGH | Misleading strategy and investment decisions | Use Monthly Successful Outcomes and publish exclusions and deduplication |
+| Provider and organization permissions leak data | CRITICAL/HIGH | Cross-business privacy and fraud | Organization/branch/team scoped server-side authorization and tests |
+| Scope or product positioning becomes beauty-focused | MEDIUM/HIGH | Ecosystem vision is weakened | Preserve category balance and platform-wide positioning |
 
 ## 13. Stage 1 deliverables
 
@@ -265,7 +565,7 @@ Stage 1 is complete only when:
 - The North Star direction and KPI gap are documented.
 - Category and MVP-selection assumptions remain open and visible.
 - Unapproved decisions are listed in `docs/OPEN_DECISIONS.md`.
-- The document is reviewed and approved as `IN_REVIEW` or a later explicit status by the project owner.
+- The document remains `IN_REVIEW` until explicit owner review; owner approval may change the status to `APPROVED`.
 - The repository and document links are verified.
 
 ## 15. Open strategy decisions

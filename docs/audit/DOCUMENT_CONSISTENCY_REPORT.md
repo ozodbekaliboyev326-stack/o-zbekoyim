@@ -94,6 +94,7 @@ No broken file references were found in the inspected repository. Several recomm
 | Stage 0 could be mistaken for approved completion | Status changed to in-progress with owner acceptance pending |
 | Relative documentation links were not all consistent | Repository Markdown file links were verified; no broken file links remain |
 | Stage 0 acceptance and Stage 1 status were not persisted | On 2026-12-19, Stage 0 was marked accepted and Stage 1 was opened in progress |
+| Stage 1 strategy lacked persona, JTBD and candidate metric detail | Added research-hypothesis personas, provider personas, JTBD, value propositions, candidate metric methodology and strategic risks |
 
 ## Current stage gate
 
