@@ -12,6 +12,18 @@ O‘zbekoyim is a women-centered digital ecosystem for Uzbekistan that connects 
 
 This document defines Stage 1 strategy only. It does not approve an MVP category, launch city, transaction model, monetization model or final technology provider.
 
+## 1A. Vision
+
+> To become one of Uzbekistan's most useful and trusted digital destinations for women's daily life, education, career development, entrepreneurship, commerce and professional communities.
+
+This is the canonical long-term vision from [PROJECT_MASTER_CONTEXT.md](../PROJECT_MASTER_CONTEXT.md). This strategy does not expand or replace it.
+
+## 1B. Mission
+
+> To make reliable products, services, knowledge, professional expertise and development opportunities accessible through one integrated digital ecosystem centered on the needs of women and girls.
+
+This is the canonical mission from [PROJECT_MASTER_CONTEXT.md](../PROJECT_MASTER_CONTEXT.md). The mission applies across every future domain and should guide prioritization without turning the whole ecosystem into the MVP.
+
 ## 2. Approved strategic direction
 
 The following direction is established by the master context and project-owner instructions:
@@ -465,6 +477,33 @@ Exact baselines and targets remain open until evidence is available.
 - **Misinterpretation risk:** A high outcome count may reflect low-value or automated activity; outcome definitions and fraud controls are mandatory.
 - **Status:** Proposed candidate, DEC-026 remains open.
 
+**Domain-specific qualifying outcomes:**
+
+| Domain | Candidate successful outcome | Minimum confirmation |
+|---|---|---|
+| Commerce | Paid and fulfilled order or equivalent approved direct-sale outcome | Seller fulfillment and buyer confirmation or allowed no-confirmation completion rule |
+| Services | Completed booked or confirmed direct-contact service | Provider/customer confirmation or verified participation rule |
+| Consultation | Completed qualified consultation | Appointment completion and permitted privacy-safe evidence |
+| Education | Completion of an approved course completion rule | Learning-system progress and authorized certificate or completion state |
+| Events | Verified attendance or approved digital participation | Ticket validation or organizer-confirmed participation |
+| Careers | Verified interview, offer or employment connection | Employer/application status evidence with candidate privacy controls |
+| Professional connection | Verifiable mentor or qualified professional relationship outcome | Mutual confirmation or a defined approved milestone |
+
+Domain outcomes must not be folded into one generic event definition. Each domain owns its completion state and evidence.
+
+**Cancellation and refund rules:**
+
+- A cancelled or refunded outcome is not successful.
+- A partial refund or partial fulfillment requires a domain-approved partial-outcome rule.
+- A reversal after count must decrement or supersede the prior completed-outcome record.
+- The same underlying transaction or participation must use one outcome ID.
+
+**Privacy and deduplication:**
+
+- Counts use stable, non-public outcome identifiers.
+- Provider and consumer views must not expose a person's private history.
+- A report may be aggregated only when approval, retention and re-identification risks permit it.
+
 #### Search-to-qualified-inquiry
 
 - **What is measured:** Proportion of search sessions that produce a category-appropriate inquiry.
@@ -520,21 +559,21 @@ No KPI target or forecast is approved at this stage.
 
 ## 12A. Strategic risks
 
-| Risk | Severity | Impact | Mitigation strategy |
-|---|---|---|---|
-| MVP scope expands across all twelve categories | CRITICAL/HIGH | Weak launch, operational fragmentation and supply gaps | Enforce one or two validated categories and one dominant domain workflow |
-| Marketplace supply exceeds or lags real demand | HIGH | Empty discovery or poor provider experience | Validate provider supply and user demand before selection |
-| Platform overstates provider verification or quality | CRITICAL/HIGH | Fraud, reputational harm and unsafe decisions | Separate account, business, qualification, license and transaction statuses |
-| Direct private communication exposes minors | CRITICAL | Safeguarding and legal harm | Restrict contact, commercial solicitation and sensitive communication until rules are approved |
-| Health, legal or financial advice becomes unqualified | CRITICAL | Physical, financial or legal harm | Qualified-provider verification, disclaimers and no AI professional replacement |
-| Personal or verification documents are exposed | CRITICAL | Privacy breach and identity theft | Private storage, scoped access, signed access and audit logging |
-| One universal listing or transaction model is introduced | HIGH | Domain business rules become distorted | Separate commerce, booking, LMS, event, career and community workflows |
-| Monetization is introduced before demand | HIGH | Provider resistance and distorted rankings | Defer commission/subscription decisions and disclose free or paid services transparently |
-| Sponsored placement mimics organic recommendations | HIGH | Loss of trust | Clear labels, ranking separation and moderation |
-| Localization is incomplete or inconsistent | MEDIUM/HIGH | Low usability and misleading translations | Centralized translation ownership and Uzbek Latin/Cyrillic/Russian review |
-| KPI dashboard rewards registrations instead of outcomes | MEDIUM/HIGH | Misleading strategy and investment decisions | Use Monthly Successful Outcomes and publish exclusions and deduplication |
-| Provider and organization permissions leak data | CRITICAL/HIGH | Cross-business privacy and fraud | Organization/branch/team scoped server-side authorization and tests |
-| Scope or product positioning becomes beauty-focused | MEDIUM/HIGH | Ecosystem vision is weakened | Preserve category balance and platform-wide positioning |
+| Risk | Cause | Likelihood | Severity | Impact | Mitigation | Stage to resolve |
+|---|---|---|---|---|---|---|
+| MVP scope expands across all twelve categories | Broad vision without category evidence | Medium-High | Critical | Weak launch, operational fragmentation and supply gaps | Enforce one or two validated categories and one dominant domain workflow | Stage 3 |
+| Marketplace supply exceeds or lags real demand | Launching without interviews or provider onboarding | Medium-High | High | Empty discovery or poor provider experience | Validate supply and demand before category selection | Stage 2 |
+| Platform overstates provider verification or quality | Generic verification badge or unclear evidence | Medium | Critical | Fraud, reputational harm and unsafe decisions | Separate account, business, qualification, license and transaction statuses | Stages 4 and 8 |
+| Direct private communication exposes minors | Insufficient age checks or unrestricted messaging | Medium | Critical | Safeguarding and legal harm | Restrict contact, commercial solicitation and communication until Uzbek legal review | Stage 8 |
+| Health, legal or financial advice becomes unqualified | Listing or AI content exceeds professional scope | Medium | Critical | Physical, financial or legal harm | Qualified-provider verification, disclaimers and no AI professional replacement | Stage 8 |
+| Personal or verification documents are exposed | Public storage or overly broad staff access | Low-Medium | Critical | Privacy breach and identity theft | Private storage, scoped access, signed access and audit logging | Stage 8 |
+| One universal listing or transaction model is introduced | Shared schemas are optimized for convenience | Medium | High | Domain business rules become distorted | Separate commerce, booking, LMS, event, career and community workflows | Stage 7 |
+| Monetization is introduced before demand | Revenue pressure or unsupported provider fees | Medium | High | Provider resistance and distorted rankings | Defer commission/subscription decisions and disclose paid services transparently | Stage 4 |
+| Sponsored placement mimics organic recommendations | Unclear ranking or labeling | Medium | High | Loss of trust | Clear labels, ranking separation and moderation | Stage 4 |
+| Localization is incomplete or inconsistent | Translation treated as an implementation afterthought | Medium | Medium-High | Low usability and misleading terminology | Centralized translation ownership and Uzbek Latin/Cyrillic/Russian review | Stage 6 |
+| KPI dashboard rewards registrations instead of outcomes | Activity metrics are easier to instrument | Medium | High | Misleading strategy and investment decisions | Use Monthly Successful Outcomes with published exclusions and deduplication | Stage 1/10 |
+| Provider and organization permissions leak data | Membership or branch scope is not enforced | Low-Medium | Critical | Cross-business privacy and fraud | Organization/branch/team scoped server-side authorization and tests | Stage 9 |
+| Scope or product positioning becomes beauty-focused | One category receives disproportionate delivery priority | Medium | Medium-High | Ecosystem vision is weakened | Preserve category balance and platform-wide positioning | Stage 1/3 |
 
 ## 13. Stage 1 deliverables
 
