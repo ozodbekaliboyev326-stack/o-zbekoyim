@@ -66,11 +66,38 @@
 - Obtain Stage 0 acceptance.
 - Do not begin Stage 1 or Django development until authorized.
 
+### Stage 0 acceptance and Stage 1 initiation
+
+**Current phase:** Phase I - Pre-development
+**Current stage:** Stage 1 - Product Strategy
+**Stage 0 accepted:** 2026-12-19
+**Stage 1 status:** IN_PROGRESS
+**Coding authorized:** No
+
+**Completed:**
+- Updated the roadmap to mark Stage 0 `COMPLETED - accepted 2026-12-19`.
+- Updated project status to mark Stage 1 `IN_PROGRESS`.
+- Recorded Stage 0 acceptance in persistent project records.
+- Created `docs/product/PRODUCT_STRATEGY.md` as an `IN_REVIEW` Stage 1 deliverable.
+- Reconciled the strategy document with existing product requirements, category, role and journey documents.
+
+**Open issues:**
+- Final audience persona validation.
+- Market and provider evidence.
+- MVP category, launch city and transaction scope.
+- Monetization model.
+- North Star KPI calculation.
+
+**Next authorized task:**
+- Prepare the Stage 1 Product Strategy document for project-owner review.
+- Do not begin Stage 2 — Market and Competitor Research until Stage 1 is approved.
+
 ## Cross-model handover protocol
 
 The next AI model must:
 
 1. Read `PROJECT_MASTER_CONTEXT.md`, `PROJECT_EXECUTION_ROADMAP.md`, `PROJECT_STATUS.md`, `OPEN_DECISIONS.md`, `WORK_LOG.md` and `.github/copilot-instructions.md`.
+   Also read `AGENTS.md` and `ASSISENT.md` when available.
 2. Inspect Git status and current branch.
 3. Identify the current stage and stage status.
 4. Verify claims against repository files.

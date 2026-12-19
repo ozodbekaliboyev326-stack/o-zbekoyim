@@ -93,7 +93,8 @@ No broken file references were found in the inspected repository. Several recomm
 | Two active decision registers existed | `docs/OPEN_DECISIONS.md` is the active register; audit register is marked historical |
 | Stage 0 could be mistaken for approved completion | Status changed to in-progress with owner acceptance pending |
 | Relative documentation links were not all consistent | Repository Markdown file links were verified; no broken file links remain |
+| Stage 0 acceptance and Stage 1 status were not persisted | On 2026-12-19, Stage 0 was marked accepted and Stage 1 was opened in progress |
 
-## Remaining stage gate
+## Current stage gate
 
-Stage 0 can move to `COMPLETED` only after the project owner explicitly accepts the repository inventory, governance documents and verification evidence.
+Stage 0 is `COMPLETED - accepted 2026-12-19`. Stage 1 is `IN_PROGRESS`. Stage 1 is complete only after the product strategy document is reviewed and approved as an explicit project-owner decision.
