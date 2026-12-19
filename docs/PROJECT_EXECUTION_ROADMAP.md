@@ -19,7 +19,7 @@ The repository is the persistent source of truth. The master context remains the
 |---|---|---|---|
 | 0 | Repository and Documentation Governance | COMPLETED - accepted 2026-12-19 | Repository inventory, document hierarchy, status, decisions, work log and handover |
 | 1 | Product Strategy | COMPLETED - approved 2026-12-19 | Approved strategic foundation: vision, segments, persona/JTBD hypotheses, value propositions, positioning boundaries, candidate metrics and risks |
-| 2 | Market and Competitor Research | IN_PROGRESS | Initial secondary-source scan documented; primary consumer/provider evidence and systematic competitor audit remain pending |
+| 2 | Market and Competitor Research | IN_PROGRESS | Initial secondary-source scan and cited competitor workflow audit documented; primary consumer/provider evidence remains pending |
 | 3 | MVP Definition | NOT_STARTED | Approved MVP category, market, journeys, P0/P1/P2 scope and exclusions |
 | 4 | Business Model and Operations | NOT_STARTED | Approved provider, verification, moderation, support and revenue model |
 | 5 | Functional Requirements | NOT_STARTED | User stories, rules, states, validation and acceptance criteria |
@@ -79,4 +79,4 @@ No stage may be marked complete from documentation alone. Completion requires:
 
 ## Next authorized task
 
-Continue Stage 2 - Market and Competitor Research by validating the hypotheses in [STAGE_2_MARKET_AND_COMPETITOR_RESEARCH.md](research/STAGE_2_MARKET_AND_COMPETITOR_RESEARCH.md) with consumer/provider research and a systematic competitor audit. Do not select an MVP category, launch market, transaction scope, monetization model or KPI target without sufficient evidence and owner approval.
+Continue Stage 2 - Market and Competitor Research by validating the hypotheses in [STAGE_2_MARKET_AND_COMPETITOR_RESEARCH.md](research/STAGE_2_MARKET_AND_COMPETITOR_RESEARCH.md) with primary consumer/provider research and targeted follow-up to the evidence gaps in [COMPETITOR_WORKFLOW_AUDIT.md](research/COMPETITOR_WORKFLOW_AUDIT.md). Do not select an MVP category, launch market, transaction scope, monetization model or KPI target without sufficient evidence and owner approval.

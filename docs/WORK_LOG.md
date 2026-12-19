@@ -248,3 +248,31 @@ The next AI model must:
 5. Make no application code changes without explicit development authorization.
 6. Update persistent project-state files after meaningful work.
 7. Use the required substantial-task response format.
+
+### Stage 2 competitor workflow audit
+
+**Audit date:** 2026-12-19
+**Current phase:** Phase I - Pre-development
+**Current stage:** Stage 2 - Market and Competitor Research
+**Stage 1 status:** COMPLETED - approved strategic foundation only, 2026-12-19
+**Stage 2 status:** IN_PROGRESS
+**Stage 3 status:** NOT_STARTED
+**Last audited remote commit before this documentation update:** 39588248f811243a6a876793acffc708bf62effd
+**Local/remote status at audit start:** Aligned; HEAD and origin/main identical, 0/0 divergence
+**Coding authorized:** No
+
+**Completed:**
+- Reviewed the ten owner-specified organizations and three additional local service platforms found during public-source research: Ustabor, Tezkor Xizmat and Profi24.
+- Compared consumer journeys, provider workflows, public pricing/fees, trust signals, privacy/security claims, geography and languages using official websites and app-store listings.
+- Created [COMPETITOR_WORKFLOW_AUDIT.md](research/COMPETITOR_WORKFLOW_AUDIT.md) with a 14-section report, dated evidence register, confidence labels, unknowns and falsifiable hypotheses.
+- Recorded unresolved evidence conflicts without choosing an unsupported value: SERCAT counts; Beautly coverage; Beautix Master/MyID status wording; Hovlee app-store/site privacy scope; and Tezkor Xizmat coverage/app-release copy.
+- Updated the Stage 2 baseline inventory, status and roadmap references. No application code, database migration or dependency was changed.
+- Kept DEC-001, DEC-002, DEC-003, DEC-015, DEC-016 and DEC-026 open as `PROPOSED`; no MVP category, launch city, transaction scope, monetization decision or KPI target was selected.
+
+**Limitations and pending evidence:**
+- This is a public-source desk audit only. No account was created, form submitted, provider contacted, booking/order placed or payment made.
+- Company claims, store declarations, listings and displayed organization results are not independent proof of adoption, verification quality or completed outcomes.
+- Primary consumer/provider evidence and legal/privacy review remain outstanding. Stage 2 remains `IN_PROGRESS`; Stage 3 remains `NOT_STARTED`.
+
+**Next authorized task:**
+- Conduct consent-based consumer/provider research and targeted public-source follow-up to the audit’s unanswered questions. Do not infer opportunity from a competitor feature gap or begin Stage 3 without the required evidence and owner review.

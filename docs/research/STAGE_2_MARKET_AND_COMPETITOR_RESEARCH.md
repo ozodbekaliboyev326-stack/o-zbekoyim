@@ -85,8 +85,28 @@ The following is a preliminary capability map based on public pages. “Direct�
 - The examples show that users can already encounter specialist products for several separate domains. They do not prove that consumers experience this as a harmful fragmentation problem; interviews must test that.
 - Marketplace size claims, course counts, vacancy counts and listed prices can be promotional, dynamic, duplicated or based on different definitions. They should not be combined or used to estimate total market size.
 - The public pages do not establish that O‘zbekoyim can offer better verification, discovery, conversion, safety, pricing or provider economics.
-- The available scans were not a systematic feature, price, service-level or user-experience audit. They did not test logged-in flows or provider onboarding.
+- The original desk scan in this document was not a systematic feature, price, service-level or user-experience audit. A separate, dated public-source comparison is now available in [COMPETITOR_WORKFLOW_AUDIT.md](COMPETITOR_WORKFLOW_AUDIT.md); it also did not test logged-in flows, provider onboarding or transactions.
 - Missing examples in this table are research omissions, not evidence that a market or competitor does not exist.
+
+### 6.2 Uzbekistan-focused competitor inventory
+
+The rows below extend the initial landscape without duplicating detailed feature evidence. See [COMPETITOR_WORKFLOW_AUDIT.md](COMPETITOR_WORKFLOW_AUDIT.md) for the dated workflow matrix, source register and limitations.
+
+| Public platform / organization | Preliminary classification | Narrow public overlap |
+|---|---|---|
+| SERCAT | Direct competitor | Multi-category local-service listings, booking and provider tools |
+| Hovlee | Direct competitor | Products, services, requests, listings and seller tools |
+| Xizmat (Alitech) | Direct competitor | Service discovery, booking/queue and service-business management |
+| Beautly | Direct competitor | Beauty discovery, booking and salon operations |
+| Beautix / Beautix Master | Direct competitor | Beauty booking and provider scheduling |
+| Masters UZ | Direct competitor | Beauty provider listings, booking requests and business management |
+| Tadbirkor Ayol / IBWA | Potential partner | Women-led business directory, membership, mentoring and networking |
+| HAMROH | Potential partner | Women’s entrepreneurship support, education and financial pathways |
+| EMPOWER Women | Substitute | Entrepreneurship education; project term and current enrollment require confirmation |
+| Ustabor | Direct competitor | Home-repair and construction specialist discovery |
+| Tezkor Xizmat | Direct competitor | Home-service dispatch and job fulfilment |
+| Profi24 | Direct competitor | Broad specialist discovery and service requests; claims unverified |
+| OLX Uzbekistan | Substitute | General classifieds and service/job discovery |
 
 ## 7. Competitive hypotheses for follow-up
 
@@ -129,7 +149,7 @@ The table is an evidence backlog, not a category ranking. A thin evidence row do
 
 1. Agree and document a research protocol before recruitment: questions, consent, safeguarding, languages, respondent groups, recruitment, data handling and limitations.
 2. Conduct exploratory consumer and provider interviews across candidate domain families without presuming the first MVP category. Record actual recent behavior and alternatives rather than asking only whether a proposed app sounds useful.
-3. Build a dated competitor audit using a consistent rubric: audience, core journey, geographic coverage, provider onboarding, prices/fees where public, trust signals, support/returns, accessibility/localization, and public evidence URL.
+3. Extend and periodically re-check [COMPETITOR_WORKFLOW_AUDIT.md](COMPETITOR_WORKFLOW_AUDIT.md) using the same rubric: audience, core journey, geographic coverage, provider onboarding, prices/fees where public, trust signals, support/returns, accessibility/localization, and public evidence URL.
 4. Collect city- and region-specific supply observations only under a documented and repeatable sampling method. Do not treat public listing counts as unique active providers without deduplication.
 5. Compare evidence across personas, provider types and domains; record contradictory findings and confidence. Seek owner review of evidence before making Stage 3 recommendations.
 6. Conduct legal and operational review for regulated, sensitive and minor-facing domains before recommending workflows or data collection.
@@ -163,3 +183,4 @@ No city, category, transaction workflow, revenue model, numerical KPI target or 
 9. Mohirdev, [Official education platform homepage](https://mohirdev.uz/) (self-published course and learner claims).
 10. Med24, [Official health platform homepage](https://med24.uz/) (public categories and displayed health-information disclaimer).
 11. iTicket.UZ, [Official events and ticketing homepage](https://iticket.uz/) (public listings, event dates, venues and prices observed on access date).
+12. [Stage 2 competitor workflow audit](COMPETITOR_WORKFLOW_AUDIT.md) (public-source comparison and evidence register, checked 2026-12-19).
