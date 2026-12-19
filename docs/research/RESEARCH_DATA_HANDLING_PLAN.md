@@ -66,6 +66,8 @@ Bir odam bir nechta vazifani bajarishi mumkin, ammo vazifalar, ism va kirish huq
 
 ## 5. Research notes va scheduling contact'larni ajratish
 
+- **Official participant contact channel:** [OWNER DECISION REQUIRED — select one official participant channel (project email, project phone/messaging, or controlled interest form); name the monitor and approve access, retention/deletion, and incident escalation.]
+- Tanlangan kanal, monitor, provider/account sozlamalari, ruxsatli kirish, saqlash/o'chirish va incident eskalatsiyasi fieldworkdan oldin tekshirilib tasdiqlansin. Hech bir kanal uchun xavfsizlik, data location yoki deletion xususiyati tekshirilmasdan da'vo qilinmasin.
 - Har bir suhbat uchun participant code ishlatilsin; ism va aloqa ma'lumoti research notes ichiga yozilmasin.
 - Scheduling kontaktlari zarur bo'lmasa yig'ilmasin. Zarur bo'lsa, alohida tasdiqlangan joyda, alohida ruxsat bilan saqlansin.
 - Contact ro'yxatiga participant code qo'yish zarurati, uni notes bilan qayta bog'lash imkoniyati va kimda bo'lishi: **OWNER DECISION REQUIRED**.

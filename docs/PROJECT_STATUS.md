@@ -3,7 +3,7 @@
 **Document status:** IN_REVIEW
 **Last verified:** 2026-12-19
 **Branch:** main
-**Audited HEAD before this metadata update:** 27878257fd85f5b09da20997fa382294ccba2525
+**Audited HEAD before this metadata update:** 1928af29fdada6f9ca536c845cd93aeacd0dd99d
 **Repository implementation:** None
 **Coding authorized:** No
 **Current phase:** Phase I - Pre-development
@@ -63,7 +63,7 @@
 
 ## Last completed task
 
-Stage 2 OR-05 researcher/interviewer responsibilities aligned on 2026-12-19 after fetching `origin` and verifying local `main` and `origin/main` at `5de05578ac704b92785efdb66bf452426db3141a`, with a clean worktree and no divergence. OR-05 remains unresolved; Stage 2, Stage 3, coding authorization and all open-decision statuses were preserved.
+Stage 2 OR-06 participant contact-channel options and common placeholders reviewed on 2026-12-19 after fetching `origin` and verifying local `main` and `origin/main` at `1928af29fdada6f9ca536c845cd93aeacd0dd99d`, with a clean worktree and no divergence. No channel was approved; OR-05 remains unresolved. Stage 2, Stage 3, coding authorization and all open-decision statuses were preserved.
 
 ## Current unfinished task
 
@@ -71,12 +71,12 @@ Stage 2 is in progress. The desk-research baseline, competitor workflow audit, s
 
 ## Files created or updated in the latest documentation task
 
-- [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md) - aligned researcher duties, preparation, confidentiality and incident escalation while leaving appointment details open.
-- [PARTICIPANT_INFORMATION_SHEET.md](research/PARTICIPANT_INFORMATION_SHEET.md) - disclosed researcher responsibilities and unresolved identity, preparation and contact details.
-- [RESEARCH_DATA_HANDLING_PLAN.md](research/RESEARCH_DATA_HANDLING_PLAN.md) - aligned role assignment, confidentiality obligations and incident reporting.
-- [STAGE_2_OWNER_REVIEW_DECISION_SHEET.md](research/STAGE_2_OWNER_REVIEW_DECISION_SHEET.md) - updated OR-05, OR-12 and the responsibility comparison without appointing anyone.
+- [RECRUITMENT_INVITATION.md](research/RECRUITMENT_INVITATION.md) - applied one owner-decision placeholder to both invitation variants.
+- [PARTICIPANT_INFORMATION_SHEET.md](research/PARTICIPANT_INFORMATION_SHEET.md) - aligned the official channel and monitor placeholders.
+- [RESEARCH_DATA_HANDLING_PLAN.md](research/RESEARCH_DATA_HANDLING_PLAN.md) - left channel selection, monitoring, access, retention/deletion and incident escalation open.
+- [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md) - added the same channel placeholder to recruitment safeguards.
+- [STAGE_2_OWNER_REVIEW_DECISION_SHEET.md](research/STAGE_2_OWNER_REVIEW_DECISION_SHEET.md) - compared the three channel options and documented a non-binding recommendation.
 - [PROJECT_STATUS.md](PROJECT_STATUS.md) - recorded the latest documentation task and preserved current stage gates.
-- [WORK_LOG.md](WORK_LOG.md) - recorded the OR-05 clarification without changing historical entries.
 
 ## Files from the previous participant-pack task
 

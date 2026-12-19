@@ -57,6 +57,7 @@ Use purposive variation rather than claiming population coverage. A participant 
 ### Recruitment safeguards
 
 - Do not begin outreach as part of this task. Recruitment requires owner review of this protocol and approval of the invitation, consent and data-handling arrangements.
+- Official participant contact channel: [OWNER DECISION REQUIRED — select one official participant channel (project email, project phone/messaging, or controlled interest form); name the monitor and approve access, retention/deletion, and incident escalation.]
 - When authorized, use a short, neutral invitation that explains the study, adult-only eligibility, voluntary nature, expected time, note-taking/no-recording default and that participation is not a sales or provider-onboarding lead.
 - Use non-coercive invitations. Do not imply access, ranking, customers, funding, employment, services or product features in exchange for participation.
 - Do not solicit participants through children, collect contact lists from competitors, or submit forms that create leads.

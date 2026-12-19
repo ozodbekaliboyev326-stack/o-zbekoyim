@@ -16,7 +16,7 @@ Ishtirok etish ixtiyoriy: savolga javob bermaslik yoki suhbatni istalgan vaqtda 
 
 **Suhbatdan keyingi ishtirokni qaytarib olish va qaydlarni o'chirish:** [OWNER DECISION REQUIRED — tasdiqlangan murojaat kanali, muddat, qaydlarni o'chirish doirasi, zaxira nusxalariga ta'siri va cheklovlar]
 
-**Qiziqish bildirish uchun aloqa usuli:** [OWNER DECISION REQUIRED — faqat loyiha egasi tasdiqlagandan keyin to'ldiriladi]
+**Rasmiy ishtirokchi aloqa kanali:** [OWNER DECISION REQUIRED — select one official participant channel (project email, project phone/messaging, or controlled interest form); name the monitor and approve access, retention/deletion, and incident escalation.]
 
 Ushbu matn va aloqa usuli tasdiqlanmaguncha taklifni tarqatmang. Ishtirokchi bilan bog'lanish faqat tasdiqlangan kanal orqali amalga oshirilishi mumkin.
 
@@ -30,6 +30,6 @@ Ishtirok etish ixtiyoriy: savolga javob bermaslik yoki suhbatni istalgan vaqtda 
 
 **Suhbatdan keyingi ishtirokni qaytarib olish va qaydlarni o'chirish:** [OWNER DECISION REQUIRED — tasdiqlangan murojaat kanali, muddat, qaydlarni o'chirish doirasi, zaxira nusxalariga ta'siri va cheklovlar]
 
-**Qiziqish bildirish uchun aloqa usuli:** [OWNER DECISION REQUIRED — faqat loyiha egasi tasdiqlagandan keyin to'ldiriladi]
+**Rasmiy ishtirokchi aloqa kanali:** [OWNER DECISION REQUIRED — select one official participant channel (project email, project phone/messaging, or controlled interest form); name the monitor and approve access, retention/deletion, and incident escalation.]
 
 Ushbu matn va aloqa usuli tasdiqlanmaguncha taklifni tarqatmang. Ishtirokchi bilan bog'lanish faqat tasdiqlangan kanal orqali amalga oshirilishi mumkin.

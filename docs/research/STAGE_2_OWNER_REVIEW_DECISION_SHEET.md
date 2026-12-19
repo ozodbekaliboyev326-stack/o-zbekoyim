@@ -121,20 +121,24 @@ For each item, select one response and write any conditions. Leave the approval 
 
 **Why this is needed:** Participants need a reliable way to ask questions, express interest, raise a concern or request withdrawal. The channel must have a monitored owner and should not solicit sensitive information.
 
-**Current state:** Contact placeholders remain in the participant sheet and both invitations. The data plan does not name a responsible contact or approved channel. No outreach route has been approved.
+**Current state:** No official participant contact channel or monitor has been approved. The same owner-decision placeholder is used in the participant sheet, invitations, protocol and data plan. No provider, account, access list, retention/deletion setting or incident route has been verified.
 
-| Option | Benefit | Risk or trade-off |
-|---|---|---|
-| Use an official project email with a named monitor and restricted access | Separates research contact from personal accounts and is easy to disclose | Mailbox access, retention, forwarding, provider and data location require review |
-| Use an owner-approved project phone or messaging account | May be accessible to participants who prefer messaging | Personal-device exposure, chat backups, contact retention and access controls must be addressed |
-| Use a controlled interest form with minimal fields | Can standardize initial inquiries | A third-party form may collect metadata or store data in an unreviewed location; form fields must avoid sensitive data |
-| Defer channel approval | Avoids unsafe or unmonitored contact | Invitations cannot be distributed and no participant contact may occur |
+| Option | Privacy and security | Monitoring and access | Retention and deletion | Incident escalation | Trade-off |
+|---|---|---|---|---|---|
+| Official project email | Use a dedicated managed project mailbox, not a personal account; verify account controls, provider and data location. Do not solicit sensitive information. | Name an owner-approved monitor and, if needed, an alternate; restrict mailbox access, forwarding and exports to authorized people. | Set deletion/retention for messages, archives, attachments and backups before use; no duration is currently selected. | Monitor/researcher promptly reports suspected exposure or misdelivery to the designated incident lead and project owner through an approved internal route; restrict the mailbox as appropriate. | Easy to explain and separate from personal channels, but mail metadata, forwarding, archives and backups need review. |
+| Project phone/messaging | Use a dedicated project number/account and reviewed device/service; verify provider, account/device controls, synchronization and backup behavior. Do not use an unapproved personal account. | Name an owner-approved monitor; limit account/device access and control who can read, export or reply to messages. | Define deletion/retention for messages, contact lists, media, device copies and backups before use. | Monitor/researcher promptly reports loss, wrong-recipient messages or unauthorized access to the designated incident lead and project owner; contain access using an approved procedure. | May be familiar and accessible, but personal-device exposure, platform metadata and chat backups add handling risks. |
+| Controlled interest form | Collect only approved minimum fields; do not request sensitive information. Verify the form provider, data location, security settings, metadata/analytics and third-party access before use. | Name an owner-approved response monitor; limit dashboard/export permissions and review who can access submissions. | Set retention/deletion for submissions, exports, provider logs and backups; verify the provider's deletion behavior. | Monitor/researcher promptly reports suspected exposure or misconfiguration to the designated incident lead and project owner; disable submissions if approved and needed to contain risk. | Standardizes inquiries, but adds a third-party service and possible metadata, access and deletion dependencies. |
+| Defer channel approval | No channel is used, so no new contact data is collected through these routes. | No monitor or access list is activated. | No contact data is collected or stored through a research channel. | Any accidental contact data or incident is still escalated to the designated incident lead and project owner under the approved incident route. | Safest while controls and responsibility remain unresolved; recruitment and participant contact stay blocked. |
+
+**Recommendation (not an approval):** Prefer a dedicated official project email if a managed account, named monitor, restricted access, retention/deletion behavior and incident route can be verified and approved. It is straightforward to disclose and can stay separate from personal accounts. This is not a claim that any current mailbox is secure. If these conditions cannot be met, defer outreach rather than defaulting to a personal phone or unreviewed form.
+
+**Standard participant-facing placeholder:** [OWNER DECISION REQUIRED — select one official participant channel (project email, project phone/messaging, or controlled interest form); name the monitor and approve access, retention/deletion, and incident escalation.]
 
 **Documents affected:** [Participant Information Sheet](PARTICIPANT_INFORMATION_SHEET.md), [Recruitment Invitation](RECRUITMENT_INVITATION.md), [Data Handling Plan](RESEARCH_DATA_HANDLING_PLAN.md), [Primary Research Protocol](STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md).
 
 **Owner response:** ☐ Official email ☐ Project phone/messaging ☐ Controlled form ☐ Defer
 
-**Approved address/number/URL and responsible monitor:** __________________________________
+**Selected channel/address and monitor, access scope, retention/deletion and incident route:** __________________________________
 
 **Approval date:** ____________________
 

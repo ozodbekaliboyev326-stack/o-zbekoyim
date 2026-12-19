@@ -75,9 +75,9 @@ Keng kontekst ham ba'zan kimligini bilishga yordam berishi mumkin. Hisobotda bun
 
 ## Savollar va aloqa
 
-**Mas'ul shaxs:** [OWNER DECISION REQUIRED — tasdiqlangan mas'ul shaxs]
-**Aloqa usuli:** [OWNER DECISION REQUIRED — tasdiqlangan aloqa kanali]
+**Mas'ul shaxs/monitor:** [OWNER DECISION REQUIRED — loyiha egasi tasdiqlagan monitor va uning vazifa doirasi]
+**Rasmiy ishtirokchi aloqa kanali:** [OWNER DECISION REQUIRED — select one official participant channel (project email, project phone/messaging, or controlled interest form); name the monitor and approve access, retention/deletion, and incident escalation.]
 
-Mas'ul shaxs va aloqa kanali loyiha egasi tomonidan tasdiqlanmaguncha, ushbu varaqa ishtirokchilarga tarqatilmaydi va tadqiqotga ro'yxatdan o'tish uchun ishlatilmaydi.
+Mas'ul shaxs, aloqa kanali va u bilan ishlash tartibi loyiha egasi tomonidan tasdiqlanmaguncha, ushbu varaqa ishtirokchilarga tarqatilmaydi va tadqiqotga ro'yxatdan o'tish uchun ishlatilmaydi.
 
 **Muhim:** Ushbu hujjat DRAFT. Loyiha egasi tadqiqot protokoli, invitation, rozilik matni, ma'lumotlarni saqlash/kirish, saqlash muddati va o'chirish tartibi hamda intervyu o'tkazuvchining mas'uliyatini ko'rib chiqmaguncha recruitment va fieldwork boshlanmaydi.
