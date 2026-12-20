@@ -12,7 +12,7 @@ Assalomu alaykum. O'zbekoyim loyihasi kattalar mahsulot xarid qilish, go'zallik 
 
 Ishtirok etish ixtiyoriy: savolga javob bermaslik yoki suhbatni istalgan vaqtda to'xtatish mumkin. Bu reklama yoki sotuv suhbati emas. Ishtirok evaziga pul, ish, mijoz yoki boshqa manfaat va'da qilinmaydi. Iltimos, ushbu taklifga shaxsiy hujjatlar, aloqa ma'lumotlari yoki boshqa sezgir ma'lumotlarni yubormang. Suhbat yozib olinmaydi.
 
-**Rozilik olish usuli va qayd etish:** [OWNER DECISION REQUIRED — tasdiqlangan rozilik usuli va ishtirokchiga beriladigan tushuntirish; tafsilotlar ma'lumot varaqasi bilan moslashtiriladi.]
+**Rozilik olish va qayd etish:** Suhbatdan oldin sizga tasdiqlangan ma'lumot varaqasi beriladi va tushuntiriladi; savollaringiz bo'lsa, javob beriladi. Suhbat faqat og'zaki rozilik bildirganingizdan keyin boshlanadi. Rozilik bersangiz, alohida checklistda faqat participant code (`C-##` yoki `P-##`), 18 yosh yoki undan kattaligingiz (`ha` yoki `yo'q`), berilgan ma'lumot varaqasi versiyasi, ijobiy rozilik natijasi va rozilik sanasi qayd etiladi. Checklistda ism, imzo, tug'ilgan sana, telefon, pasport ma'lumoti yoki boshqa bevosita aniqlovchi ma'lumot bo'lmaydi. Rozilik bermasangiz, suhbat boshlanmaydi va checklist yaratilmaydi. Checklist qayerda saqlanishi, kim ko'rishi, qancha muddat saqlanishi, backup nusxalari qanday boshqarilishi va keyin o'chirishni so'rash tartibi hali tasdiqlanmagan.
 
 **Suhbatdan keyingi withdrawal va qaydlarni boshqarish:** [OWNER DECISION REQUIRED — request kanali va muddati/triggeri, participant-code orqali topish usuli, kodlangan qaydlar va tahlil materiallari doirasi, agregat natijalar hamda backup/export/uchinchi tomon nusxalari cheklovlari]
 
@@ -34,7 +34,7 @@ Assalomu alaykum. O'zbekoyim loyihasi O'zbekistondagi kattalar mustaqil faoliyat
 
 Ishtirok etish ixtiyoriy: savolga javob bermaslik yoki suhbatni istalgan vaqtda to'xtatish mumkin. Bu reklama, sotuv yoki provayderlarni ro'yxatdan o'tkazish suhbati emas. Ishtirok evaziga pul, ish, mijoz yoki boshqa manfaat va'da qilinmaydi. Iltimos, mijozlar, xodimlar yoki tashkilotingiz haqidagi maxfiy ma'lumotlarni, hujjatlarni yoki shaxsiy ma'lumotlarni yubormang. Suhbat yozib olinmaydi.
 
-**Rozilik olish usuli va qayd etish:** [OWNER DECISION REQUIRED — tasdiqlangan rozilik usuli va ishtirokchiga beriladigan tushuntirish; tafsilotlar ma'lumot varaqasi bilan moslashtiriladi.]
+**Rozilik olish va qayd etish:** Suhbatdan oldin sizga tasdiqlangan ma'lumot varaqasi beriladi va tushuntiriladi; savollaringiz bo'lsa, javob beriladi. Suhbat faqat og'zaki rozilik bildirganingizdan keyin boshlanadi. Rozilik bersangiz, alohida checklistda faqat participant code (`C-##` yoki `P-##`), 18 yosh yoki undan kattaligingiz (`ha` yoki `yo'q`), berilgan ma'lumot varaqasi versiyasi, ijobiy rozilik natijasi va rozilik sanasi qayd etiladi. Checklistda ism, imzo, tug'ilgan sana, telefon, pasport ma'lumoti yoki boshqa bevosita aniqlovchi ma'lumot bo'lmaydi. Rozilik bermasangiz, suhbat boshlanmaydi va checklist yaratilmaydi. Checklist qayerda saqlanishi, kim ko'rishi, qancha muddat saqlanishi, backup nusxalari qanday boshqarilishi va keyin o'chirishni so'rash tartibi hali tasdiqlanmagan.
 
 **Suhbatdan keyingi withdrawal va qaydlarni boshqarish:** [OWNER DECISION REQUIRED — request kanali va muddati/triggeri, participant-code orqali topish usuli, kodlangan qaydlar va tahlil materiallari doirasi, agregat natijalar hamda backup/export/uchinchi tomon nusxalari cheklovlari]
 

@@ -1,9 +1,10 @@
 # Ishtirokchi uchun ma'lumot varaqasi
 
 **Hujjat holati:** DRAFT
+**Versiya:** [tasdiqlangan nusxa chiqarilishidan oldin belgilanadi]
 **Maqsadli ishtirokchilar:** Faqat 18 yosh va undan kattalar
 **Suhbat davomiyligi:** Taxminan 30–45 daqiqa
-**Holat:** Loyiha egasi tasdig'ini kutmoqda; hozircha tarqatilmaydi
+**Holat:** Hujjatning umumiy tasdig'i (OR-02) kutilmoqda; OR-03 og'zaki rozilik jarayoni 2026-12-20 tasdiqlangan; hozircha tarqatilmaydi
 
 ## Tadqiqot nima haqida?
 
@@ -22,7 +23,7 @@ Ushbu tadqiqot kattalarning tegishli mahsulot, xizmat, bilim yoki imkoniyatni qa
 
 Qatnashish yoki qatnashmaslik o'zingizning tanlovingiz. Suhbat davomida istalgan savolga javob bermaslik, tanaffus qilish yoki suhbatni istalgan payt to'xtatish mumkin. Buning uchun sabab ko'rsatish shart emas va rad etish kundalik xizmatlar yoki munosabatlaringizga ta'sir qilmaydi.
 
-**Rozilik olish usuli va qayd etish:** [OWNER DECISION REQUIRED — og'zaki, yozma yoki elektron usul, ishtirokchiga beriladigan tasdiqlangan tushuntirish va ijobiy rozilik qanday qayd etilishi.]
+**Rozilik olish va qayd etish:** Suhbatdan oldin sizga tasdiqlangan ma'lumot varaqasi beriladi va tushuntiriladi; savollaringiz bo'lsa, javob beriladi. Suhbat faqat og'zaki rozilik bildirganingizdan keyin boshlanadi. Rozilik bersangiz, alohida checklistda faqat participant code (`C-##` yoki `P-##`), 18 yosh yoki undan kattaligingiz (`ha` yoki `yo'q`), berilgan ma'lumot varaqasi versiyasi, ijobiy rozilik natijasi va rozilik sanasi qayd etiladi. Checklistda ism, imzo, tug'ilgan sana, telefon, pasport ma'lumoti yoki boshqa bevosita aniqlovchi ma'lumot bo'lmaydi. Rozilik bermasangiz, suhbat boshlanmaydi va checklist yaratilmaydi. Checklist qayerda saqlanishi, kim ko'rishi, qancha muddat saqlanishi, backup nusxalari qanday boshqarilishi va keyin o'chirishni so'rash tartibi hali tasdiqlanmagan.
 
 Suhbat boshlanishidan oldin qatnashmaslikka qaror qilishingiz, suhbat davomida esa savolni o'tkazib yuborishingiz, tanaffus qilishingiz yoki suhbatni to'xtatishingiz mumkin. Suhbat to'xtatilgach, qayd olish ham to'xtaydi; shu paytgacha yozilgan qaydlarni chiqarish yoki o'chirishning aniq tartibi hali tasdiqlanmagan.
 
@@ -38,7 +39,7 @@ Suhbat taxminan 30–45 daqiqa davom etishi rejalashtirilgan. Bu taxminiy vaqt b
 
 Ishtirok etishga rozilik bersangiz, tadqiqotchi suhbat mazmunidan qisqa, kod bilan belgilangan qaydlar olishi mumkin. Qaydlar ehtiyoj, maqsad, amaldagi muqobillar, qiyinchiliklar, tanlov mezonlari va umumiy natija kabi mavzularni qamrab olishi mumkin. Zarur bo'lsa, faqat keng toifa yoki hudud qayd etiladi.
 
-Rozilik qaydi yaratiladimi va unda qanday ma'lumot bo'lishi, qayerda saqlanishi, unga kim kirishi hamda qancha muddat saqlanishi hali belgilanmagan: [OWNER DECISION REQUIRED]. Bu shartlar tasdiqlanmaguncha ushbu varaqa tarqatilmaydi va rozilik qaydi yaratilmaydi.
+OR-03 bo'yicha rozilik checklisti alohida ma'lumot sinfi hisoblanadi. Uning saqlash joyi, unga kim kirishi, qancha muddat saqlanishi, backup va o'chirish tartibi OR-07–OR-11 bo'yicha hali belgilanmagan. Ushbu varaqa DRAFT bo'lib qoladi; tegishli nazoratlar va ishtirokchiga beriladigan yakuniy tushuntirish tasdiqlanmaguncha tarqatilmaydi. Hozircha checklist to'ldirilmagan va haqiqiy ishtirokchi ma'lumoti yig'ilmagan.
 
 Quyidagilar so'ralmaydi yoki qayd etilmaydi:
 

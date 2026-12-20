@@ -3,7 +3,7 @@
 **Hujjat holati:** DRAFT
 **Qo'llanish doirasi:** Stage 2 adult-only exploratory research
 **Fieldwork holati:** Boshlanmagan; ishtirokchi ma'lumoti yig'ilmagan
-**Tasdiq:** Loyiha egasi va zarur bo'lsa malakali privacy/legal mutaxassisi ko'rigi kutilmoqda
+**Tasdiq:** Umumiy reja va zarur bo'lsa malakali privacy/legal mutaxassisi ko'rigi kutilmoqda; OR-03 og'zaki rozilik usuli va checklist maydonlari 2026-12-20 tasdiqlangan
 
 ## 1. Maqsad va cheklovlar
 
@@ -18,7 +18,7 @@ Bu hujjat huquqiy xulosa emas va O'zbekiston qonunchiligi bo'yicha saqlash, ma'l
 | Ma'lumot turi | Rejalashtirilgan eng kam tarkib | Qaror va nazorat |
 |---|---|---|
 | Kodlangan research notes | `C-##` yoki `P-##` kodi, cohort, sana, keng rol/domain, ishtirokchining yaqinda boshdan kechirgan holati, ehtiyoj, muqobil usul, qiyinchilik, umumiy natija va tahlil kodi | Research notes saqlanadigan platforma va javobgar: **OWNER DECISION REQUIRED** |
-| Rozilik qaydi (agar yaratilsa) | Qayd yaratilishi va undagi eng kam maydonlar: **OWNER DECISION REQUIRED**; participant code, 18+ tasdig'i, checklist, sana, imzo yoki ism hozircha tasdiqlangan maydonlar emas | Rozilik usuli, qayd tarkibi, saqlash joyi, ruxsatli shaxslar, muddat va o'chirish: **OWNER DECISION REQUIRED**; zarur ko'rik malakali mutaxassis bilan aniqlansin |
+| OR-03 rozilik checklisti | Faqat ijobiy og'zaki rozilikdan keyin alohida checklist: participant code (`C-##` yoki `P-##`), 18+ eligibility (`ha`/`yo'q`), Participant Information Sheet versiyasi, ijobiy rozilik natijasi va sana. Ism, imzo, tug'ilgan sana, telefon, pasport yoki boshqa bevosita identifikatorlar kiritilmaydi. | OR-03 usuli va minimal maydonlari 2026-12-20 tasdiqlangan. Checklist alohida ma'lumot sinfi; joylashuv, kirish, retention, backup, deletion va withdrawal nazoratlari OR-07–OR-11 bo'yicha **OWNER DECISION REQUIRED**. |
 | Recruitment/scheduling aloqa ma'lumoti | Iloji bo'lsa umuman yig'ilmaydi; zarur bo'lsa faqat ishtirokchi bilan vaqt kelishish uchun eng kam aloqa usuli | Research notes'dan alohida saqlash, javobgar, platforma, kirish va o'chirish vaqti: **OWNER DECISION REQUIRED** |
 | Tahlil va umumlashtirilgan natijalar | Participant code'lariga bog'langan mavzular, qarama-qarshi dalillar va cheklovlar; shaxs/tashkilotni aniqlovchi tafsilotlarsiz | Repo yoki boshqa joyda saqlash/ulashishdan oldin disclosure-risk review va loyiha egasi roziligi; platforma: **OWNER DECISION REQUIRED** |
 | Zaxira nusxalari | Faqat tasdiqlangan saqlash vositasi avtomatik yoki qo'lda backup yaratsa | Backup mavjudligi, joyi, shifrlanishi, kirish huquqi va muddati: **OWNER DECISION REQUIRED** |
@@ -78,7 +78,7 @@ Quyidagi jadval shartli rollarni ko'rsatadi, aniq odam yoki akkaunt tayinlamaydi
 | Ma'lumot toifasi | Zarurat bo'lsa ruxsat etilishi mumkin | Standart ravishda kirish berilmasin |
 |---|---|---|
 | Raw va coded research notes | Tasdiqlangan interviewer/researcher; analyst faqat vazifasi uchun zarur bo'lsa va loyiha egasi tasdiqlasa. Loyiha egasiga odatda disclosure-risk tekshirilgan umumiy mavzular beriladi. | Contact monitor, umumiy loyiha/development jamoasi, aloqasiz xodimlar va platforma administratori. Administrator kontentga faqat zarur istisno holatda, tasdiqlangan, vaqt bilan cheklangan va loglangan tartibda kira oladi. |
-| Rozilik qaydlari (agar yaratilsa) | OR-03 bo'yicha tasdiqlangan qayd jarayonini tekshirish uchun tayinlangan custodian va zarur interviewer/researcher yoki owner roli; faqat tasdiqlangan maydonlar. | Analyst, contact monitor, keng jamoa va administrator, agar alohida tasdiqlangan zarurat bo'lmasa. |
+| OR-03 rozilik checklisti | OR-03 bo'yicha tasdiqlangan checklist alohida data class sifatida ko'riladi; aniq kirish huquqlari OR-08 orqali loyiha egasi tomonidan tasdiqlanishi kerak. | Analyst, contact monitor, keng jamoa va administrator, agar alohida tasdiqlangan zarurat bo'lmasa. |
 | Ishtirokchi aloqa va scheduling ma'lumoti | OR-06 bo'yicha tasdiqlangan contact monitor; interviewer/researcher faqat scheduling yoki tasdiqlangan follow-up uchun zarur doirada. Notes bilan code-linking ro'yxatiga alohida va yanada cheklangan kirish. | Analyst, umumiy loyiha guruhi va aloqa vazifasi bo'lmagan shaxslar. |
 | Tahlil va umumlashtirilgan xulosalar | Tasdiqlangan analyst, loyiha egasi va aniq vazifali reviewer; faqat kerakli versiya va disclosure-risk ko'rigidan keyin. | Cheklanmagan tashkilot/jamoa ulashuvi. Kichik guruh yoki code saqlangan xulosa anonim deb e'lon qilinmasin. |
 | Backup, eksport va vaqtinchalik nusxalar | Asosiy ma'lumot toifasining ruxsatlari meros bo'lsin; administrator tizimni boshqarsin, lekin kontentni ko'rmasin. Zarur istisno kirish tasdiqlangan, vaqtli va loglangan bo'lsin. | Asl toifaga qaraganda kengroq auditoriya, shared account, tasdiqlanmagan qurilma/xizmat va nazoratsiz eksport. |
@@ -113,7 +113,7 @@ Fieldwork boshlanishidan avval loyiha egasi, zarur bo'lsa malakali mutaxassis bi
 | Ma'lumot turi | Maqsad va taklif etilgan trigger | Qisqa / o'rta / uzoq misol variantlari | O'chirish va nusxalar bo'yicha talab |
 |---|---|---|---|
 | Coded research notes | Tahlil va xulosalarni tekshirish; trigger — analysis close yoki final report approval (owner tanlaydi). | 3 oygacha / 6–12 oy / 24+ oy triggerdan keyin. | Ishchi nusxa, versiya, eksport va vaqtinchalik nusxalar o'chirilishi qayd etilsin; backup expiry alohida belgilanadi. |
-| Rozilik qaydlari (agar OR-03 jarayoni ularni yaratsa) | Rozilik jarayoni bajarilganini tasdiqlash; trigger — last interview yoki study close (owner tanlaydi). | 90 kun / 1 yil / 5 yil triggerdan keyin; uzoq variant faqat mutaxassis ko'rigidan keyin ko'rib chiqilsin. | Faqat owner-approved minimal qayd maydonlari saqlansin. Qayd yaratish, muddat va o'chirish OR-03 hamda malakali ko'rikka bog'liq. |
+| OR-03 rozilik checklisti (faqat ijobiy og'zaki rozilikdan keyin) | Tasdiqlangan rozilik jarayoni bajarilganini qayd etish; trigger — last interview yoki study close (owner tanlaydi). | 90 kun / 1 yil / 5 yil triggerdan keyin; bular faqat misol, uzoq variant malakali ko'riksiz tanlanmasin. | Faqat OR-03 tasdiqlagan minimal maydonlar. Retention, joylashuv, access, backup va deletion OR-07–OR-11 bo'yicha ochiq. |
 | Ishtirokchi aloqa va scheduling ma'lumoti | Suhbatni kelishish va tasdiqlangan follow-up; trigger — oxirgi zarur aloqa yoki tasdiqlangan withdrawal oynasi tugashi. | 7 kun / 30 kun / 90 kun triggerdan keyin. | Alohida saqlansin; tasdiqlangan monitor o'chirishni bajarsin, custodian tekshiruvni qayd etsin. Channel/provider backup nusxalari alohida tekshiriladi. |
 | Analysis extracts va aggregated findings | Tahlilni tekshirish va hisobot; trigger — final report approval yoki study close. | 3 oy / 12 oy / 24+ oy triggerdan keyin. | Coded extracts va disclosure-reviewed agregatlarni alohida boshqaring; coded ma'lumot anonim deb faraz qilinmasin. |
 | Backups, exports va temporary copies | Recovery yoki tasdiqlangan tahlil/transfer; backup triggeri — primary source o'chirilishi, temporary copy triggeri — vazifa tugashi. | Backup: 30 kun / 90 kun / 12 oygacha source deletion'dan keyin; exports manba data-class muddatini meros oladi; temporary copies: ishlatilgach tezda, 7 kun faqat misol outer limit. | Platforma admini texnik expiry/deletion'ni bajarishi mumkin, custodian bajarilganini tekshirishi mumkin; platforma, versiya, trash, qurilma va uchinchi tomon nusxalari tekshirilmaguncha to'liq o'chirish va'da qilinmasin. |
@@ -126,7 +126,7 @@ Participant suhbatdan keyin withdrawal/deletion so'rashi mumkin bo'lgan muddat v
 
 Quyidagi jarayon hozircha variantlar tahlilidir, tasdiqlangan tartib emas. Pre-interview rad etish, suhbat davomida to'xtatish va suhbatdan keyingi murojaatlar uchun yakuniy qoida, window/trigger va participant-facing matnni loyiha egasi tasdiqlashi kerak.
 
-- **Suhbatdan oldin:** qatnashchi rozilik bermasa yoki fikridan qaytsa, suhbat boshlanmasin va mazmunli research notes olinmasin. Alohida consent record faqat OR-03 bo'yicha tasdiqlangan bo'lsa yaratiladi va o'zining saqlash/o'chirish qoidasiga amal qiladi.
+- **Suhbatdan oldin:** qatnashchi rozilik bermasa yoki fikridan qaytsa, suhbat boshlanmasin, mazmunli research notes olinmasin va OR-03 rozilik checklisti yaratilmasin. Ijobiy og'zaki rozilikdan keyin checklist alohida ma'lumot sinfi sifatida qayd etiladi; uning saqlash/o'chirish qoidalari OR-07–OR-11 doirasida tasdiqlanishi kerak.
 - **Suhbat davomida:** suhbatdosh suhbatni va note-taking'ni darhol to'xtatadi. Oldindan olingan session notes'ni darhol chiqarish/o'chirish yoki cheklangan holda OR-10 qarorigacha ushlab turish variantlari bor; faqat working analysis'dan chiqarish butunlay o'chirish degani emas.
 - **Suhbatdan keyin:** request window, boshlanish triggeri va murojaat kanali hozir belgilanmagan. Loyiha egasi analysis cutoff'igacha muddat, keyingi case-by-case jarayon yoki mutaxassis/platforma ko'rigigacha defer variantidan birini tanlashi mumkin; bu yerda kalendar muddat belgilanmaydi.
 - **Participant code orqali topish:** code-to-record index yoki alohida, cheklangan code-to-contact link ishlatish yoxud keyingi topish imkoni cheklanganini ochiq aytish variantlari bor. Kod link bilan bog'lanishi mumkin bo'lsa anonim emas. Bunday link, agar tasdiqlansa, OR-08 access matrix'iga mos ravishda notes/contact data'dan ajratilsin.
@@ -208,7 +208,7 @@ Quyidagilar tasdiqlanmaguncha hujjatlar DRAFT bo'lib qoladi va tadqiqot boshlanm
 
 - [ ] Research protocol va faqat 18+ ishtirokchi qoidasi.
 - [ ] Participant Information Sheet va recruitment invitation matnlari.
-- [ ] Rozilik usuli va matni, rozilik qaydi yaratilishi/tarkibi/saqlanishi/kirish huquqi, withdrawal va deletion tushuntirishi.
+- [ ] OR-03 tasdiqlagan og'zaki rozilik va checklist jarayoni ishtirokchi hujjatlariga bir xil kiritilishi; checklistning storage/access/retention/backup/deletion nazoratlari OR-07–OR-11 bo'yicha hal etilishi; withdrawal/deletion tushuntirishi OR-10 bilan moslashtirilishi.
 - [ ] Storage platformasi/data location va minimal xavfsizlik sozlamalari.
 - [ ] Mas'ul shaxslar, ruxsatli foydalanuvchilar, incident lead/alternate va tasdiqlangan maxfiy aloqa yo'li.
 - [ ] Research incident ssenariylari, incident record access/retention, participant/external notification qarori va restart authority; production incident response'dan alohida.

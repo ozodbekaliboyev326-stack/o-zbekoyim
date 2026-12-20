@@ -3,7 +3,7 @@
 **Document status:** DRAFT
 **Prepared:** 2026-12-19
 **Research phase:** Stage 2 — Market and Competitor Research
-**Owner review:** Pending
+**Owner review:** Overall approval pending; OR-03 oral-consent process approved 2026-12-20
 **Fieldwork status:** Not started; no participants contacted, interviewed or recorded
 **Decision boundary:** This protocol does not select an MVP category, launch market, transaction scope, monetization model or KPI target.
 
@@ -67,13 +67,19 @@ Use purposive variation rather than claiming population coverage. A participant 
 
 ## 5. Voluntary informed consent
 
-Before any interview, the participant must receive an owner-approved explanation, have an opportunity to ask questions and affirmatively agree before the interview begins. The consent method has not been selected.
+Before any interview, the participant must receive the owner-approved Participant Information Sheet, have an opportunity to ask questions and affirmatively agree before the interview begins. OR-03 was approved on 2026-12-20: consent is oral, and the approved checklist is created only after affirmative consent.
 
-**Consent method and capture:** [OWNER DECISION REQUIRED — select oral, written or electronic consent, and approve the participant-facing wording and how affirmative consent is captured.]
+OR-02 remains pending, so the current Participant Information Sheet draft is not yet approved for use.
 
-**Consent record:** [OWNER DECISION REQUIRED — decide whether a separate record is created and define its minimum fields. Do not assume a coded checklist, date, age-confirmation entry, signature or name.]
+After the participant gives affirmative oral consent, record the result in a separate checklist containing only:
 
-**Consent-record handling:** [OWNER DECISION REQUIRED — define storage location, authorized access, retention and deletion. Do not create or collect a consent record until these terms are approved.]
+- Participant code (`C-##` or `P-##`).
+- 18+ eligibility (`yes` or `no` only).
+- Participant Information Sheet version.
+- Positive consent result.
+- Consent date.
+
+Do not include a name, signature, date of birth, phone number, passport detail or other direct identifier. If consent is declined, do not start the interview and do not create a checklist. The checklist is a separate data class subject to OR-07–OR-11. Its storage location, access, retention, backup, deletion and withdrawal handling remain unapproved; do not create or collect a checklist until those controls are approved.
 
 The approved explanation must cover the study purpose, voluntary participation, the right to skip questions or stop, coded note-taking, the no-recording default and relevant privacy limits. Consent to participate does not authorize audio/video recording or unrelated data use.
 
@@ -190,7 +196,7 @@ Create one note sheet per interview only after the data-handling plan is approve
 | Cohort / role | Consumer or provider; note a secondary role only if volunteered |
 | Date and broad mode | Date; in-person or remote; no exact location |
 | Language | Language used, without inferring ethnicity or identity |
-| Eligibility / consent | Confirm 18+ before interview; any eligibility/consent record fields and method are `OWNER DECISION REQUIRED`; do not assume a checklist; no date of birth or ID |
+| Eligibility / consent | Confirm 18+ before interview; obtain affirmative oral consent; record only the approved OR-03 fields in a separate checklist after consent; no checklist if declined; no direct identifiers |
 | Broad context | Relevant need/provider domain and broad region only if necessary |
 | Recent episode | What triggered the need/work, in the participant’s own words or a clearly marked paraphrase |
 | Goal and alternatives | Desired outcome and current options/channels |
@@ -262,7 +268,7 @@ Do not recruit or collect research data until each applicable item is reviewed a
 
 - [ ] This protocol and the adult-only eligibility rule.
 - [ ] Neutral participant invitation and non-coercive recruitment route.
-- [ ] Consent wording and the withdrawal/deletion explanation.
+- [ ] Approved OR-03 oral-consent and checklist process reflected in the final participant materials; resolve the separate checklist controls under OR-07–OR-11 and the OR-10 withdrawal/deletion explanation.
 - [ ] Owner-approved OR-10 process for pre-interview, during-interview and post-interview withdrawal, including code lookup, analysis derivatives and backup/third-party limitations.
 - [ ] Interviewer, language support and escalation arrangements.
 - [ ] Incident lead and alternate, confidential escalation channel, role boundaries and decision authority are confirmed and approved.
