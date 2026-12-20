@@ -263,9 +263,12 @@ Do not recruit or collect research data until each applicable item is reviewed a
 - [ ] Owner-approved OR-10 process for pre-interview, during-interview and post-interview withdrawal, including code lookup, analysis derivatives and backup/third-party limitations.
 - [ ] Interviewer, language support and escalation arrangements.
 - [ ] Owner-approved restricted storage, access matrix, per-data-class retention triggers/periods, deletion and backup schedule.
+- [ ] Owner-approved research-only backup/no-backup choice; verified locations and access/security controls; and, where a restore path exists, a procedure plus synthetic restore/deletion-propagation tests and handling of deleted records after restore. If no backup is selected, document that restore testing is not applicable and verify any provider-managed copies.
 - [ ] Any proposed incentive or reimbursement.
 - [ ] Any proposed change to the no-recording default.
 - [ ] Qualified privacy/legal/safeguarding review where required, especially before sensitive-domain or minor-facing research.
+
+Do not use participant data for backup, restore, deletion or access-control tests. Do not treat any provider feature as verified until its current settings and behavior have been checked.
 
 ## 14. Decisions and project status
 

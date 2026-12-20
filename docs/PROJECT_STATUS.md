@@ -3,7 +3,7 @@
 **Document status:** IN_REVIEW
 **Last verified:** 2026-12-20
 **Branch:** main
-**Audited HEAD before this metadata update:** 68c931ba894bb1f59998aafbfacc4c528f80b5a6
+**Audited HEAD before this metadata update:** ded3cc46592ae1372e75c77a7d350bb31f7ad16a
 **Repository implementation:** None
 **Coding authorized:** No
 **Current phase:** Phase I - Pre-development
@@ -63,7 +63,7 @@
 
 ## Last completed task
 
-Stage 2 OR-10 withdrawal and post-interview data-handling options documented on 2026-12-20 after fetching `origin` and verifying local `main` and `origin/main` at `68c931ba894bb1f59998aafbfacc4c528f80b5a6`, with a clean worktree and no divergence. No withdrawal window or deletion outcome was approved; OR-05/06/07/08/09/10/11 and DEC-024 remain unresolved. Stage 2, Stage 3 and coding gates were preserved.
+Stage 2 OR-11 research-only backup, security and restore controls documented on 2026-12-20 after fetching `origin` and verifying local `main` and `origin/main` at `ded3cc46592ae1372e75c77a7d350bb31f7ad16a`, with a clean worktree and no divergence. No backup choice, platform capability or security control was approved; OR-05/06/07/08/09/10/11 and DEC-024/025 remain unresolved. Stage 2, Stage 3 and coding gates were preserved.
 
 ## Current unfinished task
 
@@ -71,13 +71,12 @@ Stage 2 is in progress. The desk-research baseline, competitor workflow audit, s
 
 ## Files created or updated in the latest documentation task
 
-- [STAGE_2_OWNER_REVIEW_DECISION_SHEET.md](research/STAGE_2_OWNER_REVIEW_DECISION_SHEET.md) - documented OR-10 withdrawal options, conditional roles, benefits, limits and participant explanations; no process was approved.
-- [RESEARCH_DATA_HANDLING_PLAN.md](research/RESEARCH_DATA_HANDLING_PLAN.md) - aligned conditional withdrawal, code lookup, analysis removal and copy-handling steps with OR-10.
-- [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md) - clarified stop/withdrawal handling and the pre-fieldwork OR-10 approval gate.
-- [PARTICIPANT_INFORMATION_SHEET.md](research/PARTICIPANT_INFORMATION_SHEET.md) and [RECRUITMENT_INVITATION.md](research/RECRUITMENT_INVITATION.md) - aligned participant-facing disclosure that the post-interview process remains undecided and no complete-deletion promise is made.
+- [STAGE_2_OWNER_REVIEW_DECISION_SHEET.md](research/STAGE_2_OWNER_REVIEW_DECISION_SHEET.md) - expanded OR-11 with control purposes, minimums, trade-offs, verification, conditional roles and owner choices.
+- [RESEARCH_DATA_HANDLING_PLAN.md](research/RESEARCH_DATA_HANDLING_PLAN.md) - added research-only backup, restore, deletion-propagation, access/logging and provider checks.
+- [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md) - added OR-11 owner approval and synthetic-test requirements to the pre-fieldwork gate.
 - [PROJECT_STATUS.md](PROJECT_STATUS.md) - recorded the latest documentation task and preserved current stage gates.
 - [PROJECT_EXECUTION_ROADMAP.md](PROJECT_EXECUTION_ROADMAP.md) - refreshed audit metadata and retained the Stage 2 owner-review gate.
-- [WORK_LOG.md](WORK_LOG.md) - recorded the OR-10 review without changing previous entries.
+- [WORK_LOG.md](WORK_LOG.md) - recorded the OR-11 review without changing previous entries.
 
 ## Files from the previous participant-pack task
 
@@ -100,4 +99,4 @@ See [OPEN_DECISIONS.md](OPEN_DECISIONS.md).
 
 ## Next recommended action
 
-Use the [Stage 2 owner-review decision sheet](research/STAGE_2_OWNER_REVIEW_DECISION_SHEET.md) to review the [research traceability matrix](research/STAGE_2_RESEARCH_TRACEABILITY_MATRIX.md), [primary research protocol](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [participant information sheet](research/PARTICIPANT_INFORMATION_SHEET.md), [recruitment invitations](research/RECRUITMENT_INVITATION.md) and [data-handling plan](research/RESEARCH_DATA_HANDLING_PLAN.md). Resolve and record all applicable owner decisions and reconcile participant-facing disclosures before recruitment. Do not recruit or begin fieldwork before approval. Stage 2 remains in progress, Stage 3 remains not started and coding remains unauthorized.
+Use the [Stage 2 owner-review decision sheet](research/STAGE_2_OWNER_REVIEW_DECISION_SHEET.md) to review the [research traceability matrix](research/STAGE_2_RESEARCH_TRACEABILITY_MATRIX.md), [primary research protocol](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [participant information sheet](research/PARTICIPANT_INFORMATION_SHEET.md), [recruitment invitations](research/RECRUITMENT_INVITATION.md) and [data-handling plan](research/RESEARCH_DATA_HANDLING_PLAN.md). Resolve and record all applicable owner decisions, including research backup/no-backup, recovery, deletion propagation and any required qualified review, and reconcile participant-facing disclosures before recruitment. Do not recruit or begin fieldwork before approval. Stage 2 remains in progress, Stage 3 remains not started and coding remains unauthorized.

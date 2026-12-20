@@ -46,11 +46,15 @@ Tasdiqlanishi kerak bo'lgan minimal nazoratlar:
 - Hisobga asoslangan kirishda MFA, least-privilege ruxsatlar, alohida foydalanuvchi akkauntlari, ruxsatlarni davriy ko'rib chiqish va rol tugaganda darhol bekor qilish.
 - Kirish, eksport va administrator amallari uchun audit log imkoniyatini, kim ko'rib chiqishi va loglar qancha saqlanishini belgilash.
 - Fayl nusxalari, eksportlar va lokal qurilmalardagi vaqtinchalik nusxalarni nazorat qilish; platformadan ma'lumotni eksport qilish va asosiy nusxa, versiya, eksport, qurilma hamda backup'lardan o'chirish imkoniyatini oldindan tekshirish.
-- Qayta tiklash uchun backup zarur bo'lsa, joylashuvi va tiklash sinovini hujjatlashtirish; asosiy ma'lumot bilan bir xil darajada cheklangan kirish va alohida deletion muddati belgilash.
+- Backup ishlatilsa, uning joylashuvi, data-class qamrovi, alohida ruxsatlari va OR-09 bilan mos expiry/deletion muddatini hujjatlashtirish; backup ishlatilmasligi tanlansa, ma'lumot yo'qolishi xavfini loyiha egasi ongli ravishda qabul qilishi kerak.
+- Agar backup/restore yo'li mavjud bo'lsa, restore jarayonini ma'lumotga ruxsatsiz kirishni ochmasdan izolyatsiyalangan joyga tiklash va tekshirish bilan hujjatlashtiring. Stage 2 testlari faqat synthetic files/accounts bilan o'tkazilsin; haqiqiy participant data ishlatilmasin.
+- Restore'dan oldin deletion/withdrawal register'i (agar owner tasdiqlasa) bilan moslikni tekshirish; backup'dan qayta kelgan o'chirilgan ma'lumotni ruxsat berishdan oldin qayta o'chirish yoki cheklash. Bu register'ning o'zi ham maxfiy data sifatida himoyalansin.
+- Backup, restore, export, deletion va privileged admin amallarining audit log'larini tekshirish; favqulodda kirishni sababli, vaqt bilan cheklangan, tasdiqlangan va keyin mustaqil ko'rib chiqilgan qilish.
 - Research notes, rozilik qaydlari (agar yaratilsa) va OR-06 kontakt ma'lumotlarini alohida saqlash/ruxsat chegaralari hamda mustaqil retention/deletion qoidalari bilan boshqarish.
 - Raw notes, consent records va scheduling contacts'ni Git repository, public issue tracker, ochiq cloud folder, shaxsiy email yoki tasdiqlanmagan uchinchi tomon xizmatiga joylamaslik.
 
 Texnik vosita va sozlamalar tekshirilmaguncha, ushbu hujjat ma'lumot shifrlangan yoki xavfsiz platformada saqlanadi deb da'vo qilmaydi.
+Ushbu talablar faqat Stage 2 research data uchun; production backup/recovery siyosati va maqsadlari DEC-025 hamda alohida arxitektura qarorlariga tegishli.
 
 ## 4. Mas'uliyat va kirish huquqlari
 
@@ -140,12 +144,20 @@ Jarayon tasdiqlanmaguncha ishtirokchi jalb qilinmasin va suhbat o'tkazilmasin.
 
 ## 7. Backup va uchinchi tomon servislar
 
-- Backup siyosati, saqlash joyi, shifrlash, kirish va avtomatik nusxalarni o'chirish sanasi: **OWNER DECISION REQUIRED**.
-- Backup yaratilsa, u alohida boshqariladigan nusxa deb qaralsin; asosiy faylni o'chirish backup'dan ham o'chdi degani emas.
+- Stage 2 research uchun alohida project-controlled backup yaratish yoki yaratmaslik, qaysi data class'larni kiritish va qabul qilinadigan data-loss/recovery trade-off: **OWNER DECISION REQUIRED**. Alohida backup yo'qligi provider-managed replicas, versions yoki service recovery copies yo'qligini anglatmaydi; ularni aniqlab inventory va deletion qoidalariga kiriting. Backup yo'q va boshqa nusxa bo'lmasa, primary storage yo'qolsa research record'lar tiklanmasligi mumkin.
+- Backup yaratilsa, primary/processing/support/backup data location, provider/subprocessor/admin kirishi, encryption va key control, MFA/least-privilege ruxsatlar, restore authority va audit log imkoniyati tekshirilsin. Bu imkoniyatlar hozir tasdiqlanmagan.
+- Backup alohida, source data class'dan keng bo'lmagan access bilan boshqarilsin; admin kontentga default kira olmasin. Named account, MFA mavjud bo'lsa, va OR-08'ga muvofiq tasdiqlangan access ishlatilsin.
+- Restore faqat tasdiqlangan vakolatli shaxs tomonidan, avval izolyatsiyalangan/restricted joyga bajarilsin. Integrity va ruxsatlarni tekshirib, release qilishdan oldin owner-approved deletion/withdrawal register bilan solishtirib, backup'dan qaytgan o'chirilgan yozuvlarni qayta o'chirish/cheklash jarayonini bajaring.
+- Backup/restore, export, deletion va admin amallari loglansin; emergency/break-glass access sababi, approver, muddati va post-action review'i belgilanmaguncha yoqilmasin.
+- Backup muddati, expiry triggeri va avtomatik deletion: **OWNER DECISION REQUIRED**; OR-09'dagi variantlar faqat misol. Primary file'ni o'chirish backup, version, trash, replica yoki provider copy o'chganini isbotlamaydi.
+- Export, temporary files, sync/device copies, version history va trash/recycle bin uchun alohida inventory, access va deletion usuli belgilang. Local copies yoki unmanaged endpoints'ga export qilishni default taqiqlang, faqat owner-approved zarurat bo'lsa istisno.
+- Agar restore yo'li mavjud bo'lsa, restore va deletion-propagation testlarini synthetic data bilan bajaring; backup bo'lmasa, restore testi `not applicable` sifatida qayd etilib, provider-managed nusxalar tekshirilsin. Tegishli admin/access/log testlari synthetic accounts/data bilan bajarilsin; natija va topilgan kamchiliklar hujjatlashtirilsin. Participant data bilan test qilish mumkin emas.
 - Audio/video va avtomatik transkripsiya rejalashtirilmagan. Bulutli transkripsiya, AI yordamchisi yoki generativ AI'ga participant notes yuborish taqiqlansin, toki loyiha egasi aniq tasdiqlab, privacy/security va vendor shartlari tekshirilmaguncha.
-- Videoaloqa, tarjima, survey yoki fayl almashish vositalari hali tanlanmagan. Uchinchi tomon ishlatilishidan oldin provayder, data location, kim kira olishi, retention/deletion, sub-processor va breach shartlari ko'rib chiqilsin.
+- Videoaloqa, tarjima, survey yoki fayl almashish vositalari hali tanlanmagan. Uchinchi tomon ishlatilishidan oldin provider va subprocessor, data location, admin/support access, backup/restore, export/deletion propagation, loglar, retention/deletion va incident shartlari ko'rib chiqilsin; platforma imkoniyati hujjat va sozlamalar bilan tekshirilmaguncha da'vo qilinmasin.
 - Interpreterni jalb qilish zarur bo'lsa, uning maxfiylik majburiyati, ishtirokchi roziligi va ma'lumotga kirish doirasi oldindan tasdiqlansin.
 - Uchinchi tomon servisi tanlash va tasdiqlash uchun mas'ul shaxs: **OWNER DECISION REQUIRED**.
+
+Restore yoki backup kiritilishi natijasida deleted/withdrawn data qayta paydo bo'lishi, provider backup muddati, restore yordamida ma'lumot ko'rinishi, export va log imkoniyatlari bo'yicha tasdiqlangan faktlar yo'q. Har bir control owner approval'dan oldin test qilinib, natijasi saqlansin; kerak bo'lsa malakali mahalliy privacy/legal ko'rigi olinsin. Bu reja production RPO/RTO yoki compliance xulosasi bermaydi.
 
 ## 8. Ma'lumot yo'qolishi yoki ruxsatsiz kirish
 
@@ -173,7 +185,8 @@ Quyidagilar tasdiqlanmaguncha hujjatlar DRAFT bo'lib qoladi va tadqiqot boshlanm
 - [ ] Storage platformasi/data location va minimal xavfsizlik sozlamalari.
 - [ ] Mas'ul shaxslar, ruxsatli foydalanuvchilar va incident aloqa kanali.
 - [ ] Har bir ma'lumot toifasining retention/deletion jadvali, jumladan backup va uchinchi tomon nusxalari.
+- [ ] Research-only backup/no-backup tanlovi, data locations, encryption/access/log controls va provider cheklovlari; restore yo'li mavjud bo'lsa synthetic deletion-propagation testlari hamda restore'dan keyingi deleted-record tekshiruvi (aks holda `not applicable` asosini hujjatlashtirish).
 - [ ] Uchinchi tomon servislaridan foydalanish yoki foydalanmaslik.
 - [ ] Intervyu o'tkazuvchi va zarur maxfiylik/huquqiy ko'rik.
 
-**Hozirgi holat:** saqlash platformasi, mas'ul shaxs, kirish ro'yxati, muddatlar, withdrawal/deletion jarayoni va incident aloqa yo'li belgilanmagan. Ularning barchasi **OWNER DECISION REQUIRED**.
+**Hozirgi holat:** saqlash platformasi, research backup/no-backup tanlovi, restore/deletion-propagation testlari, mas'ul shaxs, kirish ro'yxati, muddatlar, withdrawal/deletion jarayoni va incident aloqa yo'li belgilanmagan. Ularning barchasi **OWNER DECISION REQUIRED**.

@@ -361,18 +361,94 @@ No option below is approved. The project owner must choose and document the proc
 
 **Current state:** The data plan proposes restricted storage, least privilege and protection in transit/at rest where supported, but no platform, backup policy, encryption configuration, recovery access or backup deletion interval has been verified or approved. It does not claim that any current storage is secure.
 
+**Scope:** This decision concerns only Stage 2 research data and its copies. It does not set production backup, availability, disaster-recovery or RPO/RTO policy; those remain separate and DEC-025 remains `PROPOSED`. No provider or security capability has been verified.
+
 | Option | Benefit | Risk or trade-off |
 |---|---|---|
 | Use the selected platform’s managed backup and security controls after verifying settings and deletion behavior | Can reduce manual backup work | Vendor copies, recovery windows and deletion propagation may not match the research retention choice |
 | Use a controlled, encrypted backup administered by a named person | Provides explicit operational ownership | Adds handling steps, key management, access risk and a separate deletion schedule |
-| Do not create a separate backup for this small exploratory dataset | Avoids extra copies and simplifies deletion | Increases risk of permanent loss if the primary storage fails; acceptability requires owner review |
+| Do not create a separate project-controlled backup | Avoids an additional manually managed copy | Increases risk of permanent loss if primary storage fails; provider-managed replicas, versions or recovery copies may still exist and must be inventoried and governed; owner must accept the loss risk |
 | Defer backup/security approval | Avoids assuming a control exists | No research data may be stored until controls are approved |
+
+### Control-by-control review (research data only)
+
+Each item below is a proposed review baseline, not an approved configuration. Test controls using synthetic files and accounts only; no participant data exists or may be used for testing.
+
+#### Backup creation and scope
+
+- **Purpose / minimum:** Recover approved research files after loss or corruption. Owner must decide whether to create a backup, which research data classes it covers, and what loss/recovery trade-off is acceptable; avoid copying unnecessary contact or consent data.
+- **Options / trade-offs:** Verified managed backup reduces manual administration but depends on provider controls and retention; separately controlled encrypted backup gives clearer separation but adds key, access and operational burden; no separate project-controlled backup simplifies copy deletion but accepts potential permanent loss and does not exclude provider-managed copies; defer means no research data collection/storage.
+- **Verification:** Inventory included/excluded data classes, provider-managed replicas/versions and backup jobs/settings; demonstrate a successful synthetic-file backup and restore if backup is configured, or document the no-backup choice and verify what implicit copies the platform retains.
+- **Conditional role / owner decision:** A proposed platform administrator maintains the job and a custodian checks the inventory; the project owner approves backup/no-backup, scope and accepted loss risk. No person is assigned.
+
+#### Location and separation
+
+- **Purpose / minimum:** Know where primary, processing, support and backup copies reside and prevent unapproved co-mingling of research notes, consent records and contact data.
+- **Options / trade-offs:** Use the selected storage platform’s verified backup location or an owner-approved separate organization-managed location; each may add provider, transfer, access or administration dependencies. Deferring means no collection.
+- **Verification:** Obtain current provider/organization documentation and configuration evidence for all locations, administrator/support access and subprocessors; confirm separate permissions for each data class. Do not infer location from a product name or billing region.
+- **Conditional role / owner decision:** Administrator gathers configuration evidence; custodian maintains the data/copy inventory; the project owner selects permitted locations after any required qualified local review.
+
+#### Encryption in transit, at rest and key control
+
+- **Purpose / minimum:** Reduce exposure if copies or transmission paths are accessed without authorization. Verify encryption for source, transfer, backup and restore paths, and identify who can administer/recover keys.
+- **Options / trade-offs:** Verified platform-managed encryption may reduce operational burden but depends on provider/key-administrator access; separately controlled encryption can increase control but adds key backup, rotation and recovery risk. Neither is assumed available.
+- **Verification:** Review service documentation and actual tenant/device settings; check transfer paths, backup media, key custody, recovery procedure and whether administrators/support can access plaintext. Use a synthetic file for a controlled end-to-end check.
+- **Conditional role / owner decision:** Proposed administrator configures controls; a separate authorized reviewer may verify evidence. The owner approves the accepted encryption/key model and any unavoidable plaintext/admin access.
+
+#### MFA, least privilege and backup access
+
+- **Purpose / minimum:** Prevent shared or broad access to backup content and restrict restore/export operations to role-based need. Use named accounts, MFA where supported and source-data permissions for copies.
+- **Options / trade-offs:** Separate backup operator from content reader where feasible to reduce exposure, but this may complicate recovery; a single custodian/operator is simpler but concentrates privileges and creates a single point of failure.
+- **Verification:** Inspect named account/role lists, MFA enforcement, permission inheritance for backup/export/restore, revocation process and access logs. Confirm no shared accounts and no default content access for administrators.
+- **Conditional role / owner decision:** Administrator configures; custodian reviews the access register; project owner approves operator, restore authority, any content access and emergency exception. No one is appointed.
+
+#### Recovery and restore process
+
+- **Purpose / minimum:** Restore only when necessary without bypassing approved access, retention, withdrawal or deletion requirements.
+- **Options / trade-offs:** Restore to an isolated/restricted location first, then validate and authorize release; direct restore is faster but can expose data or reintroduce deleted material. Deferring a tested procedure blocks collection.
+- **Verification:** If backup/restore is configured, use synthetic data to document the restore runbook, authorization, integrity/availability checks, access verification, completion record and cleanup of the test restore. If no backup is selected, document that restore testing is not applicable and verify the accepted loss risk and any implicit provider copies. Set research-specific recovery expectations with the owner; do not borrow production RPO/RTO targets.
+- **Conditional role / owner decision:** Proposed administrator performs the technical restore; custodian verifies the inventory and controls; project owner authorizes restore/release and approves acceptable recovery expectations.
+
+#### Retention, expiry and automatic deletion
+
+- **Purpose / minimum:** Ensure backup copies do not silently outlive the source data or the approved OR-09 schedule.
+- **Options / trade-offs:** Verified automated expiry reduces manual misses but can be hard to reconcile with restoration/withdrawal; manual deletion is more controllable for small volumes but easier to miss. Any backup period must fit the owner-approved OR-09 schedule and provider capability.
+- **Verification:** Inspect configured expiry, version/trash/replica behavior and deletion logs; run a synthetic-file deletion test and verify how backup expiry is evidenced. OR-09 example ranges are not approved terms.
+- **Conditional role / owner decision:** Administrator configures/executes deletion; custodian reconciles copy inventory and records evidence; project owner approves duration, trigger, exceptions and any legally reviewed hold. No duration is selected here.
+
+#### Exports, temporary files, versions and trash
+
+- **Purpose / minimum:** Prevent uncontrolled copies outside the main storage policy.
+- **Options / trade-offs:** Disable or restrict exports/local sync where feasible, or allow authorized exports with encryption, named custody and deletion tracking; tighter restrictions can slow analysis, while unrestricted convenience increases persistence and disclosure risk.
+- **Verification:** Inspect export/download permissions, sync clients, version history, recycle/trash, temporary working folders, removable media and endpoint copies; use synthetic files to verify deletion paths.
+- **Conditional role / owner decision:** Analyst/researcher requests a necessary export; administrator applies controls; custodian tracks copies/deletion; owner approves permitted export use and exceptions.
+
+#### Deletion and withdrawal after restore
+
+- **Purpose / minimum:** Prevent data deleted after a backup was taken from silently reappearing when that backup is restored, consistent with OR-09/OR-10.
+- **Options / trade-offs:** Maintain an access-restricted deletion/withdrawal action register and reapply relevant deletions before a restored copy becomes available; alternatively, use a verified provider mechanism that ensures deletion survives restore. A manual register adds sensitive operational data; provider behavior may be unavailable or unverified.
+- **Verification:** If a restorable copy exists, use a synthetic test record: delete it after backup, restore to isolation, confirm it is identified and removed or suppressed before release, and retain a non-content audit result. If no restorable copy exists, verify that assumption and document how any provider-managed copies are handled. Test that restoring cannot overwrite the deletion record where a restore path exists.
+- **Conditional role / owner decision:** Custodian tracks approved deletion actions; administrator performs restore and technical removal; owner approves the process and any exception. Register contents/access and retention must themselves be approved.
+
+#### Audit logging and emergency administrator access
+
+- **Purpose / minimum:** Make backup creation, access, export, restore, deletion and privileged exceptions reviewable without logging research content.
+- **Options / trade-offs:** Platform audit logs may reduce manual effort but may omit events or have provider-controlled retention; separate protected logs improve control but add administration and another sensitive asset.
+- **Verification:** Confirm events captured, timestamps/actor identity, tamper/access protections, alerting, log reviewer and retention configuration. Run synthetic backup/restore/export and break-glass tests; verify emergency access is justified, time-limited, approved, logged and reviewed afterward.
+- **Conditional role / owner decision:** Administrator enables logging; an owner-approved reviewer checks it independently where feasible; project owner assigns reviewer, review cadence, log access/retention and emergency authority. No reviewer is assigned.
+
+#### Platform and third-party provider constraints
+
+- **Purpose / minimum:** Identify provider, organization administrator and subprocessor access, locations, backup windows, recovery behavior, export/deletion limits and incident terms before use.
+- **Options / trade-offs:** Use a provider only after evidence and terms meet owner-approved requirements; choose organization-managed/local controls where feasible; otherwise defer. A convenient service may add unknown support access, region, replication and deletion dependencies.
+- **Verification:** Review current contractual/service documentation and actual configuration; confirm data locations, support/admin access, subprocessors, backup/restore, export, deletion propagation, log access/retention, incident terms and portability. Record unresolved claims rather than assuming them.
+- **Conditional role / owner decision:** Proposed administrator/custodian collects evidence; qualified local privacy/legal review addresses relevant jurisdiction and terms; owner accepts or rejects the platform. No vendor is selected.
 
 **Documents affected:** [Data Handling Plan](RESEARCH_DATA_HANDLING_PLAN.md), [Primary Research Protocol](STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [Participant Information Sheet](PARTICIPANT_INFORMATION_SHEET.md).
 
 **Owner response:** ☐ Verified managed backup ☐ Controlled encrypted backup ☐ No separate backup ☐ Defer
 
-**Controls, accountable person, recovery access and deletion schedule:** ________________________
+**Owner decision required — research data classes in backup/no-backup scope; primary/processing/backup locations; encryption and key control; MFA/access and restore authority; recovery expectations; retention/expiry; export/version/trash controls; restore/deletion reconciliation; audit-log and emergency access review; provider evidence; accountable roles and any required qualified review:** ________________________
 
 **Approval date:** ____________________
 

@@ -592,3 +592,25 @@ The next AI model must:
 
 **Next authorized task:**
 - The project owner reviews and decides or defers the OR-10 withdrawal process, participant-code lookup, data/derivative scope and copy limitations with any required qualified local review. Keep recruitment and fieldwork blocked until the related owner decisions and participant materials are approved.
+
+### Reviewing OR-11 research backup and minimum security controls
+
+**Date:** 2026-12-20
+**Source HEAD verified:** `ded3cc46592ae1372e75c77a7d350bb31f7ad16a`
+**Current stage:** Stage 2 - Market and Competitor Research
+**Stage 2 status:** IN_PROGRESS
+**Stage 3 status:** NOT_STARTED
+**Coding authorized:** No
+
+**Completed:**
+- Expanded OR-11 to cover research backup/no-backup, location, encryption/key control, MFA/least privilege, backup access, restore, expiry/deletion, exports/versions/trash, deletion propagation after restore, audit/break-glass and provider limitations.
+- Added minimum requirements, options/trade-offs, evidence-based verification steps, conditional roles and owner decisions; constrained tests to synthetic data.
+- Aligned the Data Handling Plan and Protocol pre-fieldwork gate. Reviewed the Participant Information Sheet; its existing unresolved-storage and no-deletion-guarantee disclosures remain consistent, so it was not changed.
+- Kept research controls separate from production backup decisions. OR-05/06/07/08/09/10/11 and DEC-024/025 remain open; no OR/DEC decision or provider capability was approved.
+
+**Safeguards:**
+- No participant was contacted or recruited; no interview or data collection occurred.
+- Stage 2 remains in progress; Stage 3 and development have not started.
+
+**Next authorized task:**
+- The project owner decides or defers OR-11 research backup/security controls after resolving OR-07/08/09/10 dependencies, verifying any selected platform and obtaining any required qualified local review. Keep all participant-data collection blocked until the approved controls are operational.
