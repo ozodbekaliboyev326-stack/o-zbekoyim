@@ -19,7 +19,7 @@
 - The Stage 2 research document is an original secondary-source desk scan, not a copy of the missing downloaded source; primary research remains pending.
 - The master context is the canonical product/architecture source.
 - Django is now the mandatory backend direction.
-- PostgreSQL remains a planned database subject to approval.
+- PostgreSQL remains under analysis (DEC-006: IN_ANALYSIS).
 - Modular monolith architecture remains the recommended initial architecture.
 - MVP category, launch market and transaction scope remain open.
 - No Django project, migrations, models, API endpoints or frontend has been created.
