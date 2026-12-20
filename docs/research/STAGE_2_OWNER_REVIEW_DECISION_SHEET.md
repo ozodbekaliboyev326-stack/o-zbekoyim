@@ -10,7 +10,7 @@
 
 Review each item and record a decision, requested edits, or deferral. `OR-01` through `OR-12` are identifiers for this review sheet only; they do not create or change entries in [OPEN_DECISIONS.md](../OPEN_DECISIONS.md).
 
-The options below are for consideration, not approvals or legal advice. Choosing “Defer” means the corresponding activity remains blocked. Do not recruit or collect participant data until all applicable items are decided, the affected documents are aligned and approved, and any required qualified local privacy/legal/safeguarding review has occurred.
+The options below are for consideration, not approvals or legal advice, except where an owner decision is explicitly recorded below. OR-03 was approved on 2026-12-20; the other items remain for owner review. Choosing “Defer” means the corresponding activity remains blocked. Do not recruit or collect participant data until all applicable items are decided, the affected documents are aligned and approved, and any required qualified local privacy/legal/safeguarding review has occurred.
 
 For each item, select one response and write any conditions. Leave the approval date blank until the project owner makes the decision.
 
@@ -60,21 +60,24 @@ For each item, select one response and write any conditions. Leave the approval 
 
 **Why this is needed:** The interviewer needs a consistent, understandable process to establish that the adult participant has chosen to take part and agrees to coded note-taking, without implying consent to recording or unrelated data use.
 
-**Current state:** The protocol marks consent method, capture and record handling as `OWNER DECISION REQUIRED`; no method or record fields are approved. The information sheet and invitations contain matching consent-method placeholders. The data plan leaves record creation, contents, storage, access and retention open.
+**Decision status:** `APPROVED`
 
-| Option | Benefit | Risk or trade-off |
-|---|---|---|
-| Select an oral explanation and code-only checklist, with participant materials updated to explain it | Avoids collecting signatures or names and matches the current no-recording plan | Requires a clear, consistently followed checklist and approved handling/retention of that record |
-| Use a written or electronic consent record after qualified privacy/legal review | May provide a more explicit record of agreement | May collect extra identifying data and create additional storage, access, retention and deletion obligations |
-| Defer the consent method | Prevents an unreviewed process from being used | No interviews may start until a method and participant-facing wording are approved |
+**Current state:** The project owner approved the following decision on 2026-12-20:
+
+- Obtain oral consent before the interview starts.
+- Record affirmative consent only in a separate checklist linked to a participant code.
+- The checklist contains only: participant code (`C-##` or `P-##`); 18+ eligibility (`yes`/`no`); Participant Information Sheet version; positive consent result; and consent date.
+- Do not include a name, signature, date of birth, phone number, passport detail or other direct identifier.
+- If consent is declined, do not start the interview and do not create a checklist.
+- Treat the checklist as a separate data class subject to OR-07–OR-11. Storage, access, retention, backup, deletion and withdrawal details remain open and are not approved by OR-03.
 
 **Documents affected:** [Primary Research Protocol](STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [Participant Information Sheet](PARTICIPANT_INFORMATION_SHEET.md), [Recruitment Invitation](RECRUITMENT_INVITATION.md), [Data Handling Plan](RESEARCH_DATA_HANDLING_PLAN.md).
 
-**Owner response:** ☐ Approve verbal/code-only process ☐ Request another process ☐ Defer
+**Owner response:** ☒ Approve oral consent with participant-code checklist ☐ Request another process ☐ Defer
 
-**Conditions / requested edits:** ____________________________________________________
+**Conditions:** Apply the approved process only after the remaining fieldwork gates and participant-facing documents are approved. Checklist handling remains subject to OR-07–OR-11.
 
-**Approval date:** ____________________
+**Approval date:** 2026-12-20
 
 ## OR-04 — Approve the consumer and provider recruitment invitations
 
@@ -196,7 +199,7 @@ The roles below are conditional and unnamed. Coded information is not automatica
 | Data class | Role(s) that may need access, subject to owner approval | Exclude by default |
 |---|---|---|
 | Raw research notes and coded notes | Approved interviewer/researcher to create and review notes; a named analyst only if the task requires it and access is approved. The owner receives de-identified themes by default. | Contact monitor, general project/development team, unrelated organization staff and platform administrators. An administrator may receive only time-limited, approved and logged content access if operationally unavoidable. |
-| Consent records, if created | The approved consent custodian and only the interviewer/researcher or owner role needed to verify the approved consent process. Scope depends on OR-03 and the owner-approved record fields. | Analysts, contact monitors, general teams and administrators by default; no access to fields that are not required for the role. |
+| OR-03 consent checklist | The checklist is a separate data class with OR-03-approved fields; specific access roles and scope remain subject to OR-08 owner approval. | Analysts, contact monitors, general teams and administrators by default unless a specific need is approved. |
 | Participant contact and scheduling data | The owner-approved OR-06 channel monitor; the interviewer/researcher only for necessary scheduling or follow-up. Store separately from research notes and limit any code-linking list further. | Analysts, broad project groups and anyone without a scheduling or approved participant-support need. |
 | Analysis results and de-identified/aggregated findings | Named analyst, project owner and specifically authorized reviewer, limited to the version needed for their work and after disclosure-risk review. | Unrestricted organization-wide sharing. Coded or small-group findings must not be called anonymous without review. |
 | Backups, exports and temporary copies | Access inherits the source data class and its approved role list. A platform administrator may manage backup/export systems without viewing content; any exceptional content access must be approved, time-limited and logged. | Any broader audience than the source data, shared accounts, unapproved devices/services and uncontrolled exports. |
@@ -236,11 +239,11 @@ The roles below are conditional and unnamed. Coded information is not automatica
 - **Participant explanation:** Explain the approved period, trigger, coded-note handling and any limits on removing material already incorporated into analysis. Do not promise deletion from backups until verified.
 - **Qualified local review:** Confirm applicable requirements for research notes, coded data, any sensitive information, data location and participant rights; no compliance conclusion is made here.
 
-#### Consent records (only if an approved process creates them)
+#### OR-03 consent checklist (created only after affirmative oral consent)
 
 - **Purpose and trigger:** Evidence that the approved consent process was followed. Candidate trigger: last interview or formal study close; the owner must select and define it.
 - **Short / medium / long examples:** 90 days / 1 year / 5 years after the selected trigger. These are comparison examples only; the 5-year option must not be used without qualified local review establishing a valid need and safeguards.
-- **Deletion and role:** Delete only the minimum approved record fields from primary storage, versions, exports and temporary copies. A designated custodian could execute/record deletion; backup expiry and any legal hold need separate review. No consent record may be created before OR-03 terms are approved.
+- **Deletion and role:** Delete only the OR-03-approved checklist fields from primary storage, versions, exports and temporary copies. A designated custodian could execute/record deletion; backup expiry and any legal hold need separate review. Do not create a checklist until OR-07–OR-11 controls are approved, and create it only after affirmative oral consent.
 - **Participant explanation:** State whether a record is created, what it contains, who can access it, the approved retention trigger/period and any deletion limits before consent.
 - **Qualified local review:** Required before selecting a duration, especially if a legal or accountability requirement is proposed. This analysis does not assert such a requirement exists.
 
@@ -294,10 +297,10 @@ No option below is approved. The project owner must choose and document the proc
 
 #### Before the interview starts
 
-- **Options:** Allow a prospective participant to decline or withdraw consent without giving a reason and end the interaction; if no interview has started, retain no substantive interview notes. Any separate consent record is governed by OR-03 and must not be assumed.
-- **Advantages and limits:** This is the simplest point to stop participation; a consent record, if approved, may still exist and needs its own disclosure and handling rule.
+- **Options:** Allow a prospective participant to decline or withdraw consent without giving a reason and end the interaction; if no interview has started, retain no substantive interview notes. The OR-03 checklist is not created unless affirmative oral consent is given; its handling remains subject to OR-07–OR-11.
+- **Advantages and limits:** This is the simplest point to stop participation. The OR-03 checklist is created only after affirmative oral consent and remains subject to its separate OR-07–OR-11 controls.
 - **Conditional roles:** The approved interviewer stops the scheduled interaction; the approved contact monitor handles any scheduling follow-up only if needed. No person is assigned.
-- **Participant explanation:** “You may decide not to take part before the interview starts. There is no penalty. Any separate consent record, if used, will be explained before you decide.”
+- **Participant explanation:** “You may decide not to take part before the interview starts. There is no penalty. Before you decide, we will explain the separate consent checklist and what it records.”
 
 #### During the interview
 
@@ -514,7 +517,7 @@ The comparison below records alignment gaps, not owner decisions. No gap is reso
 | Topic | Protocol | Participant Information Sheet | Recruitment Invitation | Data Handling Plan | Finding and required owner action |
 |---|---|---|---|---|---|
 | Age eligibility | Adults 18+ only; stop if age is under 18, uncertain or cannot be confirmed | Adults 18+ only; under-18 or uncertain-age people are excluded | Both variants say 18+ | Scope is adult-only | **Aligned.** Keep the same threshold and stop rule in all materials. Do not recruit minors. |
-| Voluntary participation and consent | Method, capture, record fields and handling are owner-decision placeholders | Voluntary/skip/stop rights stated; method and consent-record details are owner-decision placeholders | Voluntary/skip/stop rights stated; consent-method placeholder added | Whether a consent record exists and its fields, storage, access and retention remain `OWNER DECISION REQUIRED` | **Fieldwork blocker, not an approved process.** The owner must decide OR-03 without assuming oral, written or electronic consent; then align the method, wording and record handling across all four documents before distribution or interviews. |
+| Voluntary participation and consent | OR-03 oral method and checklist fields approved; checklist controls remain open | Voluntary/skip/stop rights and approved OR-03 process stated; OR-07–OR-11 controls remain open | Both variants state the approved OR-03 process; remaining data controls are unapproved | Separate checklist and minimal fields approved; storage, access, retention, backup, deletion and withdrawal remain open | **OR-03 approved; fieldwork remains blocked.** Keep the same plain-language consent explanation in all participant materials. Resolve checklist handling under OR-07–OR-11 and approve the complete materials before distribution or interviews. |
 | Audio/video recording | No recording planned; any later change needs separate approval and revised consent | States no audio/video recording and no automatic transcription | Both variants state no recording | Audio/video, transcription and participant files are excluded | **Aligned.** Any proposed change requires a new owner-approved process and prior consent; the current sheet does not authorize it. |
 | Withdrawal during and after interview | Stop the interview and note-taking immediately; handling notes already made and the post-interview process remain owner decisions | Explains pre/during-interview choice; post-interview window, code lookup, data scope, aggregates and copy limitations remain undecided; no complete-deletion promise | Includes an OR-10 owner-decision placeholder and says the process is unapproved; no complete-deletion promise | Lists conditional options for each stage, lookup, analysis materials, findings and copies; roles and execution remain unapproved | **Unresolved fieldwork blocker, not a confirmed contradiction.** Decide OR-10 and reconcile approved terms consistently before distributing invitations. |
 | Privacy, confidentiality and data minimization | Coded notes, no direct identifiers, no sensitive histories, restricted approved storage; no absolute promise | Describes coded notes and limits to confidentiality; storage, access list and retention remain unknown | Asks recipients not to send personal/sensitive data and now includes OR-09/OR-10 placeholders; coded-note and access disclosures remain limited | Describes minimum data and proposed controls; platform and people with access remain undecided | **Disclosure gap.** Decide OR-07 through OR-10 and make the invitation and information sheet accurately explain what is collected, who can access it and the limits. Do not claim a control before verifying it. |
@@ -525,8 +528,8 @@ The comparison below records alignment gaps, not owner decisions. No gap is reso
 ### Summary of review findings
 
 - **Direct contradictions found:** None in the four current drafts for age eligibility or recording. The drafts consistently describe an adult-only, no-recording exploratory study.
-- **Alignment gaps to resolve:** Consent capture is not described equally in participant-facing documents; post-interview withdrawal/deletion remains undecided and is marked with an owner-decision placeholder in the invitations; the invitation gives less detail about coded notes, access and retention; incident roles, route, notification authority and participant-facing wording remain unassigned or unapproved.
-- **Hard blockers:** Protocol/material approval; consent and withdrawal wording; named interviewer and official contact route; approved storage and access; retention/deletion including backups; incident lead and escalation path; any required qualified privacy/legal/safeguarding review.
+- **Alignment gaps to resolve:** OR-03 method and minimal checklist fields are approved and must be stated consistently; checklist storage/access/retention/backup/deletion remain open. Post-interview withdrawal/deletion remains undecided; invitations also need approved privacy, retention and incident wording. Incident roles, route and notification authority remain unassigned.
+- **Hard blockers:** Protocol/material approval; OR-07–OR-11 checklist and data controls; OR-10 withdrawal wording; named interviewer and official contact route; incident lead and escalation path; any required qualified privacy/legal/safeguarding review.
 - **No fieldwork:** Until the blockers are resolved, do not recruit, contact participants, interview, survey, collect notes or include anyone under 18.
 
 ## Approval record and project gate
