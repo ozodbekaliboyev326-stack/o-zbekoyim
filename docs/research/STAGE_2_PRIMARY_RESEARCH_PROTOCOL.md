@@ -265,6 +265,10 @@ Do not recruit or collect research data until each applicable item is reviewed a
 - [ ] Consent wording and the withdrawal/deletion explanation.
 - [ ] Owner-approved OR-10 process for pre-interview, during-interview and post-interview withdrawal, including code lookup, analysis derivatives and backup/third-party limitations.
 - [ ] Interviewer, language support and escalation arrangements.
+- [ ] Incident lead and alternate, confidential escalation channel, role boundaries and decision authority are confirmed and approved.
+- [ ] Minimum incident-record content, storage location, access permissions, retention/deletion and evidence-preservation procedure are approved.
+- [ ] Who assesses the need to notify participants or external parties, who approves notification, who is authorized to send it, and the notification wording are defined and approved.
+- [ ] Restart authority, required checks, qualified review and written project-owner authorization are defined.
 - [ ] Owner-approved restricted storage, access matrix, per-data-class retention triggers/periods, deletion and backup schedule.
 - [ ] Owner-approved research-only backup/no-backup choice; verified locations and access/security controls; and, where a restore path exists, a procedure plus synthetic restore/deletion-propagation tests and handling of deleted records after restore. If no backup is selected, document that restore testing is not applicable and verify any provider-managed copies.
 - [ ] Any proposed incentive or reimbursement.

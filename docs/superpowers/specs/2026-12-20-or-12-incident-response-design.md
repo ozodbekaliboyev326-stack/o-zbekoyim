@@ -38,4 +38,4 @@ Document a proposed, research-only incident response approach for Stage 2 withou
 
 ## Verification
 
-Review the changed documents against OR-05–OR-11 and DEC-024/025, check that no role or contact is assigned and no legal deadline is stated, run `git diff --check`, inspect the final diff and stage gates, then commit only the reviewed task files. Do not push.
+Review the changed documents against OR-05–OR-11 and DEC-024/025, check that no role or contact is assigned and no legal deadline is stated, run `git diff --check`, and inspect the final diff and stage gates. Commit only the reviewed task files to the designated PR branch. Do not merge the PR without separate project-owner authorization.
