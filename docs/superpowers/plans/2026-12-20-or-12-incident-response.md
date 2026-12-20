@@ -42,12 +42,12 @@
 - Consumes: Existing OR-05–OR-11 proposals and current contact/role placeholders.
 - Produces: Matching proposed incident terminology, stop/escalation conditions and unassigned owner-decision fields across the five documents.
 
-- [ ] Add owner-review analysis for all seven requested incident types, including first response, pause/stop, notice path, evidence, owner escalation, participant-notification decision and restart criteria.
-- [ ] Compare the four incident-lead arrangements and distinguish researcher/interviewer, incident lead, custodian, administrator and project-owner responsibilities without assigning anyone.
-- [ ] Expand the Data Handling Plan’s research-only response workflow; keep legal notice obligations/timing and participant notification decisions subject to qualified review and owner decision.
-- [ ] Align Protocol duties and pre-fieldwork gate; clarify that collection/sharing pauses when necessary and cannot resume before review and owner authorization.
-- [ ] Make only necessary PIS/Invitation changes; preserve no-contact/no-recruitment and no-unapproved-promise language.
-- [ ] Review the five documents together for contradictions and unresolved placeholders.
+- [x] Add owner-review analysis for all seven requested incident types, including first response, pause/stop, notice path, evidence, owner escalation, participant-notification decision and restart criteria.
+- [x] Compare the four incident-lead arrangements and distinguish researcher/interviewer, incident lead, custodian, administrator and project-owner responsibilities without assigning anyone.
+- [x] Expand the Data Handling Plan’s research-only response workflow; keep legal notice obligations/timing and participant notification decisions subject to qualified review and owner decision.
+- [x] Align Protocol duties and pre-fieldwork gate; clarify that collection/sharing pauses when necessary and cannot resume before review and owner authorization.
+- [x] Make only necessary PIS/Invitation changes; preserve no-contact/no-recruitment and no-unapproved-promise language.
+- [x] Review the five documents together for contradictions and unresolved placeholders.
 
 ### Task 2: Update governance handover and verify
 
@@ -60,7 +60,15 @@
 - Consumes: Verified source HEAD and Task 1 document outcomes.
 - Produces: Accurate OR-12 handover with unchanged stage and decision gates.
 
-- [ ] Record the OR-12 documentation work and current verified HEAD; preserve historical log entries.
-- [ ] Run `git diff --check`; inspect the complete diff, changed-file list, stage gates and decision statuses.
-- [ ] Confirm no person/channel is assigned, no legal deadline is stated, and no recruitment/fieldwork or development is authorized.
-- [ ] Commit only the reviewed task files; do not push.
+- [x] Record the OR-12 documentation work and current verified HEAD; preserve historical log entries.
+- [x] Run `git diff --check`; inspect the complete diff, changed-file list, stage gates and decision statuses.
+- [x] Confirm no person/channel is assigned, no legal deadline is stated, and no recruitment/fieldwork or development is authorized.
+- [x] Commit only the reviewed task files; push the task branch and open PR #1. Leave the PR unmerged.
+
+## Execution outcome
+
+- OR-12 documentation commit: `22a8f001863f100a9cd8a1449529e6fd3f495a81`.
+- `docs/or-12-incident-response` was pushed to `origin`.
+- PR [#1](https://github.com/ozodbekaliboyev326-stack/o-zbekoyim/pull/1) targets `main` and remains open, not merged.
+- The design spec remains `DRAFT — pending project-owner review`; no OR/DEC decision or Stage 2/3 gate was changed.
+- The execution-plan cleanup is a follow-up change on the same PR branch.
