@@ -22,6 +22,8 @@ Hozircha bu jarayon tasdiqlanmagan; barcha nusxalardan o'chirish va'da qilinmayd
 
 Hozircha ma'lumot toifalari bo'yicha saqlash muddatlari belgilanmagan va hech qanday o'chirish muddati va'da qilinmaydi. Tasdiqlangan shartlar ishtirok etishga qaror qilishdan oldin tushuntiriladi.
 
+**Hodisa va ishtirokchiga xabar berish:** [OWNER DECISION REQUIRED — Participant Information Sheet bilan bir xil, loyiha egasi tasdiqlagan qisqa tushuntirish; hodisani baholash, ehtimoliy xabarnoma qarori, mas'ul va kanal. Belgilanmagan muddat yoki avtomatik xabar berish va'da qilinmasin.]
+
 **Rasmiy ishtirokchi aloqa kanali:** [OWNER DECISION REQUIRED — select one official participant channel (project email, project phone/messaging, or controlled interest form); name the monitor and approve access, retention/deletion, and incident escalation.]
 
 Ushbu matn va aloqa usuli tasdiqlanmaguncha taklifni tarqatmang. Ishtirokchi bilan bog'lanish faqat tasdiqlangan kanal orqali amalga oshirilishi mumkin.
@@ -41,6 +43,8 @@ Hozircha bu jarayon tasdiqlanmagan; barcha nusxalardan o'chirish va'da qilinmayd
 **Ma'lumotlarni saqlash muddati:** [OWNER DECISION REQUIRED — har bir ma'lumot toifasi uchun tasdiqlangan muddat va boshlanish nuqtasi, backup/eksport nusxalaridagi cheklovlar; Participant Information Sheet bilan bir xil bo'lsin.]
 
 Hozircha ma'lumot toifalari bo'yicha saqlash muddatlari belgilanmagan va hech qanday o'chirish muddati va'da qilinmaydi. Tasdiqlangan shartlar ishtirok etishga qaror qilishdan oldin tushuntiriladi.
+
+**Hodisa va ishtirokchiga xabar berish:** [OWNER DECISION REQUIRED — Participant Information Sheet bilan bir xil, loyiha egasi tasdiqlagan qisqa tushuntirish; hodisani baholash, ehtimoliy xabarnoma qarori, mas'ul va kanal. Belgilanmagan muddat yoki avtomatik xabar berish va'da qilinmasin.]
 
 **Rasmiy ishtirokchi aloqa kanali:** [OWNER DECISION REQUIRED — select one official participant channel (project email, project phone/messaging, or controlled interest form); name the monitor and approve access, retention/deletion, and incident escalation.]
 

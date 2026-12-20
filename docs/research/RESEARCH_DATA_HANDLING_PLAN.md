@@ -9,7 +9,7 @@
 
 Ushbu reja [Stage 2 Primary Research Protocol](STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md) asosidagi iste'molchi va provayder suhbatlarida ma'lumotni minimallashtirish, ajratish, cheklangan kirish, saqlash va o'chirish talablarini belgilash uchun tayyorlangan draftdir.
 
-**Saqlash platformasi, mas'ul shaxs, ruxsat etilgan foydalanuvchilar, saqlash muddatlari, o'chirish va incident xabar berish muddatlari hali tanlanmagan. Bularning barchasi `OWNER DECISION REQUIRED`.** Ular aniqlanib, loyiha egasi tomonidan tasdiqlanmaguncha recruitment, suhbat va ma'lumot yig'ish boshlanmasin.
+**Saqlash platformasi, mas'ul shaxs, ruxsat etilgan foydalanuvchilar, saqlash muddatlari, o'chirish, incident lead/route, participant-notification qarori va qayta boshlash vakolati hali tanlanmagan. Bularning barchasi `OWNER DECISION REQUIRED`.** Ular aniqlanib, loyiha egasi tomonidan tasdiqlanmaguncha recruitment, suhbat va ma'lumot yig'ish boshlanmasin.
 
 Bu hujjat huquqiy xulosa emas va O'zbekiston qonunchiligi bo'yicha saqlash, ma'lumot joylashuvi yoki incident xabar berish talablari haqida qaror bermaydi.
 
@@ -66,7 +66,7 @@ Ushbu talablar faqat Stage 2 research data uchun; production backup/recovery siy
 | Saqlash joyi va ruxsatlarni boshqarish | Tasdiqlangan data/storage administrator; research mazmuniga kirishi zarur bo'lmasa, mazmunni ko'rmasin | Ism va vakolat: **OWNER DECISION REQUIRED** |
 | Recruitment/scheduling ma'lumoti | Alohida saqlangan vaqtinchalik kontaktlarga faqat zarur bo'lgan vakolatli xodim | Ism va vakolat: **OWNER DECISION REQUIRED** |
 | Rozilik va withdrawal murojaatlari | Tasdiqlangan mas'ul shaxs qabul qilib, kelishilgan jarayon bo'yicha yo'naltiradi | Mas'ul shaxs va aloqa yo'li: **OWNER DECISION REQUIRED** |
-| Privacy/security incident | Tadqiqotchi/intervyuer yig'ish yoki ulashishni zarur bo'lsa to'xtatib, hodisa haqida belgilangan incident lead va loyiha egasiga tasdiqlangan maxfiy kanal orqali zudlik bilan xabar beradi; incident lead javobni muvofiqlashtiradi | Incident lead, loyiha egasi bilan vazifa taqsimoti va aloqa kanali: **OWNER DECISION REQUIRED** |
+| Privacy/security incident | Tadqiqotchi/intervyuer ta'sirlangan yig'ish/ulashishni to'xtatadi va minimal faktlarni qayd etib, belgilangan incident lead hamda loyiha egasiga xabar beradi; lead javobni muvofiqlashtiradi; custodian/admin faqat tasdiqlangan vakolat doirasida ishlaydi | Incident lead, custodian/admin vazifa chegaralari, loyiha egasi vakolati, xabar yo'li va participant-notification/restart qarorlari: **OWNER DECISION REQUIRED** |
 | Yakuniy hisobotni chiqarish | Disclosure-risk tekshiruvidan keyin vakolatli reviewer va loyiha egasi ko'rib chiqadi | Reviewer va tasdiqlovchi: **OWNER DECISION REQUIRED** |
 
 Bir odam bir nechta vazifani bajarishi mumkin, ammo vazifalar, ism va kirish huquqi fieldworkdan oldin yozma ravishda tasdiqlanishi kerak. Keng jamoaviy yoki barcha-tashkilotga ochiq kirish berilmasin.
@@ -159,21 +159,48 @@ Jarayon tasdiqlanmaguncha ishtirokchi jalb qilinmasin va suhbat o'tkazilmasin.
 
 Restore yoki backup kiritilishi natijasida deleted/withdrawn data qayta paydo bo'lishi, provider backup muddati, restore yordamida ma'lumot ko'rinishi, export va log imkoniyatlari bo'yicha tasdiqlangan faktlar yo'q. Har bir control owner approval'dan oldin test qilinib, natijasi saqlansin; kerak bo'lsa malakali mahalliy privacy/legal ko'rigi olinsin. Bu reja production RPO/RTO yoki compliance xulosasi bermaydi.
 
-## 8. Ma'lumot yo'qolishi yoki ruxsatsiz kirish
+## 8. Research incident response (proposed; owner approval required)
 
-Bu bo'lim incident response'ning taklif etilayotgan minimal yo'nalishidir; u tasdiqlangan incident siyosati yoki huquqiy bildirish muddati emas.
+Bu bo'lim faqat Stage 2 research data uchun taklif etilayotgan minimal tartibdir. U tasdiqlangan incident siyosati, production incident response rejasi, huquqiy xulosa, xabarnoma majburiyati yoki muddatini belgilamaydi. Gumonning o'zi ta'sirlangan yig'ish, ulashish, import, restore yoki boshqa qayta ishlashni vaqtincha to'xtatish uchun yetarli; to'xtatish ko'lami incident lead va owner ko'rib chiqmaguncha kengroq bo'lishi mumkin.
 
-Ma'lumot yo'qolishi, noto'g'ri ulashilishi, ruxsatsiz kirish yoki noto'g'ri shaxsga yuborilishi gumon qilinsa:
+### Shartli rollar va chegaralar
 
-1. Yangi yig'ish va ulashishni vaqtincha to'xtatib, mavjud kirish huquqlarini xavfsiz tarzda cheklash.
-2. Tadqiqotchi/intervyuer belgilangan incident lead va loyiha egasiga tasdiqlangan maxfiy kanal orqali zudlik bilan xabar beradi. Mas'ul shaxslar/kanal: **OWNER DECISION REQUIRED**.
-3. Voqea va ko'rilgan choralarni xavfsiz qayd etish; keraksiz nusxa yaratmaslik va dalillarni o'zgartirmaslik.
-4. Qaysi ma'lumot, nusxa, xizmat va ishtirokchilar ta'sirlanganini faqat vakolatli shaxslar aniqlashi.
-5. Malakali privacy/security/legal mutaxassisi bilan xavfni va har qanday tashqi xabarnoma majburiyatini baholash; o'zboshimchalik bilan qonuniy muddat yoki majburiyat e'lon qilmaslik.
-6. Ishtirokchilarga xabar berish zarurati, mazmuni, kim yuborishi va qachon yuborishi bo'yicha loyiha egasi hamda mutaxassis qarorini olish.
-7. Qayta boshlashdan oldin sababni bartaraf etish, kirishlarni tekshirish va loyiha egasi tasdig'ini olish.
+| Rol | Taklif etilayotgan vazifa chegarasi |
+|---|---|
+| Tadqiqotchi/intervyuer | Ta'sirlangan faoliyatni to'xtatadi, keyingi oshkor bo'lishni cheklaydi, faqat minimal faktlarni qayd etadi va tasdiqlangan maxfiy yo'l orqali xabar beradi; mustaqil huquqiy yoki tashqi xabarnoma qarori qilmaydi. |
+| Incident lead | Triage, containment, ta'sir doirasi, dalil bilan ishlash, zarur mutaxassislar va incident qaydini muvofiqlashtiradi; bu rol avtomatik ravishda qonuniy xabarnoma yoki participant contact vakolatini bermaydi. |
+| Data custodian | Tasdiqlangan data class va nusxalarni aniqlaydi; cheklash, withdrawal/deletion yoki recovery bo'yicha faqat owner tasdiqlagan vazifalarni bajarib, natija va cheklovlarni qayd etadi. |
+| Storage administrator | Tasdiqlangan vakolat bilan access, konfiguratsiya, audit log, export yoki restore amallarini bajaradi; mazmunga zaruratdan ortiq kirmaydi va owner qarorini o'rnini bosmaydi. |
+| Loyiha egasi | Tadqiqotni pauzada qoldirish, kerakli ko'rikni chaqirish, participant/external communication va restart uchun vakolatni tasdiqlash bo'yicha owner qarorlarini qayd etadi; aniq vakolat taqsimoti hali ochiq. |
+| Malakali privacy/security/legal/safeguarding reviewer | O'z vakolati doirasida xavf, texnik ko'lam, safeguarding va ehtimoliy xabarnoma masalalarini ko'rib chiqadi; kerakli ko'rik turi va shaxs **OWNER DECISION REQUIRED**. |
 
-Incident lead, eskalatsiya yo'li, javob va xabarnoma muddati, tashqi aloqa egasi hamda qayta boshlash vakolati: **OWNER DECISION REQUIRED**. Bu reja hech qanday yuridik xulosa bermaydi.
+Incident leadni loyiha egasi, tayyorlangan privacy/security mas'uli, mavjud tashkilot incident-response kanali bilan owner liaison, yoki zaruratdagi malakali tashqi mutaxassis variantlaridan tanlash mumkin. Har birida vakolat, maxfiylik, availability, access va tashqi xizmat shartlari tekshirilishi kerak. Hozircha hech kim yoki kanal tayinlanmagan; tayinlash va alternate **OWNER DECISION REQUIRED**.
+
+### Umumiy javob bosqichlari
+
+1. **To'xtatish va containment:** gumon qilingan ta'sirlangan collection/sharing/access/restore'ni pauza qiling. Faqat tasdiqlangan xavfsiz choralar bilan accessni cheklang; dalil yoki tiklash imkoniga zarar yetkazishi mumkin bo'lgan wipe/delete/resetni vakolatli ko'riksiz bajarmang.
+2. **Xabar berish:** tadqiqotchi/intervyuer belgilangan incident lead va loyiha egasiga tasdiqlangan maxfiy kanal orqali prompt xabar beradi. Kanal, lead, alternate va xabar muddati: **OWNER DECISION REQUIRED**; bu matn qonuniy muddatni belgilamaydi.
+3. **Minimal qayd va dalil:** aniqlangan vaqt, xabar vaqti, ma'lumot toifalari/nusxalari yoki xizmat, ma'lum ta'sir, bajarilgan containment va keyingi qarorlarni cheklangan incident record'da qayd eting. Zarurat bo'lmasa participant identity, to'liq note yoki sezgir matnni ko'chirmang; tegishli log/notificationlarni o'zgartirmang yoki o'chirmang.
+4. **Triage va ko'lam:** vakolatli lead/custodian/admin vazifasiga qarab, qaysi ma'lumotlar, participant codes, systems, exports, backups yoki third-party services ta'sirlanganini aniqlaydi. Impact, maxfiylik, yaxlitlik, mavjudlik va safeguarding xavfi baholanadi. Incident record access, location va retention OR-08/OR-09 bilan uyg'unlashtirilib, alohida tasdiqlanishi kerak.
+5. **Mutaxassis va bildirish ko'rigi:** loyiha egasi malakali privacy/security/legal/safeguarding ko'rigini talab qilishini aniqlaydi. Participantga yoki tashqi tomonga xabar berish zarurati, mazmuni, yuboruvchisi, kanali va vaqti alohida owner qarori va zarur qualified review bilan belgilanadi. Hech kim mustaqil ravishda qonuniy muddat yoki majburiyat e'lon qilmaydi.
+6. **Tuzatish va tiklash:** sababni bartaraf qiling, accesslarni tekshiring, kerak bo'lsa faqat tasdiqlangan backup/restore jarayonidan foydalaning; restore qilingan nusxani release qilishdan oldin withdrawal/deletion ko'rsatmalari bilan solishtiring. OR-11 bo'yicha nazorat testi faqat synthetic data bilan; participant data bilan test qilinmaydi.
+7. **Yopish va qayta boshlash:** ta'sir va nusxalar ko'lami, containment, bajarilgan/ochiq vazifalar, xabarnoma qarori, qoldiq xavf va dalil saqlash qayd etiladi. Ta'sirlangan research activity faqat sabab/ko'rilgan nazoratlar tekshirilgach, zarur ko'riklar yakunlangach va loyiha egasi restartni yozma ravishda tasdiqlagach davom etishi mumkin. Bitta activity'ning qaytishi boshqa fieldwork gate'larini bekor qilmaydi.
+
+### Hodisa turiga xos pauza va tekshiruv nuqtalari
+
+| Hodisa | Darhol ko'riladigan choralar va tekshiruv |
+|---|---|
+| Qurilma yoki ma'lumot yo'qolishi | Ta'sirlangan qurilma/account/sync/exportni cheklang; mavjud qurilmani o'chirishdan oldin dalil va recovery oqibatini baholang; yo'qolgan ma'lumot, oxirgi nazorat va ehtimoliy nusxalarni aniqlang. |
+| Ruxsatsiz kirish yoki tarqalish | Tegishli account, permission, link yoki transferni tasdiqlangan usulda to'xtating; log, vaqt oralig'i, ma'lumot toifasi va oluvchilar ko'lamini saqlang/aniqlang. |
+| Noto'g'ri qabul qiluvchiga yuborish | Boshqa yuborishni to'xtating; tasdiqlangan aloqa orqali materialni ochmaslik/ulashmaslik so'ralishi mumkin, ammo recall yoki deletion muvaffaqiyatli bo'ldi deb taxmin qilmang. |
+| Tasodifiy shaxsiy/sezgir ma'lumot yig'ilishi | Savol/yig'ishni to'xtating, mazmunni qayta so'ramang yoki tarqatmang; ko'rik bo'lguncha cheklang, xavfsiz ishlov berish/olib tashlash qarorini owner bilan belgilang. |
+| Backup/restore xatosi | Restore, export yoki release'ni pauza qiling va nusxani izolyatsiya qiling; log va affected copy'larni tekshiring, deletion/withdrawal ro'yxati bilan solishtiring; participant ma'lumotida test o'tkazmang. |
+| Withdrawal/deletion bajarilmasligi | Tegishli coded materialdan foydalanish/ulashishni pauza qiling; tasdiqlangan nusxalar va dependency'larni izlang; bajarilmagan amalni yoki barcha-copy deletion'ni yashirmang/va'da qilmang. |
+| Third-party provider hodisasi | Ta'sirlangan transfer/integration yoki formani tasdiqlangan boshqaruv orqali to'xtating; provider notice va mavjud evidence'ni cheklangan holda saqlang; tekshirilmagan provider capability yoki replacement service haqida da'vo qilmang. |
+
+Yuqoridagi barcha holatlarda participant xabarnomasi avtomatik emas va bekor qilingan deb ham taxmin qilinmaydi: ta'sir baholangach, loyiha egasi va zarur malakali reviewer xabar kerakmi, qanday, kim tomonidan va qachon berilishini hal qilishi kerak. Tashqi provider/regulyatorga xabar berish ham tasdiqlangan huquqiy/kontrakt ko'rigisiz belgilanmaydi. Xabarnoma mezoni, matni, mas'uli va kanali: **OWNER DECISION REQUIRED**.
+
+Incident lead va alternate, confidential escalation route, incident-record access/retention, admin/custodian vakolatlari, tashqi/participant notification qarori va restart authority: **OWNER DECISION REQUIRED**. Bu plan production RPO/RTO, huquqiy xulosa yoki O'zbekiston qonunchiligidagi bildirish muddati haqida xulosa bermaydi.
 
 ## 9. Fieldworkdan oldingi owner approval gate
 
@@ -183,10 +210,11 @@ Quyidagilar tasdiqlanmaguncha hujjatlar DRAFT bo'lib qoladi va tadqiqot boshlanm
 - [ ] Participant Information Sheet va recruitment invitation matnlari.
 - [ ] Rozilik usuli va matni, rozilik qaydi yaratilishi/tarkibi/saqlanishi/kirish huquqi, withdrawal va deletion tushuntirishi.
 - [ ] Storage platformasi/data location va minimal xavfsizlik sozlamalari.
-- [ ] Mas'ul shaxslar, ruxsatli foydalanuvchilar va incident aloqa kanali.
+- [ ] Mas'ul shaxslar, ruxsatli foydalanuvchilar, incident lead/alternate va tasdiqlangan maxfiy aloqa yo'li.
+- [ ] Research incident ssenariylari, incident record access/retention, participant/external notification qarori va restart authority; production incident response'dan alohida.
 - [ ] Har bir ma'lumot toifasining retention/deletion jadvali, jumladan backup va uchinchi tomon nusxalari.
 - [ ] Research-only backup/no-backup tanlovi, data locations, encryption/access/log controls va provider cheklovlari; restore yo'li mavjud bo'lsa synthetic deletion-propagation testlari hamda restore'dan keyingi deleted-record tekshiruvi (aks holda `not applicable` asosini hujjatlashtirish).
 - [ ] Uchinchi tomon servislaridan foydalanish yoki foydalanmaslik.
 - [ ] Intervyu o'tkazuvchi va zarur maxfiylik/huquqiy ko'rik.
 
-**Hozirgi holat:** saqlash platformasi, research backup/no-backup tanlovi, restore/deletion-propagation testlari, mas'ul shaxs, kirish ro'yxati, muddatlar, withdrawal/deletion jarayoni va incident aloqa yo'li belgilanmagan. Ularning barchasi **OWNER DECISION REQUIRED**.
+**Hozirgi holat:** saqlash platformasi, research backup/no-backup tanlovi, restore/deletion-propagation testlari, mas'ul shaxs, kirish ro'yxati, muddatlar, withdrawal/deletion jarayoni, incident lead/alternate/aloqa yo'li, xabarnoma qarori va restart vakolati belgilanmagan. Ularning barchasi **OWNER DECISION REQUIRED**.

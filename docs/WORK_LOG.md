@@ -614,3 +614,27 @@ The next AI model must:
 
 **Next authorized task:**
 - The project owner decides or defers OR-11 research backup/security controls after resolving OR-07/08/09/10 dependencies, verifying any selected platform and obtaining any required qualified local review. Keep all participant-data collection blocked until the approved controls are operational.
+
+### Reviewing OR-12 research incident response and accountability
+
+**Date:** 2026-12-20
+**Source HEAD verified:** `ad31801d869d5b44e60877c017591ecad4bc7d43`
+**Task branch:** `docs/or-12-incident-response` (based on `main`)
+**Current stage:** Stage 2 - Market and Competitor Research
+**Stage 2 status:** IN_PROGRESS
+**Stage 3 status:** NOT_STARTED
+**Coding authorized:** No
+
+**Completed:**
+- Documented proposed response considerations for device/data loss, unauthorized access/disclosure, wrong-recipient delivery, accidental sensitive-data collection, backup/restore error, failed withdrawal/deletion and third-party incidents.
+- Distinguished conditional researcher/interviewer, incident lead, custodian, storage administrator, project-owner and qualified-reviewer responsibilities; compared lead options without assigning anyone or a route.
+- Aligned the owner decision sheet, Data Handling Plan, Protocol, Participant Information Sheet and both invitation variants. Participant notification, legal review, authority and timing remain unresolved; no legal deadline or automatic notification promise was added.
+- OR-05/06/07/08/09/10/11/12 remain unresolved; DEC-024/025 remain `PROPOSED`. No decision status or stage gate changed.
+
+**Safeguards and verification:**
+- No actual incident, participant contact, recruitment, fieldwork or participant-data collection occurred.
+- Research incident response remains separate from production response. Stage 2 remains in progress; Stage 3 and development have not started.
+- `git diff --check` exited 0; a Windows line-ending conversion warning was emitted for the owner decision sheet.
+
+**Next authorized task:**
+- The project owner reviews or defers OR-12 role assignments, confidential route, incident-record controls, notification decisions and restart authority, with any required qualified local review. Keep recruitment, contact and fieldwork blocked until all dependent decisions and participant-facing materials are approved.

@@ -67,7 +67,9 @@ Tadqiqotchi faqat tasdiqlangan protokol va rozilik tartibiga amal qilishi, 18+ t
 
 Tadqiqotchi ishtirokchi bilan bog'lanish yoki ma'lumotga kirishdan oldin loyiha egasi tasdiqlagan tayyorgarlikdan o'tishi va maxfiylik majburiyatini qabul qilishi kerak. Tayyorgarlik mezoni, dalili va majburiyat shakli: [OWNER DECISION REQUIRED].
 
-Ma'lumot yo'qolishi, ruxsatsiz kirish, noto'g'ri ulashish yoki xato ma'lumot yig'ish gumoni bo'lsa, tadqiqotchi tegishli yig'ish/ulashishni to'xtatib, belgilangan incident lead (hodisa bo'yicha mas'ul) va loyiha egasiga tasdiqlangan maxfiy kanal orqali zudlik bilan xabar berishi kerak. Mas'ullar, lavozimlar va kanal: [OWNER DECISION REQUIRED].
+Ma'lumot yo'qolishi, ruxsatsiz kirish/ulashish, noto'g'ri qabul qiluvchiga yuborish, sezgir ma'lumotning tasodifan yig'ilishi, backup/restore xatosi, withdrawal/deletion so'rovining bajarilmasligi yoki uchinchi tomon hodisasi gumon qilinsa, tadqiqotchi ta'sirlangan yig'ish/ulashish yoki boshqa ishlovni to'xtatib, minimal zarur faktlarni qayd etishi va belgilangan incident lead hamda loyiha egasiga tasdiqlangan maxfiy kanal orqali imkon qadar tez xabar berishi kerak. Mas'ullar, vakolatlar, qaydga kirish, retention va kanal: [OWNER DECISION REQUIRED].
+
+Agar hodisa ishtirokchi ma'lumotlariga ta'sir qilishi mumkin bo'lsa, ishtirokchiga xabar berish zarurati, mazmuni, kim yuborishi va vaqti loyiha egasi tomonidan, zarur malakali mutaxassis ko'magida ko'rib chiqiladi. Bu hujjat har bir hodisada xabar berish yoki ma'lum muddatda xabar berish va'dasini bermaydi. Xabar berish mezoni va tasdiqlangan tushuntirish: [OWNER DECISION REQUIRED].
 
 ## Maxfiylik va uning cheklovlari
 
