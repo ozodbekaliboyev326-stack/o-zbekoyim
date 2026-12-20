@@ -1,5 +1,7 @@
 # MVP Prioritization, Risks and Readiness
 
+> **Current governance clarification (2026-12-20):** Technical-spike, scaffolding and migration recommendations in this document are historical/conditional planning analysis, not an active milestone or authorization. The active sequence and gates are controlled by [PROJECT_EXECUTION_ROADMAP.md](../PROJECT_EXECUTION_ROADMAP.md). Do not create application code, migrations, install dependencies or initialize infrastructure before Stage 10 is approved and the project owner separately gives explicit development authorization. Django is the approved backend direction (DEC-005); PostgreSQL/database (DEC-006) and frontend (DEC-007) remain `IN_ANALYSIS`. This document does not change those statuses.
+
 ## MVP principle
 
 Build the common infrastructure and one or a small number of demand-validated categories before expanding to the full ecosystem. Do not build all twelve categories in the first release.
@@ -52,29 +54,29 @@ The master roadmap also lists course, event and booking discovery for the Market
 7. Subscription and SaaS billing.
 8. Analytics and demand forecasting.
 
-## Candidate first milestone
+## Historical, conditional candidate milestone (not the active roadmap)
 
-**Recommended next milestone: Phase 0 technical readiness and decision spike.**
+The following Phase 0 technical-readiness outline is retained as conditional historical planning, not as the current next task. Follow the active roadmap and its gates.
 
 Before feature implementation:
 
 1. Select one or two limited categories based on interviews and provider supply.
-2. Choose and document the final framework and hosting baseline.
+2. Confirm the remaining database, frontend and hosting choices; Django is already the approved backend direction.
 3. Confirm launch city and language scope.
 4. Define MVP listing and transaction workflows.
 5. Conduct Uzbek legal/privacy assessment.
 6. Create initial product decision records.
-7. Scaffold a modular monolith and PostgreSQL migrations.
+7. (Conditional future implementation) Scaffold a modular monolith and database migrations.
 8. Implement identity, roles, organization membership and permission model.
 9. Implement category taxonomy and one real listing domain.
 
-This milestone is chosen because it resolves the first architectural dependencies and avoids premature full-ecosystem implementation.
+This outline was proposed because it could resolve architectural dependencies and avoid premature full-ecosystem implementation. Its implementation steps remain unauthorized until Stage 10 approval and separate explicit project-owner authorization.
 
 ## Technical risks
 
 | Risk | Impact | Mitigation |
 |---|---|---|
-| Repository has no implementation baseline | Technology and conventions are unknown | Run a bounded foundation spike before feature coding |
+| Repository has no implementation baseline | Technology and conventions are not fully established | A bounded foundation spike was proposed as a historical/conditional option only; it is not authorized before Stage 10 approval and separate explicit project-owner authorization |
 | Twelve-category scope expands too early | Delivery and trust quality degrade | Launch one limited, demand-validated category slice |
 | Universal listing/transaction model | Domain behavior becomes distorted | Use shared discovery records and separate domain workflows |
 | Weak provider verification | Harmful trust claims | Separate verification levels and evidence |
@@ -104,7 +106,7 @@ This milestone is chosen because it resolves the first architectural dependencie
 The following must not be invented:
 
 - Brand name, logo and visual identity.
-- Final frontend, backend and hosting stack.
+- Database (PostgreSQL remains subject to approval), frontend and hosting; Django backend is approved under DEC-005.
 - Exact database schema and provider choices.
 - Payment and shipping providers.
 - Commission rates and subscription prices.

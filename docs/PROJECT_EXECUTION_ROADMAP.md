@@ -2,7 +2,9 @@
 
 **Document status:** IN_REVIEW
 **Last verified:** 2026-12-20
-**Audited HEAD before this metadata update:** ad31801d869d5b44e60877c017591ecad4bc7d43
+**Source branch:** `main`
+**Latest verified main HEAD:** `379a10d59afd421f8e759c6873d6414106a4b809`
+**Latest merged PR:** [#1 — OR-12 research incident response](https://github.com/ozodbekaliboyev326-stack/o-zbekoyim/pull/1), including its approved documentation corrections
 **Current phase:** Phase I - Pre-development
 **Current stage:** Stage 2 - Market and Competitor Research
 **Stage status:** IN_PROGRESS

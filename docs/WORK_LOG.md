@@ -638,3 +638,25 @@ The next AI model must:
 
 **Next authorized task:**
 - The project owner reviews or defers OR-12 role assignments, confidential route, incident-record controls, notification decisions and restart authority, with any required qualified local review. Keep recruitment, contact and fieldwork blocked until all dependent decisions and participant-facing materials are approved.
+
+### Auditing merged OR-12 work and correcting historical readiness guidance
+
+**Date:** 2026-12-20
+**Source branch:** `main`
+**Latest verified main HEAD:** `379a10d59afd421f8e759c6873d6414106a4b809`
+**Merged PR:** [#1 — OR-12 research incident response](https://github.com/ozodbekaliboyev326-stack/o-zbekoyim/pull/1), verified merged to `main`
+**Current stage:** Stage 2 - Market and Competitor Research
+**Stage 2 status:** IN_PROGRESS
+**Stage 3 status:** NOT_STARTED
+**Coding authorized:** No
+
+**Completed:**
+- Verified PR #1's merge commit and refreshed the current source branch/HEAD metadata in the project status and active roadmap.
+- Audited the Stage 2 documentation and gates; recorded that OR-12 material and its checklist/design-spec corrections are merged without approving any OR/DEC decision.
+- Clarified that earlier technical-spike, scaffolding and migration recommendations are historical/conditional; the active roadmap controls, Django is approved, and PostgreSQL/database plus frontend decisions remain `IN_ANALYSIS`.
+- Corrected the consistency report to show Stage 0 and Stage 1 completed, Stage 2 in progress and Stage 3 not started, preserving its authority hierarchy.
+
+**Remaining decisions and blockers:**
+- OR owner decisions remain unresolved; DEC-024/025 remain `PROPOSED`, while DEC-006/007 remain `IN_ANALYSIS`. No approval status was changed.
+- Stage 2 primary evidence and applicable owner/specialist reviews remain outstanding. No recruitment, participant contact, fieldwork or development is authorized.
+- No application code, migrations, dependencies or infrastructure were created.

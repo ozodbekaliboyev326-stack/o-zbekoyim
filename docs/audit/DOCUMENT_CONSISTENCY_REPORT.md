@@ -1,5 +1,7 @@
 # Document Consistency Report
 
+**Status snapshot verified:** 2026-12-20
+
 ## Documents inspected
 
 - [.github/copilot-instructions.md](../../.github/copilot-instructions.md)
@@ -91,7 +93,7 @@ No broken file references were found in the inspected repository. Several recomm
 | Django and TypeScript backend references conflicted | Django is mandatory; superseded Node/TypeScript proposals are explicitly historical |
 | Repository readiness described an incomplete inventory | Updated readiness and repository-stack documents to list governance and audit inventory |
 | Two active decision registers existed | `docs/OPEN_DECISIONS.md` is the active register; audit register is marked historical |
-| Stage 0 could be mistaken for approved completion | Status changed to in-progress with owner acceptance pending |
+| Stage 0 could be mistaken for approved completion | It remained pending until owner acceptance was recorded; Stage 0 was completed on 2026-12-19 |
 | Relative documentation links were not all consistent | Repository Markdown file links were verified; no broken file links remain |
 | Stage 0 acceptance and Stage 1 status were not persisted | On 2026-12-19, Stage 0 was marked accepted and Stage 1 was opened in progress |
 | Stage 1 strategy lacked persona, JTBD and candidate metric detail | Added research-hypothesis personas, provider personas, JTBD, value propositions, candidate metric methodology and strategic risks |
@@ -100,4 +102,4 @@ No broken file references were found in the inspected repository. Several recomm
 
 ## Current stage gate
 
-Stage 0 is `COMPLETED - accepted 2026-12-19`. Stage 1 is `IN_PROGRESS`. Stage 1 is complete only after the product strategy document is reviewed and approved as an explicit project-owner decision.
+Stage 0 is `COMPLETED`. Stage 1 is `COMPLETED — approved 2026-12-19`. Stage 2 is `IN_PROGRESS`. Stage 3 is `NOT_STARTED`.

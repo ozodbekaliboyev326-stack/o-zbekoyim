@@ -4,15 +4,17 @@
 **Repository status:** Pre-development documentation only
 **Canonical product source:** [PROJECT_MASTER_CONTEXT.md](../PROJECT_MASTER_CONTEXT.md)
 
+> **Current governance clarification (2026-12-20):** The technical foundation spike and scaffolding recommendations below are historical/conditional planning analysis, not an active milestone or authorization. The active sequence and gates are controlled by [PROJECT_EXECUTION_ROADMAP.md](../PROJECT_EXECUTION_ROADMAP.md). Do not create application code, migrations, install dependencies or initialize infrastructure before Stage 10 is approved and the project owner separately gives explicit development authorization. Django is the approved backend direction (DEC-005); PostgreSQL/database (DEC-006) and frontend (DEC-007) remain `IN_ANALYSIS`. This report does not change those statuses.
+
 ## Overall assessment
 
 O‘zbekoyim has a mature conceptual product vision but no implemented application. The repository contains the master context, Copilot instructions and supporting discovery documents created before this audit. It contains no source code, package manifest, migration, test suite, deployment configuration or database.
 
-The project is **not ready for feature development** until a small number of product, legal and technical foundation decisions are resolved. It is ready to begin Phase 0 discovery, architecture decision documentation and a narrowly scoped technical foundation spike.
+The project is **not ready for feature development** until its current roadmap gates and owner decisions are satisfied. The historical Phase 0 discovery/spike language below does not authorize implementation or replace the active Stage 2 sequence.
 
 ## Critical findings
 
-1. The repository has no application baseline. A technology choice cannot yet be confirmed as a project convention.
+1. The repository has no application baseline. Django is the approved backend; database, frontend, hosting and provider conventions remain subject to their active decision records.
 2. The twelve-category vision is coherent, but category overlap and launch category selection remain unresolved.
 3. The master context contains concept tables rather than an approved SQL schema.
 4. The MVP is described in several places, but no final MVP category, launch city or transaction scope has been approved.
@@ -35,7 +37,7 @@ The project is **not ready for feature development** until a small number of pro
 | Database design | Conceptual only |
 | Authorization design | Conceptual only |
 | API design | Proposed only |
-| Technology stack | Not approved |
+| Technology stack | Django approved; PostgreSQL/database and frontend remain `IN_ANALYSIS`; hosting/providers remain open |
 | Security and legal | Principles documented; legal review required |
 | Repository implementation | None |
 
@@ -56,7 +58,7 @@ The project is **not ready for feature development** until a small number of pro
 - Initial MVP listing and transaction workflows.
 - Brand and language release scope.
 - Authentication method and account-recovery policy.
-- Technology stack and hosting.
+- PostgreSQL/database, frontend and hosting; Django backend is approved under DEC-005.
 - Payment, SMS and shipping providers.
 - Commission and subscription model.
 - Verification evidence and display semantics.
@@ -65,6 +67,8 @@ The project is **not ready for feature development** until a small number of pro
 
 See the active [OPEN_DECISIONS.md](../OPEN_DECISIONS.md). The historical audit register is [OPEN_DECISIONS_REGISTER.md](OPEN_DECISIONS_REGISTER.md).
 
-## Recommended next action
+## Historical conditional recommendation (not the active next action)
+
+The following recommendation is retained from this 2026-12-19 audit as conditional planning analysis. The active roadmap controls sequencing: complete the applicable pre-development stages and obtain Stage 10 approval plus separate explicit project-owner development authorization before any implementation.
 
 Complete Phase 0 with market validation and legal review; establish the documentation hierarchy and architecture decision records; approve MVP scope; then scaffold only identity, organizations, permissions, taxonomy and one validated listing domain.
