@@ -180,11 +180,15 @@ For each item, select one response and write any conditions. Leave the approval 
 
 **Owner response:** ☐ Organization-managed cloud ☐ Approved encrypted local/organization-managed storage ☐ Other reviewed platform ☐ Defer
 
-### Three meanings of "Defer" (owner must specify which applies)
+### Three meanings of "Defer" (owner must select exactly one if choosing Defer)
 
-- **A. Defer platform/vendor selection only:** Step A preparation and related OR-05/06/08/09/10/11 policy drafts may continue in parallel; no specific platform is selected; no platform is activated or used.
-- **B. Defer platform configuration and operational use:** A candidate platform may be evaluated under Step B, but no operational use is authorized and no participant data may be stored.
-- **C. Prohibit participant-data collection:** No research notes, consent records or contact data may be created or stored regardless of other approvals; recruitment and fieldwork remain blocked.
+If the owner chooses Defer, exactly one defer meaning must be selected:
+
+- ☐ **A. Defer platform/vendor selection only:** Step A preparation and related OR-05/06/08/09/10/11 policy drafts may continue in parallel; no specific platform is selected; no platform is activated or used.
+- ☐ **B. Defer platform configuration and operational use:** A candidate platform may be evaluated under Step B, but no operational use is authorized and no participant data may be stored.
+- ☐ **C. Prohibit participant-data collection:** No research notes, consent records or contact data may be created or stored regardless of other approvals; recruitment and fieldwork remain blocked.
+
+**Important:** Selecting Option A does not authorize participant-data collection, research-note creation, consent checklist creation, recruitment, participant contact or fieldwork. Those activities remain blocked until all applicable approvals and operational controls are complete.
 
 **Platform; primary/processing/backup locations; administrator/data custodian; access, backup, export/deletion controls; specialist-review conditions:** ___________________________
 
