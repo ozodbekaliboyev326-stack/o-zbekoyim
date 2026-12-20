@@ -3,8 +3,8 @@
 **Document status:** IN_REVIEW
 **Last verified:** 2026-12-20
 **Source branch:** `main`
-**Latest verified main HEAD:** `16536bb5be3beb5d911ca3d0aec67c7e4787ac38`
-**Latest merged PR:** [#2 — post-merge audit corrections](https://github.com/ozodbekaliboyev326-stack/o-zbekoyim/pull/2), merged to `main`
+**Latest verified main HEAD:** `fd47e3bb6068410274f5f79af5a3f250794e5f97`
+**Latest merged PR:** [#3 — docs: refresh metadata after PR #2 merge](https://github.com/ozodbekaliboyev326-stack/o-zbekoyim/pull/3), merged to `main`
 **Repository implementation:** None
 **Coding authorized:** No
 **Current phase:** Phase I - Pre-development
@@ -63,6 +63,8 @@
 - [x] Project-owner acceptance of Stage 0 completion on 2026-12-19.
 
 ## Last completed task
+
+PR #3, titled “docs: refresh metadata after PR #2 merge,” was verified merged to `main` on 2026-12-20 at `fd47e3bb6068410274f5f79af5a3f250794e5f97`. It refreshed current-state metadata after PR #2 and aligned the PostgreSQL wording in this status document with DEC-006 `IN_ANALYSIS`. No OR/DEC status or approval changed.
 
 PR #2 was verified merged to `main` on 2026-12-20 at `16536bb5be3beb5d911ca3d0aec67c7e4787ac38`. Its post-merge audit corrections refreshed the current source metadata, marked earlier technical-spike/scaffolding/migration recommendations as historical or conditional, corrected the Stage 0–3 snapshot, and aligned PostgreSQL wording with DEC-006 `IN_ANALYSIS`. No OR/DEC status or approval changed.
 
