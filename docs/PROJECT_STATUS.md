@@ -95,7 +95,7 @@ Stage 2 is in progress. The desk-research baseline, competitor workflow audit, s
 ## Decisions made
 
 - Django is required by the project-owner master instructions.
-- PostgreSQL remains proposed.
+- PostgreSQL remains under analysis (DEC-006: IN_ANALYSIS).
 - No stage may be marked complete until evidence and acceptance criteria exist.
 
 ## Pending decisions
