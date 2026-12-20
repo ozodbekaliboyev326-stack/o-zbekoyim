@@ -67,8 +67,8 @@
 
 ## Execution outcome
 
-- OR-12 documentation commit: `22a8f001863f100a9cd8a1449529e6fd3f495a81`.
-- `docs/or-12-incident-response` was pushed to `origin`.
-- PR [#1](https://github.com/ozodbekaliboyev326-stack/o-zbekoyim/pull/1) targets `main` and remains open, not merged.
+- Initial OR-12 documentation commit: `22a8f001863f100a9cd8a1449529e6fd3f495a81`.
+- Execution outcome cleanup commit: `b3a592e30433a91add2731e0a4da4dfbfbb1ec21`; the cleanup is complete.
+- `docs/or-12-incident-response` was pushed to `origin` with both commits.
+- PR [#1](https://github.com/ozodbekaliboyev326-stack/o-zbekoyim/pull/1) targets `main`, is open and has not been merged.
 - The design spec remains `DRAFT — pending project-owner review`; no OR/DEC decision or Stage 2/3 gate was changed.
-- The execution-plan cleanup is a follow-up change on the same PR branch.
