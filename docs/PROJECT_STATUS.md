@@ -2,8 +2,8 @@
 
 **Document status:** IN_REVIEW
 **Last verified:** 2026-12-20
-**Branch:** main
-**Audited HEAD before this metadata update:** ded3cc46592ae1372e75c77a7d350bb31f7ad16a
+**Branch:** docs/or-12-incident-response (based on `main`)
+**Audited HEAD before this metadata update:** ad31801d869d5b44e60877c017591ecad4bc7d43
 **Repository implementation:** None
 **Coding authorized:** No
 **Current phase:** Phase I - Pre-development
@@ -63,20 +63,24 @@
 
 ## Last completed task
 
-Stage 2 OR-11 research-only backup, security and restore controls documented on 2026-12-20 after fetching `origin` and verifying local `main` and `origin/main` at `ded3cc46592ae1372e75c77a7d350bb31f7ad16a`, with a clean worktree and no divergence. No backup choice, platform capability or security control was approved; OR-05/06/07/08/09/10/11 and DEC-024/025 remain unresolved. Stage 2, Stage 3 and coding gates were preserved.
+Stage 2 OR-12 research incident response and accountability analysis documented on 2026-12-20 after fetching `origin` and verifying local `main` and `origin/main` at `ad31801d869d5b44e60877c017591ecad4bc7d43`, with a clean worktree and no divergence. The seven incident scenarios, conditional role boundaries and incident-lead options are proposals only; no person, channel, notification rule, legal deadline or restart authority was approved. OR-05/06/07/08/09/10/11/12 remain unresolved; DEC-024/025 remain `PROPOSED`. No incident or participant data was created or collected. Stage 2, Stage 3 and coding gates were preserved.
 
 ## Current unfinished task
 
-Stage 2 is in progress. The desk-research baseline, competitor workflow audit, secondary-research evidence audit, primary research protocol, participant-pack drafts, persona traceability matrix and owner-review decision sheet are documented. The 12 owner decisions, cross-document alignment gaps and any required qualified review must be addressed before recruitment; no participant has been contacted and no interview data or findings have been collected.
+Stage 2 is in progress. The desk-research baseline, competitor workflow audit, secondary-research evidence audit, primary research protocol, participant-pack drafts, persona traceability matrix and owner-review decision sheet are documented. The 12 owner decisions, cross-document alignment gaps and any required qualified review must be addressed before recruitment; no participant has been contacted and no interview data or findings have been collected. OR-12 response scenarios and participant-notification wording remain unapproved.
 
 ## Files created or updated in the latest documentation task
 
-- [STAGE_2_OWNER_REVIEW_DECISION_SHEET.md](research/STAGE_2_OWNER_REVIEW_DECISION_SHEET.md) - expanded OR-11 with control purposes, minimums, trade-offs, verification, conditional roles and owner choices.
-- [RESEARCH_DATA_HANDLING_PLAN.md](research/RESEARCH_DATA_HANDLING_PLAN.md) - added research-only backup, restore, deletion-propagation, access/logging and provider checks.
-- [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md) - added OR-11 owner approval and synthetic-test requirements to the pre-fieldwork gate.
+- [STAGE_2_OWNER_REVIEW_DECISION_SHEET.md](research/STAGE_2_OWNER_REVIEW_DECISION_SHEET.md) - added seven proposed OR-12 incident scenarios, role boundaries, incident-lead options and owner decision fields.
+- [RESEARCH_DATA_HANDLING_PLAN.md](research/RESEARCH_DATA_HANDLING_PLAN.md) - documented research-only containment, escalation, evidence, notification review and restart gates, separate from production response.
+- [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md) - aligned interviewer duties and pre-fieldwork approval gates for incident handling.
+- [PARTICIPANT_INFORMATION_SHEET.md](research/PARTICIPANT_INFORMATION_SHEET.md) - clarified that participant notification is assessed, not guaranteed, with roles and terms unresolved.
+- [RECRUITMENT_INVITATION.md](research/RECRUITMENT_INVITATION.md) - added an owner-approved incident/notification wording placeholder to both audience variants.
 - [PROJECT_STATUS.md](PROJECT_STATUS.md) - recorded the latest documentation task and preserved current stage gates.
 - [PROJECT_EXECUTION_ROADMAP.md](PROJECT_EXECUTION_ROADMAP.md) - refreshed audit metadata and retained the Stage 2 owner-review gate.
-- [WORK_LOG.md](WORK_LOG.md) - recorded the OR-11 review without changing previous entries.
+- [WORK_LOG.md](WORK_LOG.md) - appended the OR-12 review without changing previous entries.
+- [2026-12-20-or-12-incident-response-design.md](superpowers/specs/2026-12-20-or-12-incident-response-design.md) - records the agreed scope and non-goals for this documentation review.
+- [2026-12-20-or-12-incident-response.md](superpowers/plans/2026-12-20-or-12-incident-response.md) - records the bounded documentation and verification steps.
 
 ## Files from the previous participant-pack task
 
@@ -99,4 +103,4 @@ See [OPEN_DECISIONS.md](OPEN_DECISIONS.md).
 
 ## Next recommended action
 
-Use the [Stage 2 owner-review decision sheet](research/STAGE_2_OWNER_REVIEW_DECISION_SHEET.md) to review the [research traceability matrix](research/STAGE_2_RESEARCH_TRACEABILITY_MATRIX.md), [primary research protocol](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [participant information sheet](research/PARTICIPANT_INFORMATION_SHEET.md), [recruitment invitations](research/RECRUITMENT_INVITATION.md) and [data-handling plan](research/RESEARCH_DATA_HANDLING_PLAN.md). Resolve and record all applicable owner decisions, including research backup/no-backup, recovery, deletion propagation and any required qualified review, and reconcile participant-facing disclosures before recruitment. Do not recruit or begin fieldwork before approval. Stage 2 remains in progress, Stage 3 remains not started and coding remains unauthorized.
+The project owner reviews or defers OR-12, including the incident lead/alternate, confidential route, role boundaries, notification decision process, incident-record controls and restart authority; reconcile the approved decision with the [Stage 2 research documents](research/). Resolve dependent OR-05 through OR-11 and any required qualified review before recruitment. Do not contact participants or begin fieldwork before all applicable owner approvals. Stage 2 remains in progress, Stage 3 remains not started and coding remains unauthorized.
