@@ -4,6 +4,8 @@
 **Repository state:** Discovery and architecture planning
 **Application implementation:** None found
 
+> **Current governance clarification (2026-12-20):** Recommendations in this report about a technical foundation spike, scaffolding or migrations are historical/conditional planning analysis, not an active milestone or authorization. The active sequence and gates are controlled by [PROJECT_EXECUTION_ROADMAP.md](PROJECT_EXECUTION_ROADMAP.md). Do not create application code, migrations, install dependencies or initialize infrastructure before Stage 10 is approved and the project owner separately gives explicit development authorization. Django is the approved backend direction (DEC-005); PostgreSQL/database (DEC-006) and frontend (DEC-007) remain `IN_ANALYSIS`. This report does not change those statuses.
+
 ## Executive assessment
 
 The project has a strong, coherent product-vision document and a clear ecosystem strategy. It is not yet a technical implementation. The repository now contains the master context, governance files, readiness documents and pre-development audit documents, but no application source, package manifest, migrations or test suite.
@@ -87,7 +89,7 @@ The timelines are planning assumptions, not commitments.
 | API contract | Proposed only |
 | UI sitemap | Proposed and documented |
 | Security/legal requirements | Documented, final legal review required |
-| Technical stack | Open decisions |
+| Technical stack | Django approved; database, frontend, hosting and provider decisions remain open per [OPEN_DECISIONS.md](OPEN_DECISIONS.md) |
 | Payment/logistics/identity integrations | Open decisions |
 | Monetization | Open decisions |
 | Repository implementation | Not ready |
@@ -121,13 +123,13 @@ No value has been invented for these decisions in this documentation set.
 - [Security, privacy and verification](security/SECURITY_PRIVACY_AND_VERIFICATION.md)
 - [MVP and readiness](roadmap/MVP_AND_READINESS.md)
 
-## Recommended next implementation milestone
+## Historical, conditional implementation outline (not the active milestone)
 
-Proceed to **Phase 0 technical readiness and foundation decision**, not a broad application build:
+The following outline was included as a conditional future plan. It is not the current next milestone; follow the active roadmap and its approval gates.
 
 1. Validate a limited category and geographic launch area with real demand.
 2. Confirm approved business decisions and unresolved legal requirements.
-3. Approve the final framework, database, hosting and provider choices.
+3. Confirm the remaining database, frontend, hosting and provider choices; Django is already the approved backend direction.
 4. Record architecture decisions.
 5. Scaffold the modular monolith.
 6. Implement migrations and the first identity/organization/authorization foundation.
@@ -135,4 +137,4 @@ Proceed to **Phase 0 technical readiness and foundation decision**, not a broad 
 8. Implement one validated listing domain end-to-end.
 9. Add only the minimum search, listing, profile, verification and moderation surfaces needed to test real demand.
 
-Before this milestone begins, existing decision gaps must be recorded or explicitly deferred; implementation must not create unapproved assumptions.
+Steps 5–9 are historical/conditional implementation ideas only. They must not begin before Stage 10 approval and separate explicit project-owner authorization. Existing decision gaps must be recorded or explicitly deferred; implementation must not create unapproved assumptions.
