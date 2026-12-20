@@ -39,5 +39,5 @@ Status values: `PROPOSED`, `IN_ANALYSIS`, `APPROVED`, `DEFERRED`, `REJECTED`.
 
 - DEC-005 records the mandatory Django backend direction from the project-owner master instruction.
 - The previous audit register proposing Node/TypeScript is historical and does not supersede DEC-005.
-- PostgreSQL remains proposed until the project owner approves a database decision or ADR.
+- PostgreSQL remains under analysis until the project owner approves a database decision or ADR.
 - A decision date and ADR reference must remain blank until explicit approval is recorded.

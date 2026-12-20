@@ -44,7 +44,7 @@ The following direction is established by the master context and project-owner i
 - Uzbek Latin, Uzbek Cyrillic and Russian are initial language considerations.
 - A modular, scalable architecture and server-side authorization are required.
 - Django is the mandatory backend direction.
-- PostgreSQL remains proposed, subject to final approval.
+- PostgreSQL remains under analysis (DEC-006: IN_ANALYSIS).
 
 ## 3. Product positioning
 
