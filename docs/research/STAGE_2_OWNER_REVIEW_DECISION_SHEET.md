@@ -288,6 +288,59 @@ The roles below are conditional and unnamed. Coded information is not automatica
 
 **Current state:** The protocol says to stop note-taking during an interview and remove notes from working analysis “where practicable”; it requires the post-interview process to be explained consistently in participant materials. The information sheet says the process is not approved and makes no deletion promise. The data plan leaves the withdrawal window/channel, deletion scope, backup handling and responsible person open. The invitations now contain an owner-decision placeholder for the post-interview process; final terms remain undecided. DEC-024 remains `PROPOSED`.
 
+### Withdrawal scenarios and decision options
+
+No option below is approved. The project owner must choose and document the process, and complete any required qualified local privacy/legal review, before recruitment or fieldwork.
+
+#### Before the interview starts
+
+- **Options:** Allow a prospective participant to decline or withdraw consent without giving a reason and end the interaction; if no interview has started, retain no substantive interview notes. Any separate consent record is governed by OR-03 and must not be assumed.
+- **Advantages and limits:** This is the simplest point to stop participation; a consent record, if approved, may still exist and needs its own disclosure and handling rule.
+- **Conditional roles:** The approved interviewer stops the scheduled interaction; the approved contact monitor handles any scheduling follow-up only if needed. No person is assigned.
+- **Participant explanation:** “You may decide not to take part before the interview starts. There is no penalty. Any separate consent record, if used, will be explained before you decide.”
+
+#### During the interview
+
+- **Options:** Stop immediately on request and cease note-taking; allow the participant to skip questions or pause; then either discard the session’s substantive notes or mark them for restricted, owner-approved handling while the withdrawal request is resolved.
+- **Advantages and limits:** Immediate stopping respects the participant’s choice. Retaining or deleting notes already taken has different evidentiary and privacy effects; “remove from working analysis” is not the same as verified deletion from all copies.
+- **Conditional roles:** The interviewer stops the session and notes the request; an approved researcher/custodian applies the owner-approved handling rule. No one is assigned.
+- **Participant explanation:** “You can skip a question, pause or stop. We will stop taking notes when you ask. What happens to notes already made will follow the process explained before the interview; no broader deletion outcome is promised.”
+
+#### After the interview
+
+- **Options:** Set an owner-approved request window ending at a defined analysis cutoff; accept later requests case by case; or defer post-interview withdrawal until platform, retention and qualified review are complete. No number of days is proposed here.
+- **Advantages and limits:** A defined window is easier to explain and operationalize. A later case-by-case route offers flexibility but may not reach material already de-identified, combined, reported or otherwise difficult to separate. Deferral avoids unsupported promises but blocks recruitment and data collection.
+- **Conditional roles:** A designated contact monitor receives the request through the owner-approved channel; an approved custodian/researcher locates and scopes the records; the project owner decides exceptions and communications. No person or channel is assigned.
+- **Participant explanation:** State the approved request channel, deadline/trigger, covered material and limits before consent. Until those terms are approved, the participant-facing material must say that the post-interview process is undecided and the study must not recruit.
+
+#### Finding records using a participant code
+
+- **Options:** Give the participant a code and keep a separate, access-restricted code-to-contact link; keep a code-to-record index without contact details; or do not retain a lookup link and explain that later location may be limited.
+- **Advantages and limits:** A separate link can help locate coded notes but creates re-identification risk and an additional sensitive record. No link reduces that risk but may make a later request impossible to match reliably. A code is not anonymous while it can be linked.
+- **Conditional roles:** Only an owner-approved custodian/researcher may use the lookup mechanism; access and separation follow the OR-08 matrix once approved.
+- **Participant explanation:** Explain whether a code/link is kept, who can use it, how the participant can provide or refer to the code, and when the link is deleted. Do not imply that a code guarantees anonymity.
+
+#### Coded notes and analysis materials
+
+- **Options:** Remove identifiable/coded notes and extracts from future analysis; delete them from identified working locations and derivatives where practicable; or stop further use while retaining a restricted record of the withdrawal action if the owner approves that record.
+- **Advantages and limits:** Removing source notes can reduce future use, but copied extracts, prior analysis decisions and reports may not all be separable. Stopping future use is not equivalent to deleting every derivative. No deletion scope is promised until platform and copy locations are verified.
+- **Conditional roles:** The approved researcher/analyst identifies affected materials; the custodian tracks scope; the platform administrator performs technical deletion only under authorization and without default content access.
+- **Participant explanation:** Distinguish the material that can be located and removed from analysis from material already aggregated, shared or otherwise not practically retrievable.
+
+#### Aggregated findings and re-identification risk
+
+- **Options:** Review affected findings and suppress, broaden or remove details/quotes where risk remains; retain only disclosure-reviewed aggregates; or explain that a previously distributed output may not be retractable.
+- **Advantages and limits:** Disclosure review can reduce identification risk, especially for small groups, rare roles or sensitive accounts. Once an output is shared externally, copies may be outside the project’s control; aggregates are not automatically anonymous.
+- **Conditional roles:** An authorized reviewer assesses disclosure risk; the project owner decides whether to amend future reports or communicate a correction. No reviewer is assigned.
+- **Participant explanation:** Explain that future outputs will be reviewed and generalized, but previously distributed material may not be recallable; do not guarantee removal from third-party copies.
+
+#### Backups, exports and third-party copies
+
+- **Options:** Delete accessible copies promptly and let verified backups expire under the OR-09 schedule; restore/clean/recreate a backup where technically safe; or disclose that a provider’s immutable retention window prevents immediate deletion. Choose only after OR-07/OR-11 capability and terms are verified.
+- **Advantages and limits:** Copy inventories and verified deletion reduce persistence; backup restoration and vendor processes may delay or prevent immediate removal. Primary-file deletion alone does not establish deletion from versions, trash, exports, devices, replicas or processors.
+- **Conditional roles:** The platform administrator executes approved technical steps; the custodian verifies and records completion; the incident/owner role handles any exceptional escalation. No person or provider is assigned.
+- **Participant explanation:** Name known backup or processor limits and the approved expiry process. Never promise complete or immediate deletion across backups/exports/third parties unless each relevant path has been verified.
+
 | Option | Benefit | Risk or trade-off |
 |---|---|---|
 | Allow withdrawal until a defined analysis cutoff, then explain what can and cannot be removed | Gives a clear operational window | A cutoff and any limits must be justified, approved and disclosed before recruitment; backups may persist |
@@ -298,7 +351,7 @@ The roles below are conditional and unnamed. Coded information is not automatica
 
 **Owner response:** ☐ Approve a defined withdrawal window ☐ Approve another documented process ☐ Defer
 
-**Window, contact route, data covered, backup treatment and limits to disclose:** ___________________
+**Owner decision required — request window/trigger, contact route, code lookup, data/derivatives covered, backup and third-party treatment, responsible roles and participant wording:** ___________________
 
 **Approval date:** ____________________
 
@@ -355,9 +408,9 @@ The comparison below records alignment gaps, not owner decisions. No gap is reso
 | Age eligibility | Adults 18+ only; stop if age is under 18, uncertain or cannot be confirmed | Adults 18+ only; under-18 or uncertain-age people are excluded | Both variants say 18+ | Scope is adult-only | **Aligned.** Keep the same threshold and stop rule in all materials. Do not recruit minors. |
 | Voluntary participation and consent | Method, capture, record fields and handling are owner-decision placeholders | Voluntary/skip/stop rights stated; method and consent-record details are owner-decision placeholders | Voluntary/skip/stop rights stated; consent-method placeholder added | Whether a consent record exists and its fields, storage, access and retention remain `OWNER DECISION REQUIRED` | **Fieldwork blocker, not an approved process.** The owner must decide OR-03 without assuming oral, written or electronic consent; then align the method, wording and record handling across all four documents before distribution or interviews. |
 | Audio/video recording | No recording planned; any later change needs separate approval and revised consent | States no audio/video recording and no automatic transcription | Both variants state no recording | Audio/video, transcription and participant files are excluded | **Aligned.** Any proposed change requires a new owner-approved process and prior consent; the current sheet does not authorize it. |
-| Withdrawal during and after interview | During interview: stop and remove notes from working analysis where practicable; post-interview process must be defined | Post-interview process is explicitly unapproved; no deletion promise | Owner-decision placeholder is present; final process and terms are not yet stated | Withdrawal window, deletion scope, backup handling and responsible person are undecided | **Unresolved fieldwork blocker, not a confirmed contradiction.** Decide OR-10 and replace the placeholder with approved terms consistently before any invitation is sent. Clarify that stopping during the interview and withdrawing after it are different processes. |
-| Privacy, confidentiality and data minimization | Coded notes, no direct identifiers, no sensitive histories, restricted approved storage; no absolute promise | Describes coded notes and limits to confidentiality; storage, access list and retention remain unknown | Asks recipients not to send personal/sensitive data, but does not describe coded notes, access limits or retention | Describes minimum data and proposed controls; platform and people with access remain undecided | **Disclosure gap.** Decide OR-07 through OR-09 and make the invitation and information sheet accurately explain what is collected, who can access it and the limits. Do not claim a control before verifying it. |
-| Storage, retention and deletion | No storage platform or retention period selected; collection is blocked until controls are approved | States platform, access and duration are unknown; makes no deletion-time promise | Does not state storage, retention or deletion terms | Explicit `OWNER DECISION REQUIRED` for platform, retention, deletion and backup copies | **Aligned as unresolved, but fieldwork-blocking.** Decide OR-07 through OR-11 before collecting any participant data. Do not invent a duration or promise complete deletion from backups. |
+| Withdrawal during and after interview | Stop the interview and note-taking immediately; handling notes already made and the post-interview process remain owner decisions | Explains pre/during-interview choice; post-interview window, code lookup, data scope, aggregates and copy limitations remain undecided; no complete-deletion promise | Includes an OR-10 owner-decision placeholder and says the process is unapproved; no complete-deletion promise | Lists conditional options for each stage, lookup, analysis materials, findings and copies; roles and execution remain unapproved | **Unresolved fieldwork blocker, not a confirmed contradiction.** Decide OR-10 and reconcile approved terms consistently before distributing invitations. |
+| Privacy, confidentiality and data minimization | Coded notes, no direct identifiers, no sensitive histories, restricted approved storage; no absolute promise | Describes coded notes and limits to confidentiality; storage, access list and retention remain unknown | Asks recipients not to send personal/sensitive data and now includes OR-09/OR-10 placeholders; coded-note and access disclosures remain limited | Describes minimum data and proposed controls; platform and people with access remain undecided | **Disclosure gap.** Decide OR-07 through OR-10 and make the invitation and information sheet accurately explain what is collected, who can access it and the limits. Do not claim a control before verifying it. |
+| Storage, retention and deletion | No storage platform or retention period selected; collection is blocked until controls are approved | States platform, access and duration are unknown; makes no deletion-time promise | Does not name the storage platform or access list; includes undecided retention and withdrawal placeholders and makes no deletion-time promise | Explicit `OWNER DECISION REQUIRED` for platform, retention, deletion and backup copies | **Aligned as unresolved, but fieldwork-blocking.** Decide OR-07 through OR-11 before collecting any participant data. Do not invent a duration or promise complete deletion from backups. |
 | Contact and responsible people | Researcher/interviewer and escalation duties described; names, titles and channel remain owner decisions | Researcher/interviewer and incident escalation are described; names, titles and contact channel remain placeholders | Both variants have unfilled owner-approved contact placeholders | Researcher, contact handler, storage administrator and incident lead are unassigned | **Aligned as unresolved.** Decide OR-05, OR-06, OR-08 and OR-12; fill only approved, monitored details before distributing anything. |
 | Accidental sensitive-data collection or incident | Researcher/interviewer must redirect/omit sensitive details and report suspected incidents to the designated incident lead and project owner; identities/channel unassigned | Researcher/interviewer must avoid sensitive details and promptly report suspected incidents to the designated incident lead and project owner; identities/channel unassigned | Warns not to send personal or sensitive information; no incident route | Researcher/interviewer reports to incident lead and project owner; identities, channel and external-notification decisions remain open | **Responsibility path aligned, assignees unresolved.** Decide OR-05 and OR-12; approve the people and channel and any required qualified review. This sheet makes no legal-notification conclusion. |
 

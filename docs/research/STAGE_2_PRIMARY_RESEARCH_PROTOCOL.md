@@ -77,7 +77,9 @@ Before any interview, the participant must receive an owner-approved explanation
 
 The approved explanation must cover the study purpose, voluntary participation, the right to skip questions or stop, coded note-taking, the no-recording default and relevant privacy limits. Consent to participate does not authorize audio/video recording or unrelated data use.
 
-If consent is declined or unclear, do not start or continue and do not retain substantive interview content. Consent can be withdrawn during the interview; stop note-taking and remove that participant’s notes from the working analysis where practicable. The exact post-interview withdrawal and deletion process must be explained consistently in the approved participant invitation and data-handling plan.
+If consent is declined or withdrawn before the interview starts, do not interview or record substantive content. If the participant asks to pause or stop during the interview, stop the interview and note-taking immediately. Handling of notes already made (discard, restrict pending a decision, or another approved process) remains an OR-10 owner decision; removing notes from working analysis is not the same as verified deletion from all copies.
+
+Post-interview withdrawal request window, contact route, participant-code lookup method, data and analysis material covered, treatment of aggregated findings, and backup/export/third-party limitations are not approved. Do not promise a deadline or deletion outcome. The project owner must approve the process and participant-facing wording before recruitment or fieldwork; explain the approved limits before consent. Any code-to-record or code-to-contact link must follow the OR-08 access controls only after owner approval.
 
 No recording is planned. Any future request to record requires separate owner approval, a revised consent script and approved storage, access and deletion controls before it is offered.
 
@@ -258,6 +260,7 @@ Do not recruit or collect research data until each applicable item is reviewed a
 - [ ] This protocol and the adult-only eligibility rule.
 - [ ] Neutral participant invitation and non-coercive recruitment route.
 - [ ] Consent wording and the withdrawal/deletion explanation.
+- [ ] Owner-approved OR-10 process for pre-interview, during-interview and post-interview withdrawal, including code lookup, analysis derivatives and backup/third-party limitations.
 - [ ] Interviewer, language support and escalation arrangements.
 - [ ] Owner-approved restricted storage, access matrix, per-data-class retention triggers/periods, deletion and backup schedule.
 - [ ] Any proposed incentive or reimbursement.

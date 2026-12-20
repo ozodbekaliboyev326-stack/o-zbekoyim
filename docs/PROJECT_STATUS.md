@@ -3,7 +3,7 @@
 **Document status:** IN_REVIEW
 **Last verified:** 2026-12-20
 **Branch:** main
-**Audited HEAD before this metadata update:** ad74c8a8e69d3908aee8654df7280eb3c838f327
+**Audited HEAD before this metadata update:** 68c931ba894bb1f59998aafbfacc4c528f80b5a6
 **Repository implementation:** None
 **Coding authorized:** No
 **Current phase:** Phase I - Pre-development
@@ -63,7 +63,7 @@
 
 ## Last completed task
 
-Stage 2 OR-09 research-data retention options documented on 2026-12-20 after fetching `origin` and verifying local `main` and `origin/main` at `ad74c8a8e69d3908aee8654df7280eb3c838f327`, with a clean worktree and no divergence. No retention period was approved; OR-05/06/07/08/09 and DEC-024 remain unresolved. Stage 2, Stage 3 and coding gates were preserved.
+Stage 2 OR-10 withdrawal and post-interview data-handling options documented on 2026-12-20 after fetching `origin` and verifying local `main` and `origin/main` at `68c931ba894bb1f59998aafbfacc4c528f80b5a6`, with a clean worktree and no divergence. No withdrawal window or deletion outcome was approved; OR-05/06/07/08/09/10/11 and DEC-024 remain unresolved. Stage 2, Stage 3 and coding gates were preserved.
 
 ## Current unfinished task
 
@@ -71,12 +71,13 @@ Stage 2 is in progress. The desk-research baseline, competitor workflow audit, s
 
 ## Files created or updated in the latest documentation task
 
-- [STAGE_2_OWNER_REVIEW_DECISION_SHEET.md](research/STAGE_2_OWNER_REVIEW_DECISION_SHEET.md) - compared illustrative OR-09 retention windows for each data class; no period was approved.
-- [RESEARCH_DATA_HANDLING_PLAN.md](research/RESEARCH_DATA_HANDLING_PLAN.md) - aligned the retention/deletion section with per-class triggers, illustrative options and backup dependencies.
-- [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md) - made owner approval of retention, deletion and backup terms a pre-fieldwork gate.
-- [PARTICIPANT_INFORMATION_SHEET.md](research/PARTICIPANT_INFORMATION_SHEET.md) and [RECRUITMENT_INVITATION.md](research/RECRUITMENT_INVITATION.md) - clarified that periods remain undecided and no deletion timeframe is promised.
+- [STAGE_2_OWNER_REVIEW_DECISION_SHEET.md](research/STAGE_2_OWNER_REVIEW_DECISION_SHEET.md) - documented OR-10 withdrawal options, conditional roles, benefits, limits and participant explanations; no process was approved.
+- [RESEARCH_DATA_HANDLING_PLAN.md](research/RESEARCH_DATA_HANDLING_PLAN.md) - aligned conditional withdrawal, code lookup, analysis removal and copy-handling steps with OR-10.
+- [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md) - clarified stop/withdrawal handling and the pre-fieldwork OR-10 approval gate.
+- [PARTICIPANT_INFORMATION_SHEET.md](research/PARTICIPANT_INFORMATION_SHEET.md) and [RECRUITMENT_INVITATION.md](research/RECRUITMENT_INVITATION.md) - aligned participant-facing disclosure that the post-interview process remains undecided and no complete-deletion promise is made.
 - [PROJECT_STATUS.md](PROJECT_STATUS.md) - recorded the latest documentation task and preserved current stage gates.
-- [WORK_LOG.md](WORK_LOG.md) - recorded the OR-09 review without changing previous entries.
+- [PROJECT_EXECUTION_ROADMAP.md](PROJECT_EXECUTION_ROADMAP.md) - refreshed audit metadata and retained the Stage 2 owner-review gate.
+- [WORK_LOG.md](WORK_LOG.md) - recorded the OR-10 review without changing previous entries.
 
 ## Files from the previous participant-pack task
 

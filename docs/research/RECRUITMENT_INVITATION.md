@@ -14,7 +14,9 @@ Ishtirok etish ixtiyoriy: savolga javob bermaslik yoki suhbatni istalgan vaqtda 
 
 **Rozilik olish usuli va qayd etish:** [OWNER DECISION REQUIRED — tasdiqlangan rozilik usuli va ishtirokchiga beriladigan tushuntirish; tafsilotlar ma'lumot varaqasi bilan moslashtiriladi.]
 
-**Suhbatdan keyingi ishtirokni qaytarib olish va qaydlarni o'chirish:** [OWNER DECISION REQUIRED — tasdiqlangan murojaat kanali, muddat, qaydlarni o'chirish doirasi, zaxira nusxalariga ta'siri va cheklovlar]
+**Suhbatdan keyingi withdrawal va qaydlarni boshqarish:** [OWNER DECISION REQUIRED — request kanali va muddati/triggeri, participant-code orqali topish usuli, kodlangan qaydlar va tahlil materiallari doirasi, agregat natijalar hamda backup/export/uchinchi tomon nusxalari cheklovlari]
+
+Hozircha bu jarayon tasdiqlanmagan; barcha nusxalardan o'chirish va'da qilinmaydi. Tasdiqlangan shartlar ishtirok etishga qaror qilishdan oldin tushuntiriladi.
 
 **Ma'lumotlarni saqlash muddati:** [OWNER DECISION REQUIRED — har bir ma'lumot toifasi uchun tasdiqlangan muddat va boshlanish nuqtasi, backup/eksport nusxalaridagi cheklovlar; Participant Information Sheet bilan bir xil bo'lsin.]
 
@@ -32,7 +34,9 @@ Ishtirok etish ixtiyoriy: savolga javob bermaslik yoki suhbatni istalgan vaqtda 
 
 **Rozilik olish usuli va qayd etish:** [OWNER DECISION REQUIRED — tasdiqlangan rozilik usuli va ishtirokchiga beriladigan tushuntirish; tafsilotlar ma'lumot varaqasi bilan moslashtiriladi.]
 
-**Suhbatdan keyingi ishtirokni qaytarib olish va qaydlarni o'chirish:** [OWNER DECISION REQUIRED — tasdiqlangan murojaat kanali, muddat, qaydlarni o'chirish doirasi, zaxira nusxalariga ta'siri va cheklovlar]
+**Suhbatdan keyingi withdrawal va qaydlarni boshqarish:** [OWNER DECISION REQUIRED — request kanali va muddati/triggeri, participant-code orqali topish usuli, kodlangan qaydlar va tahlil materiallari doirasi, agregat natijalar hamda backup/export/uchinchi tomon nusxalari cheklovlari]
+
+Hozircha bu jarayon tasdiqlanmagan; barcha nusxalardan o'chirish va'da qilinmaydi. Tasdiqlangan shartlar ishtirok etishga qaror qilishdan oldin tushuntiriladi.
 
 **Ma'lumotlarni saqlash muddati:** [OWNER DECISION REQUIRED — har bir ma'lumot toifasi uchun tasdiqlangan muddat va boshlanish nuqtasi, backup/eksport nusxalaridagi cheklovlar; Participant Information Sheet bilan bir xil bo'lsin.]
 

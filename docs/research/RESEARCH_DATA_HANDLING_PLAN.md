@@ -118,6 +118,22 @@ Har bir muddat, trigger, withdrawal oynasi, mas'ul rol, o'chirish dalili, backup
 
 Participant suhbatdan keyin withdrawal/deletion so'rashi mumkin bo'lgan muddat va kanal: **OWNER DECISION REQUIRED**. Raw notes, coded extracts, aggregate findings va consent records'ni o'chirish doirasi, backup va uchinchi tomon nusxalarining kechikishi, o'chirishni bajaruvchi hamda bajarilganini qayd etish ham alohida tasdiqlansin.
 
+### OR-10 withdrawal va ma'lumotni chiqarish/o'chirish jarayoni
+
+Quyidagi jarayon hozircha variantlar tahlilidir, tasdiqlangan tartib emas. Pre-interview rad etish, suhbat davomida to'xtatish va suhbatdan keyingi murojaatlar uchun yakuniy qoida, window/trigger va participant-facing matnni loyiha egasi tasdiqlashi kerak.
+
+- **Suhbatdan oldin:** qatnashchi rozilik bermasa yoki fikridan qaytsa, suhbat boshlanmasin va mazmunli research notes olinmasin. Alohida consent record faqat OR-03 bo'yicha tasdiqlangan bo'lsa yaratiladi va o'zining saqlash/o'chirish qoidasiga amal qiladi.
+- **Suhbat davomida:** suhbatdosh suhbatni va note-taking'ni darhol to'xtatadi. Oldindan olingan session notes'ni darhol chiqarish/o'chirish yoki cheklangan holda OR-10 qarorigacha ushlab turish variantlari bor; faqat working analysis'dan chiqarish butunlay o'chirish degani emas.
+- **Suhbatdan keyin:** request window, boshlanish triggeri va murojaat kanali hozir belgilanmagan. Loyiha egasi analysis cutoff'igacha muddat, keyingi case-by-case jarayon yoki mutaxassis/platforma ko'rigigacha defer variantidan birini tanlashi mumkin; bu yerda kalendar muddat belgilanmaydi.
+- **Participant code orqali topish:** code-to-record index yoki alohida, cheklangan code-to-contact link ishlatish yoxud keyingi topish imkoni cheklanganini ochiq aytish variantlari bor. Kod link bilan bog'lanishi mumkin bo'lsa anonim emas. Bunday link, agar tasdiqlansa, OR-08 access matrix'iga mos ravishda notes/contact data'dan ajratilsin.
+- **Coded notes va tahlil:** tasdiqlangan mas'ul researcher/analyst tegishli raw/coded notes va analysis extracts'ni aniqlaydi; kelajakdagi tahlildan chiqarish, topilgan nusxalarni o'chirish va o'chirishni qayd etish alohida tasdiqlanadi. Oldingi qarorlar, agregatlar yoki tarqatilgan hisobotlardan to'liq ajratish har doim ham mumkin deb taxmin qilinmasin.
+- **Aggregated findings:** authorized reviewer small-group, rare-role va sensitive-detail disclosure/re-identification risk'ini ko'rib, zarur bo'lsa natijani umumlashtirishi, qisqartirishi yoki bostirishi mumkin. Oldin ulashilgan nusxalarni qaytarib olish kafolatlanmaydi.
+- **Backup, export va uchinchi tomon nusxalari:** admin faqat tasdiqlangan texnik ko'rsatma bilan primary file, versions, trash, exports, devices, replicas va processor copies'ni boshqaradi; custodian bajarilgan ishni tekshirishi mumkin. Backup expiry OR-09, platforma qobiliyati OR-07 va security/backup nazorati OR-11 bilan bog'liq; primary copy o'chishi backup/third-party deletion bo'lganini isbotlamaydi.
+
+Shartli rollar: interviewer requestni qabul qilib (faqat tasdiqlangan aloqa kanali bo'lsa) darhol note-taking'ni to'xtatadi; custodian code orqali qidirish va bajarilgan ish reyestrini yuritishi mumkin; authorized analyst/researcher tahlil materiallarini belgilaydi; platform administrator tasdiqlangan texnik deletion'ni bajaradi; loyiha egasi istisno va tashqi muloqotni hal qiladi. Hech bir shaxs, kanal yoki ruxsat tayinlanmagan.
+
+OR-05/06/07/08/09/11 va DEC-024 bo'yicha mas'uliyat, aloqa, platforma, access, retention va backup qarorlari ochiq qoladi. Loyiha egasi barcha bosqichlar, deletion scope, istisnolar va ishtirokchi tushuntirishini tasdiqlamaguncha recruitment/fieldwork va suhbatdan keyingi deletion va'dasi berilmasin; zarur bo'lsa malakali mahalliy privacy/legal review olinsin.
+
 Suhbat paytida qatnashchi to'xtash yoki savoldan voz kechishni so'rasa, suhbat darhol to'xtatiladi va keyingi qayd olinmaydi. Suhbatdan keyingi withdrawal/deletion va'dasi hozir berilmaydi: participant code orqali qaydlarni topish, qisman tahlil qilingan ma'lumot, zaxira nusxalari va butunlay o'chirish imkoniyati bo'yicha jarayon tasdiqlanishi lozim. Bu tartib Information Sheet va rozilik matnida recruitmentdan oldin bir xil qilib tushuntiriladi.
 
 Jarayon tasdiqlanmaguncha ishtirokchi jalb qilinmasin va suhbat o'tkazilmasin.

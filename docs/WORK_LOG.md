@@ -571,3 +571,24 @@ The next AI model must:
 
 **Next authorized task:**
 - The project owner reviews the OR-09 options with qualified local privacy/legal advice where required, selects or defers per-data-class terms, and resolves platform/backup dependencies before approving participant-facing materials. Keep recruitment and fieldwork blocked.
+
+### Reviewing OR-10 withdrawal and post-interview data handling
+
+**Date:** 2026-12-20
+**Source HEAD verified:** `68c931ba894bb1f59998aafbfacc4c528f80b5a6`
+**Current stage:** Stage 2 - Market and Competitor Research
+**Stage 2 status:** IN_PROGRESS
+**Stage 3 status:** NOT_STARTED
+**Coding authorized:** No
+
+**Completed:**
+- Documented options and trade-offs for withdrawal before and during an interview, post-interview requests, participant-code lookup, coded notes/analysis materials, aggregated findings and backups/exports/third-party copies.
+- Defined only conditional role responsibilities and aligned the protocol, data-handling plan and participant-facing disclosures; no person, channel, withdrawal window or deletion outcome was approved.
+- OR-05/06/07/08/09/10/11 remain unresolved and DEC-024 remains `PROPOSED`; no OR/DEC status changed. OR-09 retention ranges were not repeated or revised.
+
+**Safeguards:**
+- No participant was contacted or recruited; no interview or data collection occurred.
+- Stage 2 remains in progress; Stage 3 and development have not started.
+
+**Next authorized task:**
+- The project owner reviews and decides or defers the OR-10 withdrawal process, participant-code lookup, data/derivative scope and copy limitations with any required qualified local review. Keep recruitment and fieldwork blocked until the related owner decisions and participant materials are approved.

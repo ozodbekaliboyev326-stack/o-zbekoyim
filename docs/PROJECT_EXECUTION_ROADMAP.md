@@ -1,8 +1,8 @@
 # O‘zbekoyim Project Execution Roadmap
 
 **Document status:** IN_REVIEW
-**Last verified:** 2026-12-19
-**Audited HEAD before this metadata update:** 27878257fd85f5b09da20997fa382294ccba2525
+**Last verified:** 2026-12-20
+**Audited HEAD before this metadata update:** 68c931ba894bb1f59998aafbfacc4c528f80b5a6
 **Current phase:** Phase I - Pre-development
 **Current stage:** Stage 2 - Market and Competitor Research
 **Stage status:** IN_PROGRESS
@@ -81,4 +81,4 @@ No stage may be marked complete from documentation alone. Completion requires:
 
 ## Next authorized task
 
-Continue Stage 2 - Market and Competitor Research by using the [STAGE_2_OWNER_REVIEW_DECISION_SHEET.md](research/STAGE_2_OWNER_REVIEW_DECISION_SHEET.md) to review the [STAGE_2_RESEARCH_TRACEABILITY_MATRIX.md](research/STAGE_2_RESEARCH_TRACEABILITY_MATRIX.md), draft [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [PARTICIPANT_INFORMATION_SHEET.md](research/PARTICIPANT_INFORMATION_SHEET.md), [RECRUITMENT_INVITATION.md](research/RECRUITMENT_INVITATION.md) and [RESEARCH_DATA_HANDLING_PLAN.md](research/RESEARCH_DATA_HANDLING_PLAN.md). Resolve owner decisions on consent, contact, storage/access, retention/deletion, assigned responsibilities and incident handling before recruitment or fieldwork. Then, only after approval, validate hypotheses and follow up on evidence gaps; do not select an MVP category, launch market, transaction scope, monetization model or KPI target without sufficient evidence and owner approval.
+Continue Stage 2 - Market and Competitor Research by using the [STAGE_2_OWNER_REVIEW_DECISION_SHEET.md](research/STAGE_2_OWNER_REVIEW_DECISION_SHEET.md) to review the [STAGE_2_RESEARCH_TRACEABILITY_MATRIX.md](research/STAGE_2_RESEARCH_TRACEABILITY_MATRIX.md), draft [STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md](research/STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [PARTICIPANT_INFORMATION_SHEET.md](research/PARTICIPANT_INFORMATION_SHEET.md), [RECRUITMENT_INVITATION.md](research/RECRUITMENT_INVITATION.md) and [RESEARCH_DATA_HANDLING_PLAN.md](research/RESEARCH_DATA_HANDLING_PLAN.md). Resolve owner decisions on consent, contact, storage/access, retention/deletion, post-interview withdrawal and its limitations, assigned responsibilities and incident handling before recruitment or fieldwork. Then, only after approval, validate hypotheses and follow up on evidence gaps; do not select an MVP category, launch market, transaction scope, monetization model or KPI target without sufficient evidence and owner approval.
