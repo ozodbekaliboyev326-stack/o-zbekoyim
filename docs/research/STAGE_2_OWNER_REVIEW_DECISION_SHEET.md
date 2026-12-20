@@ -151,6 +151,11 @@ For each item, select one response and write any conditions. Leave the approval 
 
 **Current state:** No platform, storage location, data location or configuration has been selected. The protocol prohibits placing raw notes, contact details or consent records in this Git repository, a public issue tracker or an unapproved third-party tool. The data plan leaves platform selection open. DEC-008 and DEC-024 remain unchanged. No provider capability or data-location claim has been verified; the comparison below evaluates platform types, not vendors.
 
+### Two-step OR-07 decision process (analysis, not approval)
+
+- **Step A — Requirements and shortlist (may proceed in parallel with OR-05, OR-06 and the OR-08–OR-11 policy drafts):** Define data-class separation requirements; compare storage platform types; prepare a conditional shortlist; identify primary, processing, support and backup location evidence needed; define minimum encryption, MFA, access, audit-log, export and deletion requirements; list provider/subprocessor evidence gaps; prepare qualified local privacy/legal review questions. Step A does NOT approve a platform or vendor, authorize account creation or configuration, authorize actual participant-data storage, or authorize recruitment, participant contact or fieldwork.
+- **Step B — Final platform selection and validation (requires Step A, approved OR-08–OR-11 policy-level requirements or explicitly documented owner decisions about applicability/exceptions, and local review):** Validate a candidate platform against approved OR-08–OR-11 requirements; verify actual data locations, provider/subprocessor access, terms and configuration; verify authentication, MFA, least privilege and audit logs; verify export, deletion, version and backup behavior; name and approve administration/data-custody responsibilities; obtain required qualified local privacy/legal review; obtain explicit project-owner approval of the specific research platform and intended configuration. Research storage must not be conflated with production hosting under DEC-008; research backup controls must not be conflated with production backup targets under DEC-025.
+
 | Option | Location, encryption and access | Administrators, logs, backups, export/deletion and separation | Cost/operations and qualified local review | Benefits and risks |
 |---|---|---|---|---|
 | Organization-managed cloud storage | Verify the organization's tenant, primary region, processing locations and backup locations. Verify encryption in transit/at rest, account authentication, MFA and least-privilege configuration; none is assumed from the label “managed.” | Identify organization administrators and provider/subprocessor support access. Verify audit logs for sign-in, access, export and admin changes. Verify backup/restore controls and whether deletion reaches versions, exports and backups. Keep research notes, consent records (if created) and OR-06 contact data in separately permissioned areas; do not assume the contact channel is this storage service. | Subscription/licensing and configuration/admin work. A qualified local privacy/legal review should examine data locations/transfers, provider terms, subprocessors, access, retention/deletion and incident terms before selection; no legal conclusion is made here. | Central administration and access revocation may be easier if verified; risks include provider/admin access, unknown data or backup locations, vendor dependencies and deletion limits. |
@@ -174,6 +179,12 @@ For each item, select one response and write any conditions. Leave the approval 
 **Documents affected:** [Data Handling Plan](RESEARCH_DATA_HANDLING_PLAN.md), [Primary Research Protocol](STAGE_2_PRIMARY_RESEARCH_PROTOCOL.md), [Participant Information Sheet](PARTICIPANT_INFORMATION_SHEET.md).
 
 **Owner response:** ☐ Organization-managed cloud ☐ Approved encrypted local/organization-managed storage ☐ Other reviewed platform ☐ Defer
+
+### Three meanings of "Defer" (owner must specify which applies)
+
+- **A. Defer platform/vendor selection only:** Step A preparation and related OR-05/06/08/09/10/11 policy drafts may continue in parallel; no specific platform is selected; no platform is activated or used.
+- **B. Defer platform configuration and operational use:** A candidate platform may be evaluated under Step B, but no operational use is authorized and no participant data may be stored.
+- **C. Prohibit participant-data collection:** No research notes, consent records or contact data may be created or stored regardless of other approvals; recruitment and fieldwork remain blocked.
 
 **Platform; primary/processing/backup locations; administrator/data custodian; access, backup, export/deletion controls; specialist-review conditions:** ___________________________
 
