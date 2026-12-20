@@ -3,8 +3,8 @@
 **Document status:** IN_REVIEW
 **Last verified:** 2026-12-20
 **Source branch:** `main`
-**Latest verified main HEAD:** `379a10d59afd421f8e759c6873d6414106a4b809`
-**Latest merged PR:** [#1 — OR-12 research incident response](https://github.com/ozodbekaliboyev326-stack/o-zbekoyim/pull/1), merged to `main`
+**Latest verified main HEAD:** `16536bb5be3beb5d911ca3d0aec67c7e4787ac38`
+**Latest merged PR:** [#2 — post-merge audit corrections](https://github.com/ozodbekaliboyev326-stack/o-zbekoyim/pull/2), merged to `main`
 **Repository implementation:** None
 **Coding authorized:** No
 **Current phase:** Phase I - Pre-development
@@ -19,7 +19,7 @@
 - The Stage 2 research document is an original secondary-source desk scan, not a copy of the missing downloaded source; primary research remains pending.
 - The master context is the canonical product/architecture source.
 - Django is now the mandatory backend direction.
-- PostgreSQL remains a planned database subject to approval.
+- PostgreSQL remains under analysis (DEC-006: IN_ANALYSIS).
 - Modular monolith architecture remains the recommended initial architecture.
 - MVP category, launch market and transaction scope remain open.
 - No Django project, migrations, models, API endpoints or frontend has been created.
@@ -64,7 +64,9 @@
 
 ## Last completed task
 
-PR #1 was verified merged to `main` on 2026-12-20 at `379a10d59afd421f8e759c6873d6414106a4b809`. The merge includes the OR-12 incident-response documentation and its approved follow-up corrections to the Protocol §13 checklist and design-spec branch/merge instructions. These remain proposals and readiness requirements, not approved incident policy: no person, channel, notification rule, legal deadline or restart authority was assigned. OR-05 through OR-12 remain unresolved; DEC-024/025 remain `PROPOSED`. No incident or participant data was created or collected. Stage 2 remains `IN_PROGRESS`, Stage 3 `NOT_STARTED`, and coding unauthorized.
+PR #2 was verified merged to `main` on 2026-12-20 at `16536bb5be3beb5d911ca3d0aec67c7e4787ac38`. Its post-merge audit corrections refreshed the current source metadata, marked earlier technical-spike/scaffolding/migration recommendations as historical or conditional, corrected the Stage 0–3 snapshot, and aligned PostgreSQL wording with DEC-006 `IN_ANALYSIS`. No OR/DEC status or approval changed.
+
+PR #1 was previously merged to `main` on 2026-12-20 at `379a10d59afd421f8e759c6873d6414106a4b809`. It contains the OR-12 incident-response documentation and its follow-up corrections to the Protocol §13 checklist and design-spec branch/merge instructions. These remain proposals and readiness requirements, not approved incident policy: no person, channel, notification rule, legal deadline or restart authority was assigned. OR-05 through OR-12 remain unresolved; DEC-024/025 remain `PROPOSED`. No incident or participant data was created or collected. Stage 2 remains `IN_PROGRESS`, Stage 3 `NOT_STARTED`, and coding unauthorized.
 
 ## Current unfinished task
 
